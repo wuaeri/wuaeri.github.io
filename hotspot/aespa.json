@@ -1,23 +1,23 @@
 {
   "topic": "aespa",
-  "updated": "2026-12-06T18:01:28+00:00",
+  "updated": "2026-12-06T21:47:32+00:00",
   "rsshub": false,
-  "total": 555,
+  "total": 628,
   "sources": [
     {
       "name": "GNews 英",
       "url": "https://news.google.com/rss/search?q=aespa&hl=en-US&gl=US&ceid=US:en",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 100,
+      "error": ""
     },
     {
       "name": "GNews 韩",
       "url": "https://news.google.com/rss/search?q=aespa&hl=ko&gl=KR&ceid=KR:ko",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -27,7 +27,7 @@
     {
       "name": "GNews 中",
       "url": "https://news.google.com/rss/search?q=aespa&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -37,7 +37,7 @@
     {
       "name": "GNews 日",
       "url": "https://news.google.com/rss/search?q=aespa&hl=ja&gl=JP&ceid=JP:ja",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -47,17 +47,17 @@
     {
       "name": "GNews 近两日",
       "url": "https://news.google.com/rss/search?q=aespa%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 25,
+      "error": ""
     },
     {
       "name": "GNews 成员",
       "url": "https://news.google.com/rss/search?q=aespa%20%28Karina%20OR%20Winter%20OR%20Giselle%20OR%20Ningning%29&hl=en-US&gl=US&ceid=US:en",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -67,7 +67,7 @@
     {
       "name": "GNews 에스파",
       "url": "https://news.google.com/rss/search?q=%EC%97%90%EC%8A%A4%ED%8C%8C&hl=ko&gl=KR&ceid=KR:ko",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -77,7 +77,7 @@
     {
       "name": "GNews 에스파·成员",
       "url": "https://news.google.com/rss/search?q=%EC%97%90%EC%8A%A4%ED%8C%8C%20%28%EC%B9%B4%EB%A6%AC%EB%82%98%20OR%20%EC%9C%88%ED%84%B0%20OR%20%EC%A7%80%EC%A0%A4%20OR%20%EB%8B%9D%EB%8B%9D%29&hl=ko&gl=KR&ceid=KR:ko",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -87,17 +87,17 @@
     {
       "name": "GNews 近一日",
       "url": "https://news.google.com/rss/search?q=%EC%97%90%EC%8A%A4%ED%8C%8C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
-      "count": 26,
+      "count": 27,
       "error": ""
     },
     {
       "name": "YouTube · aespa",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9GtSLeksfK4yuJ_g1lgQbg",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": false,
       "skipped": false,
       "ok": true,
@@ -107,7 +107,7 @@
     {
       "name": "Reddit r/aespa",
       "url": "https://www.reddit.com/r/aespa/.rss",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": false,
@@ -117,7 +117,7 @@
     {
       "name": "Naver 뉴스",
       "url": "naver search",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -127,7 +127,7 @@
     {
       "name": "Naver 카페",
       "url": "naver search",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": true,
       "skipped": false,
       "ok": true,
@@ -137,7 +137,7 @@
     {
       "name": "Soompi",
       "url": "https://www.soompi.com/feed",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": false,
       "skipped": false,
       "ok": true,
@@ -147,7 +147,7 @@
     {
       "name": "Billboard",
       "url": "https://www.billboard.com/feed/",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": false,
       "skipped": false,
       "ok": true,
@@ -157,7 +157,7 @@
     {
       "name": "体育东亚",
       "url": "https://sports.donga.com/rss/",
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "trust": false,
       "skipped": false,
       "ok": true,
@@ -167,7 +167,7 @@
     {
       "name": "Naver 新闻",
       "trust": true,
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "skipped": true,
       "ok": false,
       "count": 0,
@@ -177,7 +177,7 @@
     {
       "name": "YouTube API",
       "trust": true,
-      "checked": "2026-12-06T18:01:28+00:00",
+      "checked": "2026-12-06T21:47:32+00:00",
       "skipped": true,
       "ok": false,
       "count": 0,
@@ -187,80 +187,129 @@
   ],
   "items": [
     {
+      "title": "Converse Chuck 70 X and Run Star Crush Arrive With KARINA - KicksUnderCost",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZTzRwamg3d1l1SExaaFpoV1NqZXBXajBHMDZaWkhVa2dzamFvSFFPeTB1QnNqVXpKWDIwRkR2bjVlTFJtbUJBTk81ay1uakRDRG50ZUFLZFdnWUk4YVNtclhXT2RFVGF2aUFDT0lhRDdtN1FhZWJMcVdEQ1JEZw?oc=5",
+      "date": "2026-12-06T21:02:37+00:00",
+      "excerpt": "Converse Chuck 70 X and Run Star Crush Arrive With KARINA &nbsp;&nbsp; KicksUnderCost",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "SM Entertainment's AI-powered virtual artist nævis appears to halt activities after underwhelming results - allkpop",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY2E5V2dISk9qQ0VFRGxYcFZZZWxscUFVMGRCc2o1Zm1YSm94dWtMRU11SmoxOXNFOVFHRkZlTl9OVE05QkdPeDlCOWRvbG5zbGxDSC1QcUltZmlRRmVkVHEwcWdWMWV3SzZ2cGNYSFh0MmhuTzFCbks5ME9yajBIUFpOZ3ZwX2VqcTNvZ0JUZHpNVXB0b296Q1NlU01ONDFjX2p6Vm5oQXhvRW54Rko3QllXSzZkekJ3cW5DYVU5RC1CT2xleU52V0JKNU4xN2RzeWRfcW9LcjlXRlE?oc=5",
+      "date": "2026-12-06T21:00:00+00:00",
+      "excerpt": "SM Entertainment's AI-powered virtual artist nævis appears to halt activities after underwhelming results &nbsp;&nbsp; allkpop",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "카리나, 산타복으로 난리 나더니…닝닝까지 합세한 영상 눈길 [★해시태그] - www.xportsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lUXIzenRkZHFaTTVNVHhxeEZzNWY4TVRrRF90aG9qNEtwZG9WbVFUVVp6RExEak1XU1oxWGdzM0RFQ2h3TFlKanpMSGZKbEdUSXBSag?oc=5",
+      "date": "2026-12-06T20:55:03+00:00",
+      "excerpt": "카리나, 산타복으로 난리 나더니…닝닝까지 합세한 영상 눈길 [★해시태그] &nbsp;&nbsp; www.xportsnews.com",
+      "source": "GNews 近一日"
+    },
+    {
+      "title": "「aespaのウィンターに似てる」と韓国で話題の24歳新人美女チア……バレーとサッカーで活躍中 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NS1JnNkhOQlItLVBpSS14SVpzck1DcWM1Zm94ZXR1QlJuNlROS3lSN2dOODNLSk15d1dHVXZYTGF2RTBYTXZ5aW1LVnZrX0U3UHQ1TUwwWjIzVEJGQjZjSm01aldhQmZjbjAzdk53?oc=5",
+      "date": "2026-12-06T20:30:32+00:00",
+      "excerpt": "「aespaのウィンターに似てる」と韓国で話題の24歳新人美女チア……バレーとサッカーで活躍中 &nbsp;&nbsp; au Webポータル",
+      "source": "GNews 日"
+    },
+    {
+      "title": "「aespaのウィンターに似てる」と韓国で話題の24歳新人美女チア……バレーとサッカーで活躍中 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVJSQllCcjR6WHRITlAtaS03TzR4cnJtNUE2dG41VmdaeWxQSkFIR0RhZkhUbGZkM2dyZmhqTHo5MzEtNmowamtiN2dlVFpSZ29LYkhPWUR2Q01IcUlsWXkyRUR3ME1Fbi1yTFlteXg0bjlwTm5LSHp1WENKR2V4VE9oWmstTEtvY1RN?oc=5",
+      "date": "2026-12-06T20:15:00+00:00",
+      "excerpt": "「aespaのウィンターに似てる」と韓国で話題の24歳新人美女チア……バレーとサッカーで活躍中 &nbsp;&nbsp; Excite エキサイト",
+      "source": "GNews 日"
+    },
+    {
+      "title": "Giselle shares “Late night raw vocals w ning 😅” with Ningning. : aespa - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ydEJicXM4c3N2OVB5UHpZdEpQekZuZFlxM0U1alFFanlwYXQ5MEZVaWxSbW9tSjVvUDVwa3hYWDBka1V5VnFVRTRhVDZKNUtqeU82ZnA2UVJFSVh1RHJfR0pwRUF2dGswM1E?oc=5",
+      "date": "2026-12-06T19:55:01+00:00",
+      "excerpt": "Giselle shares “Late night raw vocals w ning 😅” with Ningning. : aespa &nbsp;&nbsp; Complex",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "LE SSERAFIM releases a new 'FIM-LOG' episode about why they held a hammer in America. - Complex",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rRjI4c0poc2Fud24yMGJ2U180NHFTNkJKUGtGOUZCck01TUVOSm5Jd1FlTDJZQ3Q1aXBBQVQ1bWxSRDdid1VUZjVCYXFUZFlYQzJzaTIwMWJSZ1pNYWQyQ0VGMmM4Z0pna000dC1kOXQxQQ?oc=5",
+      "date": "2026-12-06T19:05:01+00:00",
+      "excerpt": "LE SSERAFIM releases a new 'FIM-LOG' episode about why they held a hammer in America. &nbsp;&nbsp; Complex",
+      "source": "GNews 近两日"
+    },
+    {
       "title": "나도 한번 적어본다 에젶 후기!",
       "url": "https://cafe.naver.com/bukuki00/21358",
-      "date": "2026-12-06T17:13:35+00:00",
-      "excerpt": "부쿠키의 만년설원 .❅₊⁺⋆ 48분 전 나도 한번 적어본다 에젶 후기! 13 AGF로는 두 번째, 오프 행사로는 통산 세 번째, AGF 2026에 저도 다녀왔습니다! 어제 나름의 후기를 적었는데 피곤한 상태기도 했고 아무튼 그래서 좀 보강해서? 각잡고 후기를 좀 써봤어요. 후기가 꽤 긴데, 제가 정신없이 돌아다니느라+소심함 이슈로 (E인데 자신감 없는 E라 말 거는 게 좀 소심함...) 카메라도 들고가놓고 코스어 분들 사진이나 이런 것들을 못 찍어서 사진도 거의 없어요... 그래도 한번, 후기를 ",
+      "date": "2026-12-06T17:47:39+00:00",
+      "excerpt": "부쿠키의 만년설원 .❅₊⁺⋆ 4시간 전 나도 한번 적어본다 에젶 후기! 13 AGF로는 두 번째, 오프 행사로는 통산 세 번째, AGF 2026에 저도 다녀왔습니다! 어제 나름의 후기를 적었는데 피곤한 상태기도 했고 아무튼 그래서 좀 보강해서? 각잡고 후기를 좀 써봤어요. 후기가 꽤 긴데, 제가 정신없이 돌아다니느라+소심함 이슈로 (E인데 자신감 없는 E라 말 거는 게 좀 소심함...) 카메라도 들고가놓고 코스어 분들 사진이나 이런 것들을 못 찍어서 사진도 거의 없어요... 그래도 한번, 후기를 ",
       "source": "Naver 카페"
     },
     {
       "title": "저는 이걸로 입장표명 하겠습니다",
       "url": "https://cafe.naver.com/browna6if9/26896",
-      "date": "2026-12-06T17:01:35+00:00",
-      "excerpt": "렁만이네 : 독학왕 공식 팬카페 1시간 전 저는 이걸로 입장표명 하겠습니다 34 현진 클라씨 윤채원 시그니처 유니스 진현주 클라씨 박보은 하이키 서이 빌리 시윤 유즈나 이사랑 이프아이 라희 피프티피프티 아테나 키라스 카일리 라잇썸 히나 빌리 션 키스오브라이프 하늘 베이비몬스터 아사 힛지스 서희 라잇썸 유정 전소미 보컬1황 클라씨 선유 아르테미스 희진 키키 지유 프로미스나인 이채영 csr 금희 있지 류진 에이프릴 이나은 있지 예지 에스파 윈터 아이들 미연 하입프린세스 리노 스테이씨 아이사 아이들 우",
+      "date": "2026-12-06T17:47:39+00:00",
+      "excerpt": "렁만이네 : 독학왕 공식 팬카페 4시간 전 저는 이걸로 입장표명 하겠습니다 34 현진 클라씨 윤채원 시그니처 유니스 진현주 클라씨 박보은 하이키 서이 빌리 시윤 유즈나 이사랑 이프아이 라희 피프티피프티 아테나 키라스 카일리 라잇썸 히나 빌리 션 키스오브라이프 하늘 베이비몬스터 아사 힛지스 서희 라잇썸 유정 전소미 보컬1황 클라씨 선유 아르테미스 희진 키키 지유 프로미스나인 이채영 csr 금희 있지 류진 에이프릴 이나은 있지 예지 에스파 윈터 아이들 미연 하입프린세스 리노 스테이씨 아이사 아이들 우",
       "source": "Naver 카페"
+    },
+    {
+      "title": "카리나의 완벽한 아름다움의 비결. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LUmY5Z0NGeld0WmZfZjlmd2FPdHhmckpocktCVGplQ19maVVRVWdscWVMTU1QWHpsWGlfNEVXeE81eElKay0tUVJtLVd0U0xTeUh5WEFRTWVPZVV5UWVoOFJEU3FRNDNfSG5sYi1rWGNvdlBjb1NtMlZB?oc=5",
+      "date": "2026-12-06T16:59:04+00:00",
+      "excerpt": "카리나의 완벽한 아름다움의 비결. &nbsp;&nbsp; Vietnam.vn",
+      "source": "GNews 近一日"
     },
     {
       "title": "아이브 더스쿼드 펍지성수 후기!!",
       "url": "https://cafe.naver.com/playbattlegrounds/6321129",
-      "date": "2026-12-06T16:01:35+00:00",
-      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 2시간 전 아이브 더스쿼드 펍지성수 후기!! 12 이외에도 에스파 와 콜라보 했던 총기, GD어그도 볼 수 있었습니다. 저번에도 느꼈지만 이 실사 총들 실제로 판매하면 너무 좋을 것 같습니다! 모든 부스를 거의 다 돌고 럭키드로우를 받으러 갔습니다! 럭드에는 스티커,치킨인형,친필사인포스터,포카 등등이 이었습니다. 그중에 저는 아이브 포카가 떴습니다. 주변분들이 몰려와서 다 바꿔달라고 하셨습니다 ㅋㅋㅋ 이때가 가장 도파민이 터졌던 것",
+      "date": "2026-12-06T16:47:39+00:00",
+      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 5시간 전 아이브 더스쿼드 펍지성수 후기!! 12 이외에도 에스파 와 콜라보 했던 총기, GD어그도 볼 수 있었습니다. 저번에도 느꼈지만 이 실사 총들 실제로 판매하면 너무 좋을 것 같습니다! 모든 부스를 거의 다 돌고 럭키드로우를 받으러 갔습니다! 럭드에는 스티커,치킨인형,친필사인포스터,포카 등등이 이었습니다. 그중에 저는 아이브 포카가 떴습니다. 주변분들이 몰려와서 다 바꿔달라고 하셨습니다 ㅋㅋㅋ 이때가 가장 도파민이 터졌던 것",
       "source": "Naver 카페"
     },
     {
       "title": "“구찌 마네킹보다 더 마네킹 같았다” 23세 에스파 닝닝의 충격 비주얼",
       "url": "https://cafe.naver.com/test12157/765",
-      "date": "2026-12-06T16:01:35+00:00",
-      "excerpt": "셀럽스토리 2시간 전 “구찌 마네킹보다 더 마네킹 같았다” 23세 에스파 닝닝의 충격 비주얼 5 단순한 아이라인과 뽀얀 볼터치가 더해지자, 마치 도자기 인형처럼 차갑고 우아한 매력이 느껴졌다. 닝닝이 선택한 구찌 실크 미디 원피스는 그녀의 슬림한 실루엣을 더욱 부각시켰고, 포즈 하나하나가 진열대 작품처럼 완벽하게 잡혔다. 매장 내에서 시크한 표정을 짓던 그녀가 미소를 지을 때마다 그 차가운 인상이 순식간에 사라지며 사랑스럽고 화사한 매력을 발산했다. 이런 반전 매력을 가진 에스파 닝닝의 구찌 팝업",
+      "date": "2026-12-06T15:47:39+00:00",
+      "excerpt": "셀럽스토리 6시간 전 “구찌 마네킹보다 더 마네킹 같았다” 23세 에스파 닝닝의 충격 비주얼 5 단순한 아이라인과 뽀얀 볼터치가 더해지자, 마치 도자기 인형처럼 차갑고 우아한 매력이 느껴졌다. 닝닝이 선택한 구찌 실크 미디 원피스는 그녀의 슬림한 실루엣을 더욱 부각시켰고, 포즈 하나하나가 진열대 작품처럼 완벽하게 잡혔다. 매장 내에서 시크한 표정을 짓던 그녀가 미소를 지을 때마다 그 차가운 인상이 순식간에 사라지며 사랑스럽고 화사한 매력을 발산했다. 이런 반전 매력을 가진 에스파 닝닝의 구찌 팝업",
       "source": "Naver 카페"
     },
     {
       "title": "요즘 화제인 산타 카리나",
       "url": "https://cafe.naver.com/haejukdl/227900",
-      "date": "2026-12-06T16:01:35+00:00",
-      "excerpt": "배달나라 - 배민커넥트 쿠팡이츠 오토바이 배달세상 배달대행 2시간 전 요즘 화제인 산타 카리나 4 배민커넥트 갤러리 오토바이 배달수입 부업 투잡 수익 배플 쿠플 전기자전거 배달세상 쿠팡이츠 정산일 나라 자동차 ----------------------------------------------------- 에스파 산타카리나",
+      "date": "2026-12-06T15:47:39+00:00",
+      "excerpt": "배달나라 - 배민커넥트 쿠팡이츠 오토바이 배달세상 배달대행 6시간 전 요즘 화제인 산타 카리나 4 배민커넥트 갤러리 오토바이 배달수입 부업 투잡 수익 배플 쿠플 전기자전거 배달세상 쿠팡이츠 정산일 나라 자동차 ----------------------------------------------------- 에스파 산타카리나",
       "source": "Naver 카페"
     },
     {
       "title": "에스파X둠스데이",
       "url": "https://cafe.naver.com/browna6if9/26886",
-      "date": "2026-12-06T15:01:35+00:00",
-      "excerpt": "렁만이네 : 독학왕 공식 팬카페 3시간 전 에스파 X둠스데이",
+      "date": "2026-12-06T15:47:39+00:00",
+      "excerpt": "렁만이네 : 독학왕 공식 팬카페 6시간 전 에스파 X둠스데이",
       "source": "Naver 카페"
     },
     {
       "title": "펍지성수 THE SQD X IVE 생일 기념 POP-UP 리얼 찐 후기",
       "url": "https://cafe.naver.com/playbattlegrounds/6321108",
-      "date": "2026-12-06T15:01:35+00:00",
-      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 3시간 전 펍지성수 THE SQD X IVE 생일 기념 POP-UP 리얼 찐 후기 19 이번 콜라보도 살짝 에스파 분들 콜라보때에 쇠맛? ㅋ 느낌입니다. 이제 스탬프를 찍으러 돌아다녀 봤습니다. 배틀그라운드 인게임에서 볼수있는 더스쿼드 치킨인형던져 판넬 돌리기!! 이번 치킨 인형 너무 귀여운것같아요. \" 하나 주세요.... 라고 할뻔.. ㅎ \" 인형 던지기를 마무리하고 바로옆에 또 재미있어보이는 프라이팬으로 아이템 캡슐 파밍하기 도",
+      "date": "2026-12-06T15:47:39+00:00",
+      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 6시간 전 펍지성수 THE SQD X IVE 생일 기념 POP-UP 리얼 찐 후기 19 이번 콜라보도 살짝 에스파 분들 콜라보때에 쇠맛? ㅋ 느낌입니다. 이제 스탬프를 찍으러 돌아다녀 봤습니다. 배틀그라운드 인게임에서 볼수있는 더스쿼드 치킨인형던져 판넬 돌리기!! 이번 치킨 인형 너무 귀여운것같아요. \" 하나 주세요.... 라고 할뻔.. ㅎ \" 인형 던지기를 마무리하고 바로옆에 또 재미있어보이는 프라이팬으로 아이템 캡슐 파밍하기 도",
       "source": "Naver 카페"
     },
     {
       "title": "이 겜에 이제 누가 돈 쓸까",
       "url": "https://cafe.naver.com/playbattlegrounds/6321107",
-      "date": "2026-12-06T15:01:35+00:00",
-      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 3시간 전 이 겜에 이제 누가 돈 쓸까 차량 콜라보는 람보때부터 해서 대부분 다시아 쿠페 레토나 스킨 다 있을거고 아이돌도 3번 콜라보 해서 외형 10칸도 다 찼을텐데 그냥 가만히가도 돈 쓸 일이 없는데 더더욱 안 쓰는걸 지들 손으로 만든거임 유저랑 기싸움만하고 넥슨이라는 큰 회사가 대놓고 유저기만하면 어떻게 되는 지 보여줬는데 그냥 학습능력이 없음 그냥 망해야 함 인게임은 고칠 생각도 안하고 주무기 정보 좀 그만 보고싶다 RE 이",
+      "date": "2026-12-06T14:47:39+00:00",
+      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 7시간 전 이 겜에 이제 누가 돈 쓸까 차량 콜라보는 람보때부터 해서 대부분 다시아 쿠페 레토나 스킨 다 있을거고 아이돌도 3번 콜라보 해서 외형 10칸도 다 찼을텐데 그냥 가만히가도 돈 쓸 일이 없는데 더더욱 안 쓰는걸 지들 손으로 만든거임 유저랑 기싸움만하고 넥슨이라는 큰 회사가 대놓고 유저기만하면 어떻게 되는 지 보여줬는데 그냥 학습능력이 없음 그냥 망해야 함 인게임은 고칠 생각도 안하고 주무기 정보 좀 그만 보고싶다 RE 이",
       "source": "Naver 카페"
     },
     {
       "title": "에스파 카리나 산타 드레스 품절 예고! K팝 화제성이 엔터주 주가에 미치는 영향",
       "url": "https://cafe.naver.com/hackor/80009",
-      "date": "2026-12-06T15:01:35+00:00",
-      "excerpt": "주투동 - [주식동호회, 기업분석, 주식스터디, 주식초보, 울산] 3시간 전 에스파 카리나 산타 드레스 품절 예고! K팝 화제성이 엔터주 주가에 미치는 영향 8 산타복 입은 에스파 카리나가 요즘 알고리즘을 장악했습니다. 감사합니다 ^^;; 상반기에는 리센트 원이와 미나미의 거제 야호가 장악했었는데... 12월에는 에스파 카리나가 장악했습니다! 그래서 관련 내용을 정리해 봤습니다. 최근 걸그룹 에스파 (aespa) 멤버 카리나가 선보인 크리스마스 산타 의상이 국내외 팬들의 뜨거운 관심을 받고 있습니",
+      "date": "2026-12-06T14:47:39+00:00",
+      "excerpt": "주투동 - [주식동호회, 기업분석, 주식스터디, 주식초보, 울산] 7시간 전 에스파 카리나 산타 드레스 품절 예고! K팝 화제성이 엔터주 주가에 미치는 영향 8 산타복 입은 에스파 카리나가 요즘 알고리즘을 장악했습니다. 감사합니다 ^^;; 상반기에는 리센트 원이와 미나미의 거제 야호가 장악했었는데... 12월에는 에스파 카리나가 장악했습니다! 그래서 관련 내용을 정리해 봤습니다. 최근 걸그룹 에스파 (aespa) 멤버 카리나가 선보인 크리스마스 산타 의상이 국내외 팬들의 뜨거운 관심을 받고 있습니",
       "source": "Naver 카페"
     },
     {
       "title": "몇몇 앨범 CD 나눔합니다. - K pop",
       "url": "https://cafe.naver.com/drhp/2690904",
-      "date": "2026-12-06T15:01:35+00:00",
-      "excerpt": "닥터헤드폰 대표 3시간 전 몇몇 앨범 CD 나눔합니다. - K pop 3 이전 덕질하던 친구한테 받은 앨범들인데... 해외파견전 창고에 있는 물건을 발견했습니다.ㅎㅎ 1. 저희 집 앞 (부산 송상현 광장쪽 - 이편한세상 시민공원 아파트) 앞 까지 와주시는 조건 2. 닥헤회원 이상 3. 12월 7일 밤 11시에 마무리 하고 추첨 부산분이 없으시면 다시 글올려서 택배로 진행하도록 하겠습니다 (택배비는 제가 내도록 하겠습니다.) 트와이스 앨범 약 7장 르세라핌 앨범 약 3장 엔믹스 / 에스파 / 아이브",
-      "source": "Naver 카페"
-    },
-    {
-      "title": "카리나 닝닝 에스파",
-      "url": "https://cafe.naver.com/nyabit/24298",
-      "date": "2026-12-06T14:01:35+00:00",
-      "excerpt": "냐비트 :: 냐냐 공식 팬카페 4시간 전 카리나 닝닝 에스파 3 소아온 같이 안보고 이거봤지<<<<< ㄴㄴㄴㄴㄴ",
+      "date": "2026-12-06T14:47:39+00:00",
+      "excerpt": "닥터헤드폰 대표 7시간 전 몇몇 앨범 CD 나눔합니다. - K pop 3 이전 덕질하던 친구한테 받은 앨범들인데... 해외파견전 창고에 있는 물건을 발견했습니다.ㅎㅎ 1. 저희 집 앞 (부산 송상현 광장쪽 - 이편한세상 시민공원 아파트) 앞 까지 와주시는 조건 2. 닥헤회원 이상 3. 12월 7일 밤 11시에 마무리 하고 추첨 부산분이 없으시면 다시 글올려서 택배로 진행하도록 하겠습니다 (택배비는 제가 내도록 하겠습니다.) 트와이스 앨범 약 7장 르세라핌 앨범 약 3장 엔믹스 / 에스파 / 아이브",
       "source": "Naver 카페"
     },
     {
@@ -271,46 +320,46 @@
       "source": "GNews 近一日"
     },
     {
+      "title": "카리나 닝닝 에스파",
+      "url": "https://cafe.naver.com/nyabit/24298",
+      "date": "2026-12-06T13:47:39+00:00",
+      "excerpt": "냐비트 :: 냐냐 공식 팬카페 8시간 전 카리나 닝닝 에스파 3 소아온 같이 안보고 이거봤지<<<<< ㄴㄴㄴㄴㄴ",
+      "source": "Naver 카페"
+    },
+    {
       "title": "aespa(에스파) 카리나 컨버스 화보 핸드폰 배경화면 : 네이버 블로그 - Howl.Link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1yRXZOZ1dfWXg5aHJGS3BfY0s5TFJ2T1VNMFphYUFIYUVyOWxPemlxWDJpR3F1Si1nSHhz?oc=5",
       "date": "2026-12-06T13:13:23+00:00",
       "excerpt": "aespa(에스파) 카리나 컨버스 화보 핸드폰 배경화면 : 네이버 블로그 &nbsp;&nbsp; Howl.Link",
-      "source": "GNews 韩"
+      "source": "GNews 에스파"
     },
     {
       "title": "신곡 많이 아십니까?",
       "url": "https://cafe.naver.com/ksn82599/381825",
-      "date": "2026-12-06T13:01:35+00:00",
-      "excerpt": "대전 둔산맘 카페 (교육 학원 학교 학군 학습 후기 정보 공유) 대표 5시간 전 신곡 많이 아십니까? 2 그래서 본의아니게 한 곡 땡겼죠 ㅎㅎㅎ 안 시켰으면 어쩔뻔했나 아주 잘 추더군요 ㅎㅎㅎㅎㅎ 코르티스 레드레드 아주 핫하다고해서 열심히 뛰었더니 이제 에스파 레모네이드 나왔다고 해서 또 뛰고… 바로 하츠투하츠 레몬탱 좋아하는 친구가와서 또 뛰고 ㅎㅎ (저 정말 박혜경의 레몬트리 나도 그거 안다고 했잖아요?ㅋㅋㅋ 회원님들 그거 아니라고 빵터지고 ㅋㅋㅋㅋㅋㅋ) 아일릿 이츠미도 탄지 얼마나 됐다고 이",
+      "date": "2026-12-06T12:47:39+00:00",
+      "excerpt": "대전 둔산맘 카페 (교육 학원 학교 학군 학습 후기 정보 공유) 대표 9시간 전 신곡 많이 아십니까? 2 그래서 본의아니게 한 곡 땡겼죠 ㅎㅎㅎ 안 시켰으면 어쩔뻔했나 아주 잘 추더군요 ㅎㅎㅎㅎㅎ 코르티스 레드레드 아주 핫하다고해서 열심히 뛰었더니 이제 에스파 레모네이드 나왔다고 해서 또 뛰고… 바로 하츠투하츠 레몬탱 좋아하는 친구가와서 또 뛰고 ㅎㅎ (저 정말 박혜경의 레몬트리 나도 그거 안다고 했잖아요?ㅋㅋㅋ 회원님들 그거 아니라고 빵터지고 ㅋㅋㅋㅋㅋㅋ) 아일릿 이츠미도 탄지 얼마나 됐다고 이",
       "source": "Naver 카페"
     },
     {
       "title": "불가리 행사 참석한 에스파 닝닝 외모 화제",
       "url": "https://cafe.naver.com/daintyshop/47010",
-      "date": "2026-12-06T13:01:35+00:00",
-      "excerpt": "고객님의 테일러샵 HK테일러 목동본점 5시간 전 불가리 행사 참석한 에스파 닝닝 외모 화제 2 불가리가 원래 이렇게 화려한 주얼리 브랜드였나요... 요즘 카리나 산타 의상 영상도 난리가 아니던데 에스파 전원 완전 미녀네요.",
+      "date": "2026-12-06T12:47:39+00:00",
+      "excerpt": "고객님의 테일러샵 HK테일러 목동본점 9시간 전 불가리 행사 참석한 에스파 닝닝 외모 화제 2 불가리가 원래 이렇게 화려한 주얼리 브랜드였나요... 요즘 카리나 산타 의상 영상도 난리가 아니던데 에스파 전원 완전 미녀네요.",
       "source": "Naver 카페"
-    },
-    {
-      "title": "【番組レポ】少女時代 テヨン＆ユナ、TWICE ナヨン、aespa WINTERがMC！韓国メイクバイバル番組｢ジャスト メイクアップ2｣第1話～3話―WINTERも驚いた花嫁メイク対決 - 韓スタ！",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkYjJPN01XZGFYbVBybGtmM0dQS0EtUk5fNjRRM1lycTllYVRra2FxQ0c3Y01FSkFSSnZ6RC0yQ2lnOTRYWUJ2ajZB?oc=5",
-      "date": "2026-12-06T12:10:00+00:00",
-      "excerpt": "【番組レポ】少女時代 テヨン＆ユナ、TWICE ナヨン、aespa WINTERがMC！韓国メイクバイバル番組｢ジャスト メイクアップ2｣第1話～3話―WINTERも驚いた花嫁メイク対決 &nbsp;&nbsp; 韓スタ！",
-      "source": "GNews 日"
     },
     {
       "title": "라이브마지막에싸머은노래",
       "url": "https://cafe.naver.com/ichyunsoo/16661",
-      "date": "2026-12-06T12:01:35+00:00",
-      "excerpt": "안현수 학교 6시간 전 라이브마지막에싸머은노래 에스파 -레몬에이드",
+      "date": "2026-12-06T12:47:39+00:00",
+      "excerpt": "안현수 학교 9시간 전 라이브마지막에싸머은노래 에스파 -레몬에이드",
       "source": "Naver 카페"
     },
     {
-      "title": "에스파 뮤비추천",
-      "url": "https://cafe.naver.com/dieselmania/47703104",
-      "date": "2026-12-06T12:01:35+00:00",
-      "excerpt": "●디젤매니아● 대한민국 일등 패션 커뮤니티 디매인 DMAIN 대표 6시간 전 에스파 뮤비추천 에스파 는 뮤비도 재밌지않나요 수퍼노바 핫메스 스위치블레이드 아마겟돈 추천이요",
-      "source": "Naver 카페"
+      "title": "【番組レポ】少女時代 テヨン＆ユナ、TWICE ナヨン、aespa WINTERがMC！韓国メイクサバイバル番組｢ジャスト メイクアップ2｣第1話～3話 ABEMAで無料配信― WINTERも驚いた花嫁メイク対決 - 韓スタ！",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkYjJPN01XZGFYbVBybGtmM0dQS0EtUk5fNjRRM1lycTllYVRra2FxQ0c3Y01FSkFSSnZ6RC0yQ2lnOTRYWUJ2ajZB?oc=5",
+      "date": "2026-12-06T12:10:00+00:00",
+      "excerpt": "【番組レポ】少女時代 テヨン＆ユナ、TWICE ナヨン、aespa WINTERがMC！韓国メイクサバイバル番組｢ジャスト メイクアップ2｣第1話～3話 ABEMAで無料配信― WINTERも驚いた花嫁メイク対決 &nbsp;&nbsp; 韓スタ！",
+      "source": "GNews 日"
     },
     {
       "title": "aespa(에스파) 윈터 개인인스타그램 사진 핸드폰 배경화면 : 네이버 블로그 - Howl.Link",
@@ -320,46 +369,53 @@
       "source": "GNews 에스파"
     },
     {
-      "title": "看着这张159 的榜单，才懂aespa 这次日榜新高有多稳|aespa|Melon|KISS N TELL - 手机新浪网",
+      "title": "에스파 뮤비추천",
+      "url": "https://cafe.naver.com/dieselmania/47703104",
+      "date": "2026-12-06T11:47:39+00:00",
+      "excerpt": "●디젤매니아● 대한민국 일등 패션 커뮤니티 디매인 DMAIN 대표 10시간 전 에스파 뮤비추천 에스파 는 뮤비도 재밌지않나요 수퍼노바 핫메스 스위치블레이드 아마겟돈 추천이요",
+      "source": "Naver 카페"
+    },
+    {
+      "title": "看着这张159 的榜单，才懂aespa 这次日榜新高有多稳|aespa|Melon|KISS N TELL - 新浪网",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mMGQ2U2ZhTGp4WTdMeFZNOXU4cnQ2SjlXc1JIbjNaeHhYOXotZTczM2hGNlRfS0xSNVZRUEpndEN0ZzA5Q21VNHNlQzFFb3owZlhJZFpiZWp6LUQyU3BkRndMOA?oc=5",
       "date": "2026-12-06T11:33:00+00:00",
-      "excerpt": "看着这张159 的榜单，才懂aespa 这次日榜新高有多稳|aespa|Melon|KISS N TELL &nbsp;&nbsp; 手机新浪网",
+      "excerpt": "看着这张159 的榜单，才懂aespa 这次日榜新高有多稳|aespa|Melon|KISS N TELL &nbsp;&nbsp; 新浪网",
       "source": "GNews 中"
+    },
+    {
+      "title": "카리나, 면허 따자마자→운전 실력 자신감 폭발…”멤버들 반응 괜찮았다”[RE:뷰] - TV리포트",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LZnBVc1h6TFZMeFdSTkd4REdZdkk2UXRaWEhzSTVuWWdqRHRKNWFoczBWdUU3anRsWEZQcGZ1QllKRmpicFZ5X0tTRWt3YWc3S0J0T3JfemlyeVVKaDZfakkwZ9IBaEFVX3lxTE1xSHRQSmFseHI1NWpqODFWVjIwSEJfNkVhUXdqNXpVcmROaWZPa1YtUG94cGlRX0g2VUo2T1EzejkydktnREluaHRwX09VR1B1eU1xS1hoLWh2ZEpBazRUblAxS3BSV1Fn?oc=5",
+      "date": "2026-12-06T11:32:17+00:00",
+      "excerpt": "카리나, 면허 따자마자→운전 실력 자신감 폭발…”멤버들 반응 괜찮았다”[RE:뷰] &nbsp;&nbsp; TV리포트",
+      "source": "GNews 韩"
     },
     {
       "title": "에스파",
       "url": "https://cafe.naver.com/vokey/216054",
-      "date": "2026-12-06T11:01:35+00:00",
-      "excerpt": "클럽보키 7시간 전 에스파 3 카리나 윈터 둘다좋아하는데요 하나를 포기하기힘드네요. 딸 나이 지만 사랑합니다 에스파 전 전생에 의자왕이었어요 ㅋㅋㅋ 카리나 첫날 야해서 이슈커지니 둘째날은 퍼한장더 덧데구 모자씌우구 얌전해졌네요.ㅜㅜ 요즘 안추운데 ㅜㅜ 자꾸 입히네",
+      "date": "2026-12-06T10:47:39+00:00",
+      "excerpt": "클럽보키 11시간 전 에스파 3 카리나 윈터 둘다좋아하는데요 하나를 포기하기힘드네요. 딸 나이 지만 사랑합니다 에스파 전 전생에 의자왕이었어요 ㅋㅋㅋ 카리나 첫날 야해서 이슈커지니 둘째날은 퍼한장더 덧데구 모자씌우구 얌전해졌네요.ㅜㅜ 요즘 안추운데 ㅜㅜ 자꾸 입히네",
       "source": "Naver 카페"
     },
     {
       "title": "<급처> 아이나나 리바레 유키 에스파렌쟈 의상 판매합니다",
       "url": "https://cafe.naver.com/tictoc/6490276",
-      "date": "2026-12-06T11:01:35+00:00",
-      "excerpt": "보부상 ★ 키덜트완구장터(코스프레 인형 피규어 TCG 굿즈 중고) 대표 7시간 전 <급처> 아이나나 리바레 유키 에스파 렌쟈 의상 판매합니다 2 가격 10,000원, <급처> 아이나나 리바레 유키 에스파 렌쟈 의상 판매합니다, 사이즈: L 이사문제로 인하여 처분합니다 집코만 한 의상입니다 구성은 가발(덤퀄),셔츠,두르는 천,허리에 두르는 장식 입니다 의상 장식으로 달려있는 꽃이 하나가 떨어져서 다시 부착하셔야합니다 위에 적어논 하자로 인한 환불은 못해드립니다 행사용보다는 집코용으로는 쓸 수 있는 ",
+      "date": "2026-12-06T10:47:39+00:00",
+      "excerpt": "보부상 ★ 키덜트완구장터(코스프레 인형 피규어 TCG 굿즈 중고) 대표 11시간 전 <급처> 아이나나 리바레 유키 에스파 렌쟈 의상 판매합니다 2 가격 10,000원, <급처> 아이나나 리바레 유키 에스파 렌쟈 의상 판매합니다, 사이즈: L 이사문제로 인하여 처분합니다 집코만 한 의상입니다 구성은 가발(덤퀄),셔츠,두르는 천,허리에 두르는 장식 입니다 가발은 보관기간이 길어서 세팅이 풀려있을 수 있습니다 의상 장식으로 달려있는 꽃이 하나가 떨어져서 다시 부착하셔야합니다 위에 적어논 하자로 인한 환",
       "source": "Naver 카페"
     },
     {
       "title": "아이브 사태 뭔가 고맙다 …",
       "url": "https://cafe.naver.com/playbattlegrounds/6320941",
-      "date": "2026-12-06T10:01:35+00:00",
-      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 8시간 전 아이브 사태 뭔가 고맙다 … 에스파 재출시 때 복귀해서 한 달에 꾸준히 30~60씩 써왔는데 아이브 사태 터지니깐 뭔가 덜 지르게 됨... 깨닫는게 늦었지만 아이브 고맙다리",
+      "date": "2026-12-06T10:47:39+00:00",
+      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 11시간 전 아이브 사태 뭔가 고맙다 … 에스파 재출시 때 복귀해서 한 달에 꾸준히 30~60씩 써왔는데 아이브 사태 터지니깐 뭔가 덜 지르게 됨... 깨닫는게 늦었지만 아이브 고맙다리",
       "source": "Naver 카페"
     },
     {
       "title": "크리스마스 앞두고 산타로 변신했는데 너무 예쁨 ㄷㄷ 에스파.jpg",
       "url": "https://cafe.naver.com/pocketliving/357",
-      "date": "2026-12-06T10:01:35+00:00",
-      "excerpt": "생활혜택 다모음 8시간 전 크리스마스 앞두고 산타로 변신했는데 너무 예쁨 ㄷㄷ 에스파 .jpg 에스파 가 산타 의상 입은 사진을 공개했네요 ㅎㅎ 빨간색 의상에 하얀 털 장식까지 있으니까 벌써 크리스마스 분위기 제대로 나더라고요. 지난 팬미팅에서 입었던 의상이라는데 카리나랑 닝닝 특히 눈에 띄네요 ㅋㅋ 이런 컨셉도 너무 잘 어울리는듯요. 벌써 크리스마스가 얼마 안남았다니 시간 진짜 빠르네요 ㅎㅎ",
+      "date": "2026-12-06T09:47:39+00:00",
+      "excerpt": "생활혜택 다모음 12시간 전 크리스마스 앞두고 산타로 변신했는데 너무 예쁨 ㄷㄷ 에스파 .jpg 에스파 가 산타 의상 입은 사진을 공개했네요 ㅎㅎ 빨간색 의상에 하얀 털 장식까지 있으니까 벌써 크리스마스 분위기 제대로 나더라고요. 지난 팬미팅에서 입었던 의상이라는데 카리나랑 닝닝 특히 눈에 띄네요 ㅋㅋ 이런 컨셉도 너무 잘 어울리는듯요. 벌써 크리스마스가 얼마 안남았다니 시간 진짜 빠르네요 ㅎㅎ",
       "source": "Naver 카페"
-    },
-    {
-      "title": "카리나, 면허 따자마자→운전 실력 자신감 폭발…”멤버들 반응 괜찮았다”[RE:뷰] - TV리포트",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LZnBVc1h6TFZMeFdSTkd4REdZdkk2UXRaWEhzSTVuWWdqRHRKNWFoczBWdUU3anRsWEZQcGZ1QllKRmpicFZ5X0tTRWt3YWc3S0J0T3JfemlyeVVKaDZfakkwZ9IBaEFVX3lxTE1xSHRQSmFseHI1NWpqODFWVjIwSEJfNkVhUXdqNXpVcmROaWZPa1YtUG94cGlRX0g2VUo2T1EzejkydktnREluaHRwX09VR1B1eU1xS1hoLWh2ZEpBazRUblAxS3BSV1Fn?oc=5",
-      "date": "2026-12-06T09:16:25+00:00",
-      "excerpt": "카리나, 면허 따자마자→운전 실력 자신감 폭발…”멤버들 반응 괜찮았다”[RE:뷰] &nbsp;&nbsp; TV리포트",
-      "source": "GNews 近一日"
     },
     {
       "title": "[8K] 261128 aespa Karina 에스파 카리나 'LEMONADE' @ aespa FANMEETING 'MY 보고싶다 ae가' - Howl.Link",
@@ -371,36 +427,36 @@
     {
       "title": "최근 수많은 여자친구들이 남자친구 알고리즘에 나올까봐 벌벌 떨고있다는 영상?!!",
       "url": "https://cafe.naver.com/nivrlair/4838",
-      "date": "2026-12-06T09:01:35+00:00",
-      "excerpt": "니블이의 드래곤 레어 9시간 전 최근 수많은 여자친구들이 남자친구 알고리즘에 나올까봐 벌벌 떨고있다는 영상?!! 9 그것은 바로 에스파 6주년팬미팅에서 토끼 산타걸로 변신한 에스파 카리나 영상인데, 이것때문에 수많은 여자친구들이 불안에 떨고있다고... 저런... 방금 죽었나봐... 그러나 우리 필멸자들 옆에도 산타가 존재한다는 사실..!! 그건 바로 1년에 1번만 볼수있다는 산타니부리~ 와타시? 2026년도 산타부리 많관부 많관부~ 미방",
+      "date": "2026-12-06T08:47:39+00:00",
+      "excerpt": "니블이의 드래곤 레어 13시간 전 최근 수많은 여자친구들이 남자친구 알고리즘에 나올까봐 벌벌 떨고있다는 영상?!! 9 그것은 바로 에스파 6주년팬미팅에서 토끼 산타걸로 변신한 에스파 카리나 영상인데, 이것때문에 수많은 여자친구들이 불안에 떨고있다고... 저런... 방금 죽었나봐... 그러나 우리 필멸자들 옆에도 산타가 존재한다는 사실..!! 그건 바로 1년에 1번만 볼수있다는 산타니부리~ 와타시? 2026년도 산타부리 많관부 많관부~ 미방",
       "source": "Naver 카페"
     },
     {
       "title": "보라카이 차스파",
       "url": "https://cafe.naver.com/jesupblue/83029",
-      "date": "2026-12-06T09:01:35+00:00",
-      "excerpt": "보션투어 - [보라카이션 & 보홀션] 보라카이 보홀 자유여행 9시간 전 보라카이 차스파 2 11시 예약 받아주셔서 요즘은 차스파만 가는거 같아요ㅋ 깨끗하고 마사지 잘하고 가성비 마사지 맛집입니다 아이도 어른도 다 만족하는 차스파!! 내일은 에스파 출동 해봅니다!!",
+      "date": "2026-12-06T08:47:39+00:00",
+      "excerpt": "보션투어 - [보라카이션 & 보홀션] 보라카이 보홀 자유여행 13시간 전 보라카이 차스파 2 11시 예약 받아주셔서 요즘은 차스파만 가는거 같아요ㅋ 깨끗하고 마사지 잘하고 가성비 마사지 맛집입니다 아이도 어른도 다 만족하는 차스파!! 내일은 에스파 출동 해봅니다!!",
       "source": "Naver 카페"
     },
     {
       "title": "유저들은 흑우+염생이들이냐?",
       "url": "https://cafe.naver.com/playbattlegrounds/6320891",
-      "date": "2026-12-06T09:01:35+00:00",
-      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 9시간 전 유저들은 흑우+염생이들이냐? 보상안 2차 올라오니까 호구마냥 좋탄다 돈안쓴 쌀먹들은 이러나 저러나 지화자 좋다 하고 있는데 이게 무슨 보상안이야 그냥 전부회수 환불 처리하고 더 스쿼드만 내놔 장난하는것도 아니고 무슨 배그 유저들이 한살 두살먹은 얘들인줄 아나보네 배그 유저들은 돈도 있을만큼 있는 성인 유저들이 90%되고 어차피 이게임 안한다고 죽는것도 아닌데 잘생각해라 크레프톤아 너네 일처리 ㅈ같이 한거 한두번 아니다 스",
+      "date": "2026-12-06T08:47:39+00:00",
+      "excerpt": "배틀그라운드 공식카페 - PUBG: BATTLEGROUNDS 대표 13시간 전 유저들은 흑우+염생이들이냐? 보상안 2차 올라오니까 호구마냥 좋탄다 돈안쓴 쌀먹들은 이러나 저러나 지화자 좋다 하고 있는데 이게 무슨 보상안이야 그냥 전부회수 환불 처리하고 더 스쿼드만 내놔 장난하는것도 아니고 무슨 배그 유저들이 한살 두살먹은 얘들인줄 아나보네 배그 유저들은 돈도 있을만큼 있는 성인 유저들이 90%되고 어차피 이게임 안한다고 죽는것도 아닌데 잘생각해라 크레프톤아 너네 일처리 ㅈ같이 한거 한두번 아니다 ",
       "source": "Naver 카페"
     },
     {
       "title": "최애의 독서 사이트 알고계신가요?",
       "url": "https://cafe.naver.com/ebook/977236",
-      "date": "2026-12-06T09:01:35+00:00",
-      "excerpt": "디지털감성 e북카페 대표 9시간 전 최애의 독서 사이트 알고계신가요? 우연히 아이돌이나 연예인들은 어떤책을 읽나 관심이 있고 최근에 에스파 카리나 추천 픽 몇개와 배우 안소희님 유튜브에서 책 추천받고 읽어봤더니 괜찮아서 살펴볼라고 검색하다가 이런 사이트가 있네요 연예인들이 뭘 읽었는지? 그런 사이트 입니다 취향도 살펴볼수있고 혹시 아이돌 최애나 배우님들 뭐 읽었는지 궁금하시다면 이사이트에서 검색하셔서 보실수가 있네요 나름 재미있어서 살며시 올려봅니다!! https://favorbook.co.kr/",
+      "date": "2026-12-06T08:47:39+00:00",
+      "excerpt": "디지털감성 e북카페 대표 13시간 전 최애의 독서 사이트 알고계신가요? 우연히 아이돌이나 연예인들은 어떤책을 읽나 관심이 있고 최근에 에스파 카리나 추천 픽 몇개와 배우 안소희님 유튜브에서 책 추천받고 읽어봤더니 괜찮아서 살펴볼라고 검색하다가 이런 사이트가 있네요 연예인들이 뭘 읽었는지? 그런 사이트 입니다 취향도 살펴볼수있고 혹시 아이돌 최애나 배우님들 뭐 읽었는지 궁금하시다면 이사이트에서 검색하셔서 보실수가 있네요 나름 재미있어서 살며시 올려봅니다!! https://favorbook.co.kr",
       "source": "Naver 카페"
     },
     {
-      "title": "[포토] 카리나 '사랑스러운 겨울 여신' - 아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SM1pPWnNZRFctRnVmWXB3NnZ0Tnh1bDhXeXpLS0FMa3hid29sbkk3TE5hR1J5d0ZETENvN1ZRWlg1bV8xRXFDREVOTWE?oc=5",
+      "title": "[포토] 카리나 '사랑스러운 겨울 여신' - 조이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54elFNNE1kbER3SlRuaFVKY002ZVFUQm9ybXhTTjBnRlJWejJJRnd5dTdFa0ktdDBwc2pNZ1FLak5vM0VNSXJkQUtDTVAtTHc?oc=5",
       "date": "2026-12-06T08:38:46+00:00",
-      "excerpt": "[포토] 카리나 '사랑스러운 겨울 여신' &nbsp;&nbsp; 아이뉴스24",
+      "excerpt": "[포토] 카리나 '사랑스러운 겨울 여신' &nbsp;&nbsp; 조이뉴스24",
       "source": "GNews 近一日"
     },
     {
@@ -415,7 +471,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzQzVThvTDRPdnhmUVRpUGd2SHhaNkptdFF4ZGtTdld0cVNtSjBlSHFXVkptbGpjUUE2RGozTEN1ZHU5QlhrcEdrTkVVYzR0VnlKQ2RnalN0NVp5bklpWW9kSlhWSWowalpXbFZhXy1JODQ3ZmI3VDg0ak5sVmhoZ2FILU5YNFZ6MUxYMmJ3?oc=5",
       "date": "2026-12-06T08:26:39+00:00",
       "excerpt": "Karina's Santa Suit Turns Out to Be Vietnamese Brand &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "에스파 닝닝, 실크 드레스와 깃털 장식…영화 같은 흑백 아우라 발산 - 스페셜타임스",
@@ -429,14 +485,14 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmVZVDktUFVjUXg5eFFaTUI4Y2hlS3RBQU1NUmFlZ25pY29xY2tkQVFHMkdBLTctM3ZrMlk4RlJEOUZFNjhQLVFGaDFCdFNlWnhXVnhmYndTVEJBLTdvdmZjQzMxcVlBXzRWWWh5TjZ1SDVEUnNrdXkwTFF1VlBkU2N5Yi1kb1BQ0gGcAUFVX3lxTE9qZk5KeFNOcHhUd1ZFSjA3QXZjVGEzZGRqSTdCZEo4Wjk3Q0x5RzhZTDRSM1VJYU96Uno3cXhOTWdZU0thRS15NDJha0E2ek1NYVY5WUFGYjhPaHJpZngxTnJFZEFzbkw2ZnNkVXhtZk5Wdm1FOWRQWWE4Z3hFOVFveGhLT25CV3hFUEU0WlEzRlQ3dDJOaDhOX0Jhcw?oc=5",
       "date": "2026-12-06T08:10:00+00:00",
       "excerpt": "Karina’s Vietnamese-made Santa outfit opens for preorders after fan-meeting buzz &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Karina Santa outfit — Aespa Member’s Viral Look Sparks Pre-Order - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SUNkUmpqbGdhbmd6ZTNVR3dIcWlnZ0c2Q05VRFFIbnhsdHoydldDNXNEcWoyVWZ4b0hKc19TMk5mX0xvMDJmZ0xqRUhFa3l4clo2cVo0UnhDNGlh?oc=5",
       "date": "2026-12-06T08:09:41+00:00",
       "excerpt": "Karina Santa outfit — Aespa Member’s Viral Look Sparks Pre-Order &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "명품 아냐? 카리나 산타복, 12월 뒤집고 또 터졌다..알고보니 베트남産 '깜짝' [Oh!쎈 이슈] - Chosunbiz",
@@ -454,7 +510,7 @@
     },
     {
       "title": "명품 아냐? 카리나 산타복, 12월 뒤집고 또 터졌다..알고보니 베트남産 '깜짝' [Oh!쎈 이슈] - OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9talV0d3k4dXd3V2tnR3huRW1fUzFYODZEc2MyRzY0LUJZaDNBcDRYMkJEbGY0bU52QkxpRVAyZ2hMeHhsQmVJSjZoTWp6M1gwdFpDcQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PelczbUxkVDBCOUZCNF92T3hTTWJsbjlhUHpuUncxcUlVNUk3TjA5bW9HRGFRSm4wQkllSjMtN1U2dy05cmxKaEJ1QmxMTkI1SHdR?oc=5",
       "date": "2026-12-06T08:07:00+00:00",
       "excerpt": "명품 아냐? 카리나 산타복, 12월 뒤집고 또 터졌다..알고보니 베트남産 '깜짝' [Oh!쎈 이슈] &nbsp;&nbsp; OSEN",
       "source": "GNews 近一日"
@@ -464,7 +520,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOFNfUFhRSDQ5OWFWamViWjlJRXV4LUhCWmtpcWtOWnVlbzRWanpvRld5REhoQ2tuQzRtLXZEQko5Q1YzN1BDbXhmQmdHbldpQzBvNg?oc=5",
       "date": "2026-12-06T08:03:20+00:00",
       "excerpt": "닝닝, 이쯤 되면 영화계 진출해야 할 미모…흑백 사진 속 독보적 아우라 [★해시태그] &nbsp;&nbsp; www.xportsnews.com",
-      "source": "GNews 近一日"
+      "source": "GNews 韩"
     },
     {
       "title": "𝚠𝚎 𝚌𝚊𝚗 𝚑𝚊𝚟𝚎 𝚊 𝚐𝚒𝚛𝚕𝚜 𝚝𝚊𝚕𝚔 #aespa #æspa #에스파 #KISSNTELL #aespaKISSNTELL",
@@ -476,22 +532,22 @@
     {
       "title": "보라카이 픽업샌딩 예약신청 합니다",
       "url": "https://cafe.naver.com/cheepboracay/866365",
-      "date": "2026-12-06T08:01:35+00:00",
-      "excerpt": "보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑 10시간 전 보라카이 픽업샌딩 예약신청 합니다 투어 종류 : 8. 각 투어별 원하시는 날짜 1순위 : 2순위 : 9. 마사지샵, 날짜, 시간, 종류, 마사지 시간 : 10. 과거 보자무싸 이용횟수 : 0회 (재방문시 예약환율우대 혜택을 드립니다.) 11. 기타사항 : [예약가능 시간] 보라스파 12시30분, 3시, 5시, 8시 루나스파 : 12:00 ~ 20:30(마지막 타임) 타이거 풋스파 : 13:00 ~ 22:00(마지막 타임) 카",
+      "date": "2026-12-06T07:47:39+00:00",
+      "excerpt": "보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑 14시간 전 보라카이 픽업샌딩 예약신청 합니다 투어 종류 : 8. 각 투어별 원하시는 날짜 1순위 : 2순위 : 9. 마사지샵, 날짜, 시간, 종류, 마사지 시간 : 10. 과거 보자무싸 이용횟수 : 0회 (재방문시 예약환율우대 혜택을 드립니다.) 11. 기타사항 : [예약가능 시간] 보라스파 12시30분, 3시, 5시, 8시 루나스파 : 12:00 ~ 20:30(마지막 타임) 타이거 풋스파 : 13:00 ~ 22:00(마지막 타임) 카",
       "source": "Naver 카페"
     },
     {
       "title": "에스파 닝닝, 예쁜 주얼리로 우아한 매력을 발산 중 ㄷㄷㄷ.jpg",
       "url": "https://cafe.naver.com/ktplifestory/7582",
-      "date": "2026-12-06T08:01:35+00:00",
-      "excerpt": "직장인들의 라이프(뉴스,부동산,재테크,MBTI,영화,정보,이야기) 10시간 전 에스파 닝닝, 예쁜 주얼리로 우아한 매력을 발산 중 ㄷㄷㄷ.jpg 4 에스파 닝닝, 예쁜 주얼리로 우아한 매력을 발산 중 ㄷㄷㄷ.jpg 에스파 닝닝이 화려한 주얼리를 하고 우아한 매력을 뽐내고 있습니다. 마치 연말 파트에 다녀오는 듯한 비주얼이네요 ㄷㄷㄷ 닝닝은 샴페인 골드 톤의 새틴 롱 드레스를 입어서 더 화려합니다. 에스파 닝닝은 서울 성북구 고려대학교에서 데뷔 6주년 기념 팬미팅을 최근 진행하였네요. -------",
+      "date": "2026-12-06T07:47:39+00:00",
+      "excerpt": "직장인들의 라이프(뉴스,부동산,재테크,MBTI,영화,정보,이야기) 14시간 전 에스파 닝닝, 예쁜 주얼리로 우아한 매력을 발산 중 ㄷㄷㄷ.jpg 4 에스파 닝닝, 예쁜 주얼리로 우아한 매력을 발산 중 ㄷㄷㄷ.jpg 에스파 닝닝이 화려한 주얼리를 하고 우아한 매력을 뽐내고 있습니다. 마치 연말 파트에 다녀오는 듯한 비주얼이네요 ㄷㄷㄷ 닝닝은 샴페인 골드 톤의 새틴 롱 드레스를 입어서 더 화려합니다. 에스파 닝닝은 서울 성북구 고려대학교에서 데뷔 6주년 기념 팬미팅을 최근 진행하였네요. -------",
       "source": "Naver 카페"
     },
     {
       "title": "에이티즈 AAA 2026 대상 수상과 팬들에게 전한 감사의 메시지",
       "url": "https://cafe.naver.com/newsnewss/3154",
-      "date": "2026-12-06T08:01:35+00:00",
-      "excerpt": "뉴스뉴쓰 10시간 전 에이티즈 AAA 2026 대상 수상과 팬들에게 전한 감사의 메시지 '의 김선호와 고윤정은 각각 AAA 올해의 남우주연상과 AAA 올해의 여우주연상을 수상하며 연기력 또한 인정받았습니다. 이처럼 다양한 아티스트들이 함께한 이번 시상식은 K-컬쳐의 위상을 높이는 데 큰 역할을 했습니다. ■ 함께 보면 좋은 글 ▶ 김윤경 수개월간 가려움증 끝에 대학병원 검사 https://cafe.naver.com/newsnewss/3153 ▶ 테일러 스위프트 AI 가짜 결혼사진에 불쾌감 표명한 ",
+      "date": "2026-12-06T07:47:39+00:00",
+      "excerpt": "뉴스뉴쓰 14시간 전 에이티즈 AAA 2026 대상 수상과 팬들에게 전한 감사의 메시지 '의 김선호와 고윤정은 각각 AAA 올해의 남우주연상과 AAA 올해의 여우주연상을 수상하며 연기력 또한 인정받았습니다. 이처럼 다양한 아티스트들이 함께한 이번 시상식은 K-컬쳐의 위상을 높이는 데 큰 역할을 했습니다. ■ 함께 보면 좋은 글 ▶ 김윤경 수개월간 가려움증 끝에 대학병원 검사 https://cafe.naver.com/newsnewss/3153 ▶ 테일러 스위프트 AI 가짜 결혼사진에 불쾌감 표명한 ",
       "source": "Naver 카페"
     },
     {
@@ -509,18 +565,18 @@
       "source": "GNews 에스파"
     },
     {
-      "title": "투어/픽업샌딩 견적문의",
-      "url": "https://cafe.naver.com/cheepboracay/866357",
-      "date": "2026-12-06T07:01:35+00:00",
-      "excerpt": "보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑 11시간 전 투어/픽업샌딩 견적문의 고말팩.별핓투어. 레드웨일투어.선셋세일링 8. 각 투어별 원하시는 날짜 1순위 : 2순위 : 9. 마사지샵, 날짜, 시간, 종류, 마사지 시간 : 10. 과거 보자무싸 이용횟수 : 회 (재방문시 예약환율우대 혜택을 드립니다.) 11. 기타사항 : [예약가능 시간] 보라스파 12시30분, 3시, 5시, 8시 루나스파 : 12:00 ~ 20:30(마지막 타임) 타이거 풋스파 : 13:00 ~ 22:00(마",
-      "source": "Naver 카페"
-    },
-    {
       "title": "Boucheron on Instagram: \"The season is in full swing. At the Grand Hyatt Seoul ice rink, Woodz makes Boucheron’s Quatre his own, one layer at a time. @woodz_dnw",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBmc0dOU1JleF91Sy1kbFI0V3owby1uQUI1cDB2bHR1dzhVbmNybGdaWUVSRGtCUXM0UHFN?oc=5",
       "date": "2026-12-06T07:00:02+00:00",
       "excerpt": "Boucheron on Instagram: \"The season is in full swing. At the Grand Hyatt Seoul ice rink, Woodz makes Boucheron’s Quatre his own, one layer at a time. @woodz_dnwm #BoucheronHoliday #WinterinParis #Woodz\" &nbsp;&nbsp; Howl.Link",
       "source": "GNews 近一日"
+    },
+    {
+      "title": "투어/픽업샌딩 견적문의",
+      "url": "https://cafe.naver.com/cheepboracay/866357",
+      "date": "2026-12-06T06:47:39+00:00",
+      "excerpt": "보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑 15시간 전 투어/픽업샌딩 견적문의 고말팩.별핓투어. 레드웨일투어.선셋세일링 8. 각 투어별 원하시는 날짜 1순위 : 2순위 : 9. 마사지샵, 날짜, 시간, 종류, 마사지 시간 : 10. 과거 보자무싸 이용횟수 : 회 (재방문시 예약환율우대 혜택을 드립니다.) 11. 기타사항 : [예약가능 시간] 보라스파 12시30분, 3시, 5시, 8시 루나스파 : 12:00 ~ 20:30(마지막 타임) 타이거 풋스파 : 13:00 ~ 22:00(마",
+      "source": "Naver 카페"
     },
     {
       "title": "网友将aespa与复联5画面剪辑联动玩梗 - 新浪网",
@@ -548,20 +604,27 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuaUhrejVyLVBNX2NjSXduVHlGMURQb0lXTTFVWWFHZWJWaVZsVmxtMlJ0N1NqZE1kSkdCRXBRWVB4cEFJVGplNzBjdHNwSHJCRV8xZlczVW93WXktLS1j?oc=5",
       "date": "2026-12-06T06:18:00+00:00",
       "excerpt": "구찌도 불가리도 반한 에스파 막내…닝닝의 우아한 홀리데이 패션 &nbsp;&nbsp; 스타패션",
-      "source": "GNews 韩"
+      "source": "GNews 近一日"
     },
     {
       "title": "견적 부탁드립니다",
       "url": "https://cafe.naver.com/cheepboracay/866348",
-      "date": "2026-12-06T06:01:35+00:00",
-      "excerpt": "보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑 12시간 전 견적 부탁드립니다 투어 종류 : 호핑 투어 8. 각 투어별 원하시는 날짜 1순위 : 1월 12일 2순위 : 9. 마사지샵, 날짜, 시간, 종류, 마사지 시간 : 10. 과거 보자무싸 이용횟수 : 0회 (재방문시 예약환율우대 혜택을 드립니다.) 11. 기타사항 : [예약가능 시간] 보라스파 12시30분, 3시, 5시, 8시 루나스파 : 12:00 ~ 20:30(마지막 타임) 타이거 풋스파 : 13:00 ~ 22:00(마지막 타",
+      "date": "2026-12-06T05:47:39+00:00",
+      "excerpt": "보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑 16시간 전 견적 부탁드립니다 투어 종류 : 호핑 투어 8. 각 투어별 원하시는 날짜 1순위 : 1월 12일 2순위 : 9. 마사지샵, 날짜, 시간, 종류, 마사지 시간 : 10. 과거 보자무싸 이용횟수 : 0회 (재방문시 예약환율우대 혜택을 드립니다.) 11. 기타사항 : [예약가능 시간] 보라스파 12시30분, 3시, 5시, 8시 루나스파 : 12:00 ~ 20:30(마지막 타임) 타이거 풋스파 : 13:00 ~ 22:00(마지막 타",
       "source": "Naver 카페"
     },
     {
       "title": "크리스 헴스워스 인스타 Next Step South Korea!",
       "url": "https://cafe.naver.com/khantata/926052",
-      "date": "2026-12-06T06:01:35+00:00",
-      "excerpt": "칸타타 : 한동숙 공식 팬카페 대표 12시간 전 크리스 헴스워스 인스타 Next Step South Korea! 8 유퀴즈, 에픽하이 컨텐츠, 에스파 콜라보 출연 예정",
+      "date": "2026-12-06T05:47:39+00:00",
+      "excerpt": "칸타타 : 한동숙 공식 팬카페 대표 16시간 전 크리스 헴스워스 인스타 Next Step South Korea! 8 유퀴즈, 에픽하이 컨텐츠, 에스파 콜라보 출연 예정",
+      "source": "Naver 카페"
+    },
+    {
+      "title": "\"매년 기대하는 디즈니 연말 특집 무대\" 에스파",
+      "url": "https://cafe.naver.com/aljjamoney/670",
+      "date": "2026-12-06T05:47:39+00:00",
+      "excerpt": "알짜머니 라운지 16시간 전 \"매년 기대하는 디즈니 연말 특집 무대\" 에스파 3 에스파 가 미국 ABC 디즈니 연말 특집에 나왔어요. 11월 30일(현지시간) 방송된 'The Wonderful World of Disney: Holiday Spectacular'에 4인 4색 공주로 변신해 출연했어요. 무대는 플로리다주 올랜도 월트 디즈니 매직 킹덤 파크였고, 'Santa Baby'와 'KISS N TELL' 영어 버전을 불렀어요. ─── 이... 켈리 클락슨, 매디슨 비어, 앨라니스 모리셋, 앤서니",
       "source": "Naver 카페"
     },
     {
@@ -572,17 +635,24 @@
       "source": "GNews 韩"
     },
     {
-      "title": "\"매년 기대하는 디즈니 연말 특집 무대\" 에스파",
-      "url": "https://cafe.naver.com/aljjamoney/670",
-      "date": "2026-12-06T05:01:35+00:00",
-      "excerpt": "알짜머니 라운지 13시간 전 \"매년 기대하는 디즈니 연말 특집 무대\" 에스파 3 에스파 가 미국 ABC 디즈니 연말 특집에 나왔어요. 11월 30일(현지시간) 방송된 'The Wonderful World of Disney: Holiday Spectacular'에 4인 4색 공주로 변신해 출연했어요. 무대는 플로리다주 올랜도 월트 디즈니 매직 킹덤 파크였고, 'Santa Baby'와 'KISS N TELL' 영어 버전을 불렀어요. ─── 이... 켈리 클락슨, 매디슨 비어, 앨라니스 모리셋, 앤서니",
-      "source": "Naver 카페"
+      "title": "지드래곤, 에스파 앨범 지원사격⋯신 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQlk1eDNRankzbnctZm5BZmdUT2pfUWhZM2JDaEtQMnljTDBxSi1qVzc4VndoQndyVENQRFJPYXNQa01FYmFFWkFLdFZSR1ZKRVBMcDUyVmNTV2RLcFV4Y2cyNm51eFE0?oc=5",
+      "date": "2026-12-06T05:07:59+00:00",
+      "excerpt": "지드래곤, 에스파 앨범 지원사격⋯신 &nbsp;&nbsp; 이투데이",
+      "source": "GNews 近一日"
     },
     {
       "title": "에이티즈,수지가 사랑한 모로코..지금도 K-드라마 촬영중[함영훈의 멋·맛·쉼] - 헤럴드경제",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjdkRBaXN2NFVTWHk5a0pfUVpWbkVFajFITEktYkdDcjNoRUFGeGhneTc1bzVyTVNDREx0R3NZWm51VVJEbGt2eW95dHBZTVQzZXViVWdHek1oT2NEZHpmaVZvbw?oc=5",
       "date": "2026-12-06T04:45:33+00:00",
       "excerpt": "에이티즈,수지가 사랑한 모로코..지금도 K-드라마 촬영중[함영훈의 멋·맛·쉼] &nbsp;&nbsp; 헤럴드경제",
+      "source": "GNews 近一日"
+    },
+    {
+      "title": "[리뷰] ‘아는 형님’ 에스파, ‘파워 당당·끼 만땅’ 요즘 아이돌 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lYkU0bFB0MlFvRHJvQUlCNFk5TWZHdWE5eUZESWZLbFpWUUJVN0tZcExRandod0xyRGFzcTNVTXRMVVpkYWR5aUpnU2pDLXpoQ1pxdw?oc=5",
+      "date": "2026-12-06T03:03:30+00:00",
+      "excerpt": "[리뷰] ‘아는 형님’ 에스파, ‘파워 당당·끼 만땅’ 요즘 아이돌 &nbsp;&nbsp; JTBC",
       "source": "GNews 近一日"
     },
     {
@@ -611,7 +681,14 @@
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aRXkwektxb3YteWp2LVJPNDBrUWpaWDlNYzFadGVuVUpWVU5UVjEzZGQwYnJPQlZHU2w4?oc=5",
       "date": "2026-12-06T01:07:36+00:00",
       "excerpt": "#에스파 #카리나 완벽한 미인상의 미모 고양이 얼굴만 줌인~🫶🏻 #aespa #KARINA #유지민 #포토타임 #phototime #shorts &nbsp;&nbsp; Howl.Link",
-      "source": "GNews 韩"
+      "source": "GNews 近一日"
+    },
+    {
+      "title": "Park Min-young apologizes after fans are barred from filming fan meeting - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVhDTFVfVnhzaGxZNzcwd2ZUQUhqZGRRUmwwT0JxNnQwRzVIVm5NcEdiNTFjNHFZMXowVDk4T2dackh0dTkzUHRTaEdFckNfX3VXaFlXVm45Y0JNTF82SFgydk93NWxibHNIRjhSVDNMd0lxT2VwbHNuU3FLSUxaNl9zUkt1SXZl0gGcAUFVX3lxTFBBaGdmaWhRV3J5d3FGX21kU0R4UXFfSmw1bTRjS1ZxcnlPS0NCVHhQRUxJZGFNOHlxcDdQNHNRR3VZQXFkdXRFVnl2dVBmMml0NGVLWFA3UHVQYzA5WnhyMHMxd19DZ0liSXpVUWNoMDNlb01tcDNHMWljX0lEYm9OWERQMUVxaXNLaEpGLWFhOENleGpqM09ISFprOA?oc=5",
+      "date": "2026-12-06T01:00:00+00:00",
+      "excerpt": "Park Min-young apologizes after fans are barred from filming fan meeting &nbsp;&nbsp; Chosunbiz",
+      "source": "GNews 近两日"
     },
     {
       "title": "에스파 닝닝, 빈티지 필름 뚫고 나온 ‘고혹미’…감탄만 나오는 드레스 핏 [스타★샷] - 스포츠월드",
@@ -619,6 +696,13 @@
       "date": "2026-12-06T00:54:56+00:00",
       "excerpt": "에스파 닝닝, 빈티지 필름 뚫고 나온 ‘고혹미’…감탄만 나오는 드레스 핏 [스타★샷] &nbsp;&nbsp; 스포츠월드",
       "source": "GNews 韩"
+    },
+    {
+      "title": "Aespa will hold an encore concert in Seoul.\"2024-25 aespa LIVE TOUR – SYNK: PARALLEL LINE – ENCORE\" - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zemplVXdEempESGVFTVpxbjJXTlA2OXIzb2dadzZFSHh4bUZJeklpeE10VkVQMlpkVzF5UEozOEpHU0FBT0JkVXItd05jbm1BdVh5SQ?oc=5",
+      "date": "2026-12-06T00:42:38+00:00",
+      "excerpt": "Aespa will hold an encore concert in Seoul.\"2024-25 aespa LIVE TOUR – SYNK: PARALLEL LINE – ENCORE\" &nbsp;&nbsp; 매일경제",
+      "source": "GNews 近两日"
     },
     {
       "title": "에스파, 8월 월드투어 돌입⋯내년까지 - 이투데이",
@@ -646,7 +730,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtYkFUYUJZb3JxWnFsb3JtazlRc1A1dnlPZ2Uxc0VUc0lJb2J3c1hUSzExd2wwLTFwVjgxQ044aUpBWXM0cTBYa0I1Q2NJQUphQ0tiVHVUX2hDekdhWDRocmpnSEE?oc=5",
       "date": "2026-12-05T23:46:00+00:00",
       "excerpt": "\"Impossible to Look Away\"... Karina's Santa Girl Look Takes Over Algorithms for a Reason [Experiment Note] &nbsp;&nbsp; 아시아경제",
-      "source": "GNews 成员"
+      "source": "GNews 近两日"
     },
     {
       "title": "\"안 볼 수가 없네\"…알고리즘 점령한 카리나 산타걸, 이유 있었다 [실험노트] - 아시아경제",
@@ -663,25 +747,39 @@
       "source": "GNews 近一日"
     },
     {
-      "title": "[연예] 에스파 카리나 - 인벤",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeGhEOEpaY1NnS3I1UEJqaXFNRTNrME9ZMmM5TkpzUnNVT0tpbGpSeTc3dXVtbVJZeDRSSTM4QVRtTldQT2JycTVrR3hSM0dxdEtYV1g4emdabGhkeUxxQzBn?oc=5",
-      "date": "2026-12-05T20:56:13+00:00",
-      "excerpt": "[연예] 에스파 카리나 &nbsp;&nbsp; 인벤",
-      "source": "GNews 近一日"
+      "title": "Nayeon performs “SHiVER” at OPEN! DREAM WORLD Music Festival in Kaohsiung. : TWICE - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAybm1QVFpxUnJjMnBlSExkV3lWWUE3T19YQjh6Y1BRcFEzSlZEb1NIQ2ptVDI3QWc0ak9oRUstZi1RVDk2UFhaZktLSGtzcURuZFY2d1NENDh0SHR0Z1RnSzZNTzlTanhpVnc?oc=5",
+      "date": "2026-12-05T20:00:02+00:00",
+      "excerpt": "Nayeon performs “SHiVER” at OPEN! DREAM WORLD Music Festival in Kaohsiung. : TWICE &nbsp;&nbsp; Complex",
+      "source": "GNews 近两日"
     },
     {
-      "title": "[연예] 에스파 카리나 - 인벤",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBd0h2TWpWS3BUMk1QWGhIbzVxbUhZMm1vYmdoQU9wOWo0enQyY1hOR1BjbDJWckdVRUNzYXJSODdvZ0FHb19jNEhOWDI3V21fWVpJWWI4Zk5IelBy?oc=5",
-      "date": "2026-12-05T20:56:13+00:00",
-      "excerpt": "[연예] 에스파 카리나 &nbsp;&nbsp; 인벤",
-      "source": "GNews 近一日"
+      "title": "Transgender Star Speaks Out On Assault And Ex-Husband’s Transgender Accusations - Koreaboo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEl5QTM1WFFIdloyZy1qdzUzS0kyT21xNmlRT0plblhJaC1VVmE1UmtUUGw5NnU3RUVVZnpmeF9GOHE0YUR1akxzb3FqYVJzbUdWRVlWV1FqMkZZNjZhcE1iOWlhbFF1UTZZVVRHMk1pR3Y3M1p2b2hDS2pCNnJaaDNqS0VHX01ZTC1sRGtR?oc=5",
+      "date": "2026-12-05T16:46:48+00:00",
+      "excerpt": "Transgender Star Speaks Out On Assault And Ex-Husband’s Transgender Accusations &nbsp;&nbsp; Koreaboo",
+      "source": "GNews 近两日"
     },
     {
-      "title": "[연예] 불가리 행사 에스파 닝닝 - 인벤",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uekVGOWdKb0JVVjBJWmxDcEJlTzVOb1RIZHVKSEpfWXlxRzJzOXZIbVgwRWZVTXVVTUxIdGVBZWtBQ0I4REpJRVBySEhDcmJQZ3drck90X2ptYXJlbUNJ?oc=5",
-      "date": "2026-12-05T20:29:35+00:00",
-      "excerpt": "[연예] 불가리 행사 에스파 닝닝 &nbsp;&nbsp; 인벤",
-      "source": "GNews 近一日"
+      "title": "Cosplay Of aespa Karina’s “Santa Girl” Causes Uproar - Koreaboo",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHY3N0IwQVlreUNSSE9sS0dFc2dybkhmZGVJNnllQ0M4MGdpZ0J3SWVFN3YyTXdmZ29kM3Q5cS1GQ2dqZzRCbHBnX2R6WnFDNGU4WU15RjdxbGI2Wlc0ZHZkdVNsTFE3V3VQNm41Q1o5VnNkdXZFZm5RYUFjRHlqV1lB?oc=5",
+      "date": "2026-12-05T16:24:00+00:00",
+      "excerpt": "Cosplay Of aespa Karina’s “Santa Girl” Causes Uproar &nbsp;&nbsp; Koreaboo",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "Rosé launches her first Wildflower case collaboration, themed to “new trick,” with a lollipop design. : BLACKPINK - Complex",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aY1YwUm1KUTBCQTZ1dlBwYmY2MjZJNUdkWGVnYmh4MU1ZV1BodkgxX1FoZFdsbUtPWG1VX29rMVE5Uy1JRUlYR0VyTHFwQ3VXRERNUGVoYnJMN1lVQTkyTVJYeGVidzhnZndUNkFzRQ?oc=5",
+      "date": "2026-12-05T15:00:03+00:00",
+      "excerpt": "Rosé launches her first Wildflower case collaboration, themed to “new trick,” with a lollipop design. : BLACKPINK &nbsp;&nbsp; Complex",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "Karina at aespa’s 261128 fan meeting. - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52bDU2TzR0RGRJX1JOWWNZSmhGNXZJOUxJYnh2LWtGbVhMVl93NmgtZ0ZvZ0ptSndKQUQ1ZWdSY3dzZXhlS3NraGFublB2T3lVLXdVUnRMRks5VndaSXpVeGhRWmhvZVNrbFE?oc=5",
+      "date": "2026-12-05T14:50:02+00:00",
+      "excerpt": "Karina at aespa’s 261128 fan meeting. &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "aespa将于12月7日和8日会见雷神与美国队长 - 新浪网",
@@ -705,6 +803,13 @@
       "source": "GNews 에스파"
     },
     {
+      "title": "Plastic surgeon faces backlash over video analyzing aespa’s Karina - allkpop",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUhDbUk0SHNMdnpDM29PVE41eGduWnRmVHZTZGxXOTB5MHdETnFvRHFUSXRna0FxR29vdmVTYm5iU2hpTnRyVnc1bGpObVBZWUczNll4ZERfaHZDV1I5Y1VnXzlTS3h4dll3eG9uVGMtWEJEeENzbnI5MGZURnZOcTE2M1ZHV1ZlbnhGNmdMazdNazREdjl3UWRMZkkzSEh1N3hGSjlKUkM?oc=5",
+      "date": "2026-12-05T12:57:18+00:00",
+      "excerpt": "Plastic surgeon faces backlash over video analyzing aespa’s Karina &nbsp;&nbsp; allkpop",
+      "source": "GNews 近两日"
+    },
+    {
       "title": "에스파, 화제된 산타복 입고 사랑 가득 인사 “우리가 있어” - 동아일보",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UXzdkUVAtUmVGNkVyY2lTYWg0cWNibkZOTnFRWTljeDAzS2ZuazZXbWQ2WGV2Qm04eURwcjhXT3drcUhneGNqX1dSV3dyc1JqclR2dkF2TGhxRVBwUFJSSlRNQzVYb0NnT2VPV2FSdmJ1eXJibmZDM0x0c3QtUdIBZkFVX3lxTE1yZkM0MThGYXk4NTlmMWVuYnFIalRHbmNpUzVDc1pTWG5kS3hCRDkyTlEtSm1KWkVMMnAwelNLb3A0ekMxeFBDZjFSd3RaWmJ6dktIMnpURnAtS2hmeU80VnFYSEg5UQ?oc=5",
       "date": "2026-12-05T11:51:00+00:00",
@@ -716,13 +821,20 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84aC11b285STNzTE54ZW1MSVZwaU1LZnlmVEw5c05KOTFvMEdaQzhZVlBvd3pPSDFwbTRUckd4dnc2NExlM3Q1akl2bWJYc003bFIzRg?oc=5",
       "date": "2026-12-05T09:57:25+00:00",
       "excerpt": "Blonde Han So-hee Says “Endless Love to the Princess” After Black-Haired Karina Calls Her a “Beauty” &nbsp;&nbsp; 매일경제",
-      "source": "GNews 成员"
+      "source": "GNews 近两日"
     },
     {
-      "title": "aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響（モデルプレス） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JckJZZXcwck4wdjlOamdvT0d6NEZucU81aHFWeFVjY25XeWl2SWJOOXJWVnFTNi14NjFOZ2llUy1Pa1hicmFDXzBOQVRfdl9QM2pQazRIVGJBRnNJWlRiNElMZTctSm0ydzg5NngxWlBuQ3dETGJZQnNQbzhYbGs?oc=5",
+      "title": "aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響 (モデルプレス) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUFKTmt2STRuWXZxSGh0UUYxNm1aMExxMHVMNjM1a1Y1X1AxMU81NVhLbmdyMWFFYXpjQ0ROTFZIN0NWcUlqNGI0dVltTUlwWmZoX1hJSTY1TFVxb0tHWDEyMWZ1RjJDV2tCaWNIR1pyUXFvUWlIYWFLN1BGRERNem82MDFTSVQtMTh3ZWV3?oc=5",
       "date": "2026-12-05T09:55:15+00:00",
-      "excerpt": "aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響（モデルプレス） &nbsp;&nbsp; Yahoo!ニュース    aespaジゼル、天井の鏡越しに撮った入浴ショットに反響続々「ドキッとした」「もはや芸術」 &nbsp;&nbsp; モデルプレス    aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響 (モデルプレス) &nbsp;&nbsp; Yahoo!ニュース",
+      "excerpt": "aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響 (モデルプレス) &nbsp;&nbsp; Yahoo!ニュース",
+      "source": "GNews 日"
+    },
+    {
+      "title": "aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RTHRSRWxrQVFlU1c3TXdXODV6Y3JOUkJ4N0lfakVNUjhYTzhEVFEtX0ZSY2tmLVAwRndDNWFMZWo0eHZqVFNNeFJaMUFQZ1BrMDZ0TTl3ODFlZloxZkNuamxfYWxSZw?oc=5",
+      "date": "2026-12-05T09:55:14+00:00",
+      "excerpt": "aespaジゼル、ショート丈トップスで美ウエスト際立つ「スタイル良すぎ」「おしゃれで綺麗」と反響 &nbsp;&nbsp; Infoseek",
       "source": "GNews 日"
     },
     {
@@ -786,14 +898,28 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbndsYVdBSjFtSEdnZ3UzYlRycE92Q080RnVOUFQ0b3o3NHhLTGR2VXM2eFVnT21fcmN0U0xnc1NlbVVxY3cyWkNnSTUxV0g2b3BKekVtSVVkcnBsQ2gwRm9GUHNob0xFbWRGSm5JZUw1UFMtdDZrRnBNc1hNY2xjdm1Za3BUQzNnM3NTZE5R?oc=5",
       "date": "2026-12-05T06:23:42+00:00",
       "excerpt": "Karina Shows Flawless Beauty With Slicked-Back Hair &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Karina —aespa Member Stuns Fans With Flawless Slicked-Back Hairstyle - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jSTJ2ekJveDhZWDJ0V29TMldqM0I2ZjBNXzVTUTNfSEVHeWltUVJCX0tTUU43TEM1Z1NKQ2E4UVY0bkU1OW85VWxzbmVhSi1INzh2VHk5VEdHQk52UmU3c2lJdTk1Q0FrdlZXTGQxSQ?oc=5",
       "date": "2026-12-05T06:09:49+00:00",
       "excerpt": "Karina —aespa Member Stuns Fans With Flawless Slicked-Back Hairstyle &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
+    },
+    {
+      "title": "Karina draws attention with slicked-back hair and striking holiday photos - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUoydS1RR1BCcHQybEZuX3hITmZhTGtVbFZKS2kybklXYkVyZHMxUDNEVkhrSVRxZzhQQnB4RkFMWjg4amNSN2t4blFfNjJFdktzUXFxcGp5V3RUWWN3c3VzTUY5X0JtaGMtd29wTXdObjN0Vlo3SWxQLWRBZ3A5akhCR29oaXBt0gGcAUFVX3lxTE5GSi1STmxmYjAtSU4zVmkzSUdQY3gxcXNPUzh4dUQ4MUpxbzIyWHFXWDJYbE1SR09aY0k4ZTd2bEVhcjlHZkQzLTBSTU1BV0xHWmMtbmp4OXhuNWY0X3lsOGlsQ1AzSGxuV25ScGxRc25TZm9lSlVuZFdvQk1rdUJhWXVmY01YQm5mWE9hWFBfTFJUZU5Zc2oxZHFySA?oc=5",
+      "date": "2026-12-05T06:01:00+00:00",
+      "excerpt": "Karina draws attention with slicked-back hair and striking holiday photos &nbsp;&nbsp; Chosunbiz",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "From G-Dragon to Stray Kids’ Felix: How K-Pop’s Male Idols Are Breaking Fashion Rules and Redefining Masculinity - Dojeon Media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1ZBSDlSU09VVmlzU3ZLN3lhME5rdmtyUHhPLWVDbmcyc0pVcEJ5bGxaNlJheGl3SWRxQ2F6R0VwZ3hTR0pHazh3YTgtTlJiRlo0Z0ZlMllPNWFjeTJsa0ZlZEV0Skl0UmhIX3daT1JraU5QcmEtU0RrSmVvb3JBeVUxckY4NkpHTnFkc2l0c1pCby1mNmluZnp6eUFWci01Rzl0Z1NRNGtYcllyZGx3X0NlVm1JYXVLNEhweWVEd3dkRENHLUlYQVR6TQ?oc=5",
+      "date": "2026-12-05T04:42:28+00:00",
+      "excerpt": "From G-Dragon to Stray Kids’ Felix: How K-Pop’s Male Idols Are Breaking Fashion Rules and Redefining Masculinity &nbsp;&nbsp; Dojeon Media",
+      "source": "GNews 近两日"
     },
     {
       "title": "aespaのKARINAとハン・ソヒ、SNSでの“美女たちのおしゃべり”が話題に - au Webポータル",
@@ -866,11 +992,39 @@
       "source": "GNews 韩"
     },
     {
+      "title": "Daniela shares new photos from inside her new car. : KATSEYE - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfdGRmSmFxbjNGNlQyQkotMHZXdVBvYmk1RW85WTdlV3NyQ0J0MjhwUFRzUkkzRTFSU3EzYURpa1ZHVjFNOGhUamxnaEpicTg5STlIWHQ1VFRCdVBHMEtoTEk0ZXFzSk1NN1E?oc=5",
+      "date": "2026-12-04T23:50:02+00:00",
+      "excerpt": "Daniela shares new photos from inside her new car. : KATSEYE &nbsp;&nbsp; Complex",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "What Is Religious Psychosis? K-Pop Idols’ Beliefs And Fan Perceptions Remain A Hot Topic - Koreaboo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJxTDhDSEM0NXNXUVF6cDEycndDYW9VVXQ3SUk4anhhZ2kydmd4Qmw5eVBnM1JNS2tvNDdTdkhBYlFkZHhUaERkZ1pTNmQ5RlJDbllpakFkamxITnhZSVREbTcteGlwQ1BITWhNRUZPWmpqV1UwNHU3aTNOSVZjN19ma0RVUUNwVXhaeC1VdXhsd1p6OUFxVzlYYUQ4a196V05DbmI?oc=5",
+      "date": "2026-12-04T23:32:06+00:00",
+      "excerpt": "What Is Religious Psychosis? K-Pop Idols’ Beliefs And Fan Perceptions Remain A Hot Topic &nbsp;&nbsp; Koreaboo",
+      "source": "GNews 近两日"
+    },
+    {
+      "title": "BTS Member And Beautiful Actress's Dating Rumors Resurface After New Update - Koreaboo - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FbFZsUXFZYlJpcGRLdVJSaWYwN3JWLW0wNjJDNE9jMmUwdVJ0bmpGWHhfVjR2QVVlN3dz?oc=5",
+      "date": "2026-12-04T23:31:23+00:00",
+      "excerpt": "BTS Member And Beautiful Actress's Dating Rumors Resurface After New Update - Koreaboo &nbsp;&nbsp; Howl.Link",
+      "source": "GNews 近两日"
+    },
+    {
       "title": "宁艺卓NINGNING_Lemonisle - 新浪网",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DdExreE5FbDM2LWJXM0c3X3VjNWpGeDItemw0anp2ZDhpQ29ONEFzZHZHdjdxMWVWYVVuRVJUSXdLeEZhdHljcFpsNF9qN1dka24tSEtIc2c5WkhOTGZpUkFLaw?oc=5",
       "date": "2026-12-04T22:34:00+00:00",
       "excerpt": "宁艺卓NINGNING_Lemonisle &nbsp;&nbsp; 新浪网",
       "source": "GNews 中"
+    },
+    {
+      "title": "Han So Hee and aespa's Karina have a visual-worthy encounter, sending fans Into a frenzy - allkpop",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGIyMnJVVDhaTy04eWFvV1JsQnM0S2xjTzBHcy02ZUtCQVhEZENBMFBKdVpEMjI1ZzllV1lncUpJNlZEQjlGQ09HMmVtbVlfbVlhb1BWLTQ4d2t3V0VtUXhOaGxwTm5YOGxvVFFIODhsTmNKZjNSdEdiZjktX00xeG5iRzRsYzJqRWxtbnR0Q1RISFZMUkUwSjdqVlhTemVfX3U1UFZ5aWhUblZYdE1NbjhTdE9idUNnOGpabDdUckdIcy1l?oc=5",
+      "date": "2026-12-04T22:24:11+00:00",
+      "excerpt": "Han So Hee and aespa's Karina have a visual-worthy encounter, sending fans Into a frenzy &nbsp;&nbsp; allkpop",
+      "source": "GNews 近两日"
     },
     {
       "title": "aespa｜ミュージックステーション - テレビ朝日",
@@ -884,7 +1038,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80ajl4RHM5MFZVc3Zuak4wZmY4V1JqcG8wNXA5OVdPOTQxWHY3M3h3RGhFeVZrRkpKRUVzakp1Q0tSTV9XR25XaWJITXlLc1NEVzlrUkhqdjV6aXdzN0l0Nk5DVnBqdG1NdUE?oc=5",
       "date": "2026-12-04T15:20:01+00:00",
       "excerpt": "aespa releases NINGNING’s new ae:scenes behind-the-scenes video from her W Korea x Gucci shoot. &nbsp;&nbsp; Complex",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Celebrating the Holiday Season in Hangzhou with #Bvlgari #aespa #æspa #에스파 #NINGNING #닝닝 #Bvlgari",
@@ -919,7 +1073,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1poVmU2eHRyTWVxTmlzMERhdVZiTW9Wcks2eklhUHhCRlhCaTBuRFg1SmlRbkp4Q0ZJSVN5aXhyODh6emNNWFhiZDVmZnNVNkpIbWM0WldzSFlKcXhVZTAwWlU3WG9CekNkdDVzNlM2ZnM5U2d2dlg5NkxuTUd4QzBlYURKWWZyNVNUVGlHM2VVcG41U1hRRGJ5czM5UU5OdGtXYmdGOXhFNko3ZXNyUlFENTQtN25nMHduUGVlUQ?oc=5",
       "date": "2026-12-04T13:51:49+00:00",
       "excerpt": "aespa’s Karina Changes Revealing Christmas Outfit After Viral Fan Meeting Appearance &nbsp;&nbsp; Indie Boulevard Magazine",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "[ae:scenes] 지독하게 얽히고 싶은 눈빛 🖤ㅣ에스파 닝닝 더블유 코리아 X 구찌 비하인드 (aespa NINGNING W Korea X GUCCI behind)",
@@ -940,7 +1094,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLWtHVVpwb1JKVzFoTHBpS3Rfd1UwTDVrZWFPUjJvSnZWX3JqckliWm90eEVsVEU1NlVabFpEcEpxUUFnNzR4ZkoxNXFRWlY4aWRiMi1zR2YwY1pCNGJnUV84ZHlDdGlDNVZjR2NaelZVeTc3VUJNc0FNYk03eUFtcEJyWQ?oc=5",
       "date": "2026-12-04T09:32:17+00:00",
       "excerpt": "Kim Gyeran's Santa Girl Parody of aespa's Karina Has Fans Nearly Throwing Phones &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Han So-hee and aespa's Karina pose together in new year-end photos - 아이즈(ize)",
@@ -985,6 +1139,13 @@
       "source": "GNews 中"
     },
     {
+      "title": "aespaジゼル、天井の鏡越しに撮った入浴ショットに反響続々「ドキッとした」「もはや芸術」 - モデルプレス",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44ZmZRQkt3d0RaN3p3amUtR2JxdUQwTTFaeGRyZDl3TVgwZlVjRDQ3Wm5lWDRZTVduQXZNOVlxaWRDbHBzVVBoNm5DTk5NZ9IBSkFVX3lxTE5YS0ptcnd1cHpxNWxpeW9xV2VITTFGdmhBNTZTSEJzWkdYTVNJby0taWVpU1VzQ2FLcU03S182T0FHSjBKYmtkbkNB?oc=5",
+      "date": "2026-12-04T04:59:01+00:00",
+      "excerpt": "aespaジゼル、天井の鏡越しに撮った入浴ショットに反響続々「ドキッとした」「もはや芸術」 &nbsp;&nbsp; モデルプレス",
+      "source": "GNews 日"
+    },
+    {
       "title": "“サンタ衣装が話題”aespaのKARINAの身体を分析？整形外科による評価動画に批判の声（Kstyle） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIZFV2ME5lckFtUjZxbGFJQ2otcS15YXFpMGFvWFVKUUZJT0J0eV9fZUFYLWRjV0dZSnZpVEtIVFlDQ29OTnFtMXdLUGhtcUp0VFlEenJzX3JwU3JXMU9fdS13VnhkVUdnUzJzWXl5dmV5aU1WeW4zZ2RBWFZUYk0?oc=5",
       "date": "2026-12-04T03:12:18+00:00",
@@ -1013,6 +1174,13 @@
       "source": "GNews 에스파·成员"
     },
     {
+      "title": "에스파 닝닝, 매혹적인 인사 [포토엔HD] - 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZmU2M3pPVXdQT1UwMFpwbkJVMGM2RnZ6WVVrSTVNMUc1eEFtdG1WWnBOUVRWV2hvRHNhMXVmZEhEWTVkZmRTT3M1YjBRSXk5aVoxTFBWVDRZSHV1Vzl4WHkyRkoyTjFP?oc=5",
+      "date": "2026-12-04T02:43:45+00:00",
+      "excerpt": "에스파 닝닝, 매혹적인 인사 [포토엔HD] &nbsp;&nbsp; 뉴스엔",
+      "source": "GNews 에스파·成员"
+    },
+    {
       "title": "에스파 카리나, 무릎 꿇은 스태프 보자마자 보인 행동 [소셜in] - iMBC 연예",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwczV4VEhNZmY2S2MwRDF6NGZjeG9INGxsdTk0WXhxb19CUWVrQWp6eWlYUEpqWXNmX1ozamFYRGlIMU1SZ0c2am42Zlk1bkVOOXBMcWFiXzMyMGpDZy1JQQ?oc=5",
       "date": "2026-12-04T02:30:00+00:00",
@@ -1027,6 +1195,13 @@
       "source": "GNews 韩"
     },
     {
+      "title": "\"워낙 가슴 큰 분\"…카리나 몸매 품평한 성형외과 의사에 네티즌 '분노' - 엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13WWtMcVh4OWhzRnlNTUpCN0tUQXNvTi1DdkRKWjVaT0ZaeEF2Q0ZMaWZCa2pJMEVPM00tSng2eUdTcUJYeWx0aE1waUU4aU8wYWxjUA?oc=5",
+      "date": "2026-12-04T01:54:42+00:00",
+      "excerpt": "\"워낙 가슴 큰 분\"…카리나 몸매 품평한 성형외과 의사에 네티즌 '분노' &nbsp;&nbsp; 엑스포츠뉴스",
+      "source": "GNews 韩"
+    },
+    {
       "title": "에스파 카리나, 존재 자체가 선물 같아 (포토) - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlBYSmppa1M5YUJERDZ3cUFzRWIyNVpkMzBZT01UeHNxdXhNWTgxbDlWaXpCbWhtMEV0T2tpdmdWdmNiZmljRjAxMmI3OWdOR3JoS29EZUhjeGRXTU5nOVdRNmtLN3VRUXlOTzhOREZWLTAtN25Rek9BOFdhcVd3ZjZWRE1FUmZFRmtIck5jT3Fvc1nSAacBQVVfeXFMUHl3bjA5cVBWT2t6THg5RDhCV2VTS2dqbmk0S2VUQzd4dTNwRl84Wi0xS2JrR09uNnJiVHF5dWtNRVNOcWRPTWNfQUVFc2VQblVJRlpKYmpDZnFNQnF4REtVM3BoblZvSnhxRWtlQXctWkc1Ql8zY1d6Tk5Wb0g4NnNRUWQxSEVNeWs1SmFTLWx1UkIwbzJDZWZ6Qkk3RWp0SFh2MFpreUU?oc=5",
       "date": "2026-12-04T01:31:00+00:00",
@@ -1038,7 +1213,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVlQdHR2UGt2WTFMcFRiWVhuYUZkN3JOUUhfUzg1SVVlakdlZUt0clBwTXptdTV4eEd3X2dqTmtyeWJCdHBCU21iZzBSWVlBbEg3WkFFdXFSelNkeF9CSUIzRUtpQ3U0MjUxdWRtbk1WbGZ2NXRrMEwwYUZMcW1TYnU4VnVXSlpU0gGcAUFVX3lxTE42TE00ay00M2pmTEUtNmlNNzFDZk1JMDZMWVZnUzJMUEZmSDRfQlFTUXUweXI1dk5wRDNKN1BXT3FJTnlrcEY0SkxnUTZuMWliZ2hqY3Y5T0p0bXRua253cE5WZS1EZzBOOUdyUXFoVDBScjFyY3dLSXZzN3k2elJPbmRJY1hNckxkM0JhRVpvQTZBRVZCRXh4UzNvbg?oc=5",
       "date": "2026-12-04T01:20:00+00:00",
       "excerpt": "Han So-hee and aespa’s Karina meet at Seoul jewelry event &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa与克里斯·埃文斯、克里斯·海姆斯沃斯在韩国宣传复仇者联盟5 - 新浪网",
@@ -1069,6 +1244,13 @@
       "source": "GNews 成员"
     },
     {
+      "title": "'산타복 노출' 카리나, 초미니 입고 또 화제..무릎 꿇은 스태프에 보인 행동 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVpBR0M0dlp0VHNnRlRXWDJZU053R3VuTXR0YWZ6UVJzYWtfRjhKWUpCRFoxSW5QdFBtSDVrVzI4Z3hNQWdYOVpZeTZhX3lUUU95bDJYLWVQeWl5Y1g4M0xmNVZIamFTTXJGWXJ3cVB0UmF0M3QxMV9HaURpTFExREEyY1E?oc=5",
+      "date": "2026-12-03T23:58:07+00:00",
+      "excerpt": "'산타복 노출' 카리나, 초미니 입고 또 화제..무릎 꿇은 스태프에 보인 행동 &nbsp;&nbsp; 스포츠조선",
+      "source": "GNews 韩"
+    },
+    {
       "title": "[속보] 에스파 카리나 신체 분석한 성형외과 의사, 영상 비공개로 논란 - 스페셜타임스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtOFlqWjFBbzFZcWxMYnZ5elM4M1I0blhGU285NXMtVTBZT01UNWNyV1BtY0JVRzBpcEZrNkJ5Vng2U043X0JrWkdURkFXVkl1WVVSelZrMGtnamFjOTh4akU0NG5jMzV6R1M0U2FTTmJCbEk?oc=5",
       "date": "2026-12-03T23:54:08+00:00",
@@ -1080,14 +1262,14 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxVGE2YXNhNm1iQXBpV19LNURXYnRITklFeTJfZXNhNHg4NF85V2p0ak9MU2JjX0xUcWRmT3lxQjZMSldKLWl5N1drcTVZaWRULTdsd2RZUjhOMDdURmtTLVV1WGk4SUF3cFdEMllhblN1TEg4RDR4QzZIeVY?oc=5",
       "date": "2026-12-03T23:42:07+00:00",
       "excerpt": "Aespa Karina — All-Black Look Shines at Jewelry Photocall After Santa Outfit Buzz &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Karina Dazzles in All-Black Look at Jewelry Photocall - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0hxa2VRYlhySERnU2F6ZkFVeFFpMjVzZkVzdVdsbWZFcTZpNlZlX3VnMUIxUFRtUi1rTU95MXdCOElCOFBSNTIxNmpOZXhlelFRQkttWXpuUUdVTHZqQTZvclNJQ2hMMXNXNE9jOGFsOUc5cTRxWk9VeGtGZGlxZUU2QTZRWGRPcWM1Qk5B?oc=5",
       "date": "2026-12-03T23:31:39+00:00",
       "excerpt": "Karina Dazzles in All-Black Look at Jewelry Photocall &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "[포토] 에스파 카리나 '겨울 추위 녹이는 눈웃음' - 싱글리스트",
@@ -1129,7 +1311,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXJNZGpJcUgySTVtSzU1UWIweVF6STBrSTJELWw2VU9hRVJNMVVYQmJST25KclZzMTdXSGh1Y3padTZVeHNWcW42cmFaTmJ2ckdmTHRJUHBxSlM4bTV5SlBfU0dJT21MWF83ZnJ1aHBNMlg0elp6UDJhc2R5ZDJGWFRkdDd6QkR0WmR4Q2F3?oc=5",
       "date": "2026-12-03T21:20:01+00:00",
       "excerpt": "YouTuber Kim Gye-ryeon Channels aespa Karina's Santa Girl Look &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa将亮相复仇者联盟5全球首演首尔特别嘉宾 - 新浪网",
@@ -1157,7 +1339,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelZrZmhRbG1rSWR6Z0t0UFFnMXZvTS1VZHdSSlI3eHNLUGJ2NWpuWDdDZVgwRkRwckh1YnM0NW1IYUE4eVZzX3lmeUVRR3FpWjI3a045THdBVHFFdi1lZTNoYzB5NWVoeWR5S2FBdUZqUUNtNVlOUWhQY0txN3dfYmt0bGUwS2Jf0gGcAUFVX3lxTE1RMEZMNXpuVmlfODBzUl9NQ3poOWtCYWxDaU0wdE1IMVpsV3I1NnN0TVNnVWctY1QtTTJfSXMta1NYRHZsMWFVcGV3MGxidmFkUlRPQkVFMzNnSVRrbno2NjJjSDk1OU9sYTRBaGJ5TnFyVEhLNXAxb2JESVpuX09WcENSdmlxZmMxTXFfR2lNMTVYWlF1bXNTTmlMQw?oc=5",
       "date": "2026-12-03T16:20:00+00:00",
       "excerpt": "Kim Gye-ran parodies aespa’s Karina in muscle-bound Santa girl outfit &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "김계란, 산타 카리나 따라잡기…\"악, 내 눈!\" [MD★스타] - 마이데일리",
@@ -1178,7 +1360,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vYjhaTHMwMlRkNlZQbWVTaTZxVnlPUFZMb2Y2bDhPelF0YUZ3X3FMRkc3WUN1U015SVg3NnJYVGh1N3ZodmZldWJ2YlFORDhpNzlKdzI3U29EWnBzYzZpRVNOakdjaVhIZFE?oc=5",
       "date": "2026-12-03T15:00:02+00:00",
       "excerpt": "aespa’s KARINA attends Maison Boucheron’s 'Winter in Paris' opening event at Grand Hyatt Seoul. &nbsp;&nbsp; Complex",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "카리나 ‘산타걸’ 열풍 속 눈살…누구를 위한 외모 품평인가 [왓IS] - 일간스포츠",
@@ -1192,7 +1374,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczB3RVl0NGdZMnBOdDRWSlBEQzhXenpKR3laUzFoMDhtYkQtbUhvbUFId1hfeWxkanhUTFZjWml5OW5kZDcyc0NPNDlLY3k5eFBsUHMyWV82QjhlR1ZOYTVtNjQ3X0RoRDNxeGR6NklvRXctX2hRRDFIY2xndTRyeW1DWk53bDN4MkszeGhR?oc=5",
       "date": "2026-12-03T14:30:10+00:00",
       "excerpt": "aespa's Karina Faces Sexual Harassment Criticism Over Santa Outfit Video &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "[ET포토] 에스파 카리나, '오늘도 예쁨' - 전자신문",
@@ -1220,7 +1402,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5od3h3d0hLNFZuOUw2dUFxUVB3ck9kdGgxX0UtTllxUDdtSGNRNktSa29YVW11bjdBWWZYNjA2LTBMeWZpdmNuXzN5NVM0ZDMwQ0RONUFMUDdfa3dPYjR0NVNNMWdiMXM?oc=5",
       "date": "2026-12-03T14:09:14+00:00",
       "excerpt": "Karina Santa Girl — aespa Star’s Fancam Set to Private Amid Body Shaming Controversy &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "🔥韩网热帖评论翻译🔥 aespa柳智敏宝诗龙站台新闻图 cr.instiz ​​​ - 新浪网",
@@ -1244,20 +1426,6 @@
       "source": "GNews 中"
     },
     {
-      "title": "SM 楼下卡车难引起共鸣，韩粉：省钱支持明年Karina 吧|SM 公司|aespa|seoha|柳智敏|卡车_新浪新闻 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1YUdlcnN0MzFaLVAxbEQtaWotZE83QU41N3laSVl0ekJrSjctNVdtMXBLTjdJZWdQQ2FMbDVkdDFFbmVldmxTODlkdmRpeXcwMEUwanQxQWJUWjd2STZvUU9RWQ?oc=5",
-      "date": "2026-12-03T13:06:00+00:00",
-      "excerpt": "SM 楼下卡车难引起共鸣，韩粉：省钱支持明年Karina 吧|SM 公司|aespa|seoha|柳智敏|卡车_新浪新闻 &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "少女時代・aespaの妹！ミラクルキュートなK-POP新人ガールズアイドルグループ Hearts2Hearts、12/17(木)放送 フジテレビ系｢STAR｣で少女時代｢Gee｣のカバーを日本のテレビ初披露決定 - 韓スタ！",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5TzZEMEJrbjhoYmlOSVhtY29uaEJOSDZmNFBBZV9GLXV3MWtHeTNYSWY2V1ZKYUFhY2ZsQTZocU9fQUJlVFFpblFB?oc=5",
-      "date": "2026-12-03T12:48:22+00:00",
-      "excerpt": "少女時代・aespaの妹！ミラクルキュートなK-POP新人ガールズアイドルグループ Hearts2Hearts、12/17(木)放送 フジテレビ系｢STAR｣で少女時代｢Gee｣のカバーを日本のテレビ初披露決定 &nbsp;&nbsp; 韓スタ！",
-      "source": "GNews 日"
-    },
-    {
       "title": "#KARINA at #Boucheron #aespa #æspa #에스파 #KARINA #카리나 #BoucheronHoliday #WinterinParis",
       "url": "https://www.youtube.com/shorts/xTgQ8iNnN8g",
       "date": "2026-12-03T12:43:00+00:00",
@@ -1272,18 +1440,11 @@
       "source": "GNews 韩"
     },
     {
-      "title": "【多图】「人间 AI」美出新高度！Karina清纯妆容配暗黑穿搭演绎顶级冷艳美学 - KSD 韓星網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DWXVsbS1pLUlDek51UnM0T0E1d0FHRU5jbzhneUdvZHAwT3BlZ1ZpbGx2VUl3LTE0M1ByYWRsQTBFcnVXU19iQ3RmSDBpcXdMc3VucGpldHHSAVdBVV95cUxOVFlIZEROUXhzeFQzUG1va3FQUDBjczJWTDVfZ1lGTkpjRDBMVk9PLU8tZFFqZTlCbGVXbld4SGg5QkhTNUpKUWw3alNpV0tSeFBPWFNkdlE?oc=5",
-      "date": "2026-12-03T11:13:00+00:00",
-      "excerpt": "【多图】「人间 AI」美出新高度！Karina清纯妆容配暗黑穿搭演绎顶级冷艳美学 &nbsp;&nbsp; KSD 韓星網",
-      "source": "GNews 中"
-    },
-    {
       "title": "Aespa Karina — Stuns in Chic Leather Jacket After Santa Girl Buzz - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZ0lFcTVIOUtiOVRKeWRyTTBvNzJGb25hM2dNXzRQTGpfTHhoM01uakZBTXM1MXI1VVdCTXZaUXVLU2FnQ0ZfcjA4b1kwWHRGd1ltcTBDTjFlWHpGU2ZZMi02YUNHbV9lRzRTNVp4bXpSYUE?oc=5",
       "date": "2026-12-03T10:43:43+00:00",
       "excerpt": "Aespa Karina — Stuns in Chic Leather Jacket After Santa Girl Buzz &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Exclusive: Plastic Surgery Clinic Makes Karina Santa Outfit Video Private After Criticism - 조선일보",
@@ -1297,7 +1458,14 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nS0VQTGxud0lfcXk5bXJGUjZ2RmRFUmxLd3RGVFhvMWFGMlZFYWZYdUkwbkJHcnVRYlZ5SjFMQy1FWWIySDF0aWhFZi1lM2xMWWplNA?oc=5",
       "date": "2026-12-03T10:42:20+00:00",
       "excerpt": "aespa's Karina: 'Please Don't Cover It' at Seoul Jewelry Event &nbsp;&nbsp; 매일경제",
-      "source": "GNews 成员"
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa's Karina Attends French High Jewelry Event in Seoul - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52eXY0X0JaTnAzcE5aenpjdzUwc2FRVjNPanFCMWNKNzRfR01TRXVVQUJPa055U3l2dVlDenFMOWF0RDlKdnhUNGkzWFFpWDVXdjI2Nw?oc=5",
+      "date": "2026-12-03T10:42:20+00:00",
+      "excerpt": "aespa's Karina Attends French High Jewelry Event in Seoul &nbsp;&nbsp; 매일경제",
+      "source": "GNews 英"
     },
     {
       "title": "【独自】「サンタ衣装」カリナの胸・太もも品評に批判…美容整形外科動画が非公開に - 조선일보",
@@ -1340,13 +1508,6 @@
       "date": "2026-12-03T10:12:00+00:00",
       "excerpt": "카리나, 이래서 ‘산타걸’ 난리구나..가죽재킷 입어도 ‘청순美’ 폭발 [핫피플] &nbsp;&nbsp; 조선일보",
       "source": "GNews 에스파·成员"
-    },
-    {
-      "title": "aespaカリナ、「サンタガール」以来初の公式の場…レザー姿でも清純美 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHotZ0p1cFVweFhaTm90Y2p6YWpJRVJuZmJ3Zml5dE44d2pWZUhhZVViVm50eXVIZExHYkZkTW13N2VKYUkxSzFBUWhQSk5teGdVNExJUVB4eG5lYWY0NG93dTZGcF9EWmdUd1ZXeVFMTm44MWhzdjRjZVFtVklRNFhiQ2Q5c0U?oc=5",
-      "date": "2026-12-03T10:11:00+00:00",
-      "excerpt": "aespaカリナ、「サンタガール」以来初の公式の場…レザー姿でも清純美 &nbsp;&nbsp; 조선일보",
-      "source": "GNews 日"
     },
     {
       "title": "[ET포토] 에스파, '신이라고 불리는 카리나' - 전자신문",
@@ -1405,6 +1566,13 @@
       "source": "GNews 日"
     },
     {
+      "title": "[TD영상] 에스파 카리나, \\'오구오구에 수줍어진 미모 고양이\\' 시선 사로잡는 올림머리와 숏 팬츠 - 티브이데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ekhiNlREM1NsZm1wR19fRVJqX1ZVTXhSbGJ0TUZYWEk5OGdEbFc4eGoxRGMwUWRGekprVjN6S3VOOGFkVlpHSEoxWDNUenhIUGhERDF3ck4zRU05TGFQS05qdUVZVkxnejJz?oc=5",
+      "date": "2026-12-03T09:34:49+00:00",
+      "excerpt": "[TD영상] 에스파 카리나, \\'오구오구에 수줍어진 미모 고양이\\' 시선 사로잡는 올림머리와 숏 팬츠 &nbsp;&nbsp; 티브이데일리",
+      "source": "GNews 韩"
+    },
+    {
       "title": "에스파 카리나, 미리 내려온 크리스마스 요정 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTHBNU3pJV1NrNEp0LUdSYnoyZTlQX3J1U1ZQR3VBUzNKQWNiVElCRkxuOVZ3NEVGODI2MDZsYnpEMG9FZGg0ODVLLWNhbkNLaWg1blY2dV92d0VZ?oc=5",
       "date": "2026-12-03T09:33:00+00:00",
@@ -1444,21 +1612,21 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjk5N2JZWFktUE9fcWRLM0pxbnRSTjVzdEI3VWZOZW1ZLU5Kb2VpaXJBVEFoSFFSNzUxTUllemRMTjdMQTJLcWNJNWtqZmJNbkgybnJqZ2pBdGJoV0wwRW9YZWFsQ29ZdUxZNG5KUVl0Si1RZVptWG16Z0QwZzJseEdfMA?oc=5",
       "date": "2026-12-03T09:32:56+00:00",
       "excerpt": "aespa's Karina Looks Cute &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa's Karina Radiates Chic Beauty - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG1jSEdzcEUwNW1pNjEyV2Rlc0dobGxydnhXX1NxdENSazlKdXVQc2hwazM1NHdPZDdCclgycW1wTkM2akxQb3Z5RXZfdGh5b0trMDgzc250WWpnZy1YbmxCZWlLejdJLXg0VlRvNWpGRlJHdS1BTjNrc0twLVZwLWRyQQ?oc=5",
       "date": "2026-12-03T09:32:53+00:00",
       "excerpt": "aespa's Karina Radiates Chic Beauty &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa's Karina, Cat - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzl1X1NDcjVXZXBJVVBqWFQ0WlNJeHB1U1lEMkg5SGxNMERQY2JIZ09lRmNkZ0ZDUkV2M0VUcnlvcWloV3R5d2ZIcUJJZktQYm1WYmVYaHZtNFljaXJrNmJZMXYwbXFodEVZSTd3eDBIM3FXb0FUNkoyempwc0xHQXM2SQ?oc=5",
       "date": "2026-12-03T09:32:43+00:00",
       "excerpt": "aespa's Karina, Cat &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "에스파 카리나, 미리 메리 크리스마스 - 뉴스핌",
@@ -1545,11 +1713,18 @@
       "source": "GNews 에스파"
     },
     {
+      "title": "[포토] 카리나, 블랙맘바 - 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUOFFUbG1mQTc3VnNPaWxJQ1YtLXpzYXNzYkVSdlpvWFdpZnJLWEVndTlYRGJzaDZYci13R3VqNy1oSnZBVTN1c05NRVoxSXFUc1dmaVc2V0NUQXQyOVFlb2tNVWU2WWJNR2RkMkdOWXRidlJC?oc=5",
+      "date": "2026-12-03T09:21:00+00:00",
+      "excerpt": "[포토] 카리나, 블랙맘바 &nbsp;&nbsp; 파이낸셜포스트",
+      "source": "GNews 韩"
+    },
+    {
       "title": "[포토] 에스파 카리나 '고혹적인 흑조' - 싱글리스트",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ERmE5cDc0Zi1QZDdiZER0eUZiYnBEMUhBN0l6WS1TX0toYlRlLVNjMHlQTmVhQlliM2pwT25aaS1vWW5PZVJGeTVuZUtrbS04Zl95Z3JTWnlySHJFNTFpTEh0eFNuUQ?oc=5",
       "date": "2026-12-03T09:14:38+00:00",
       "excerpt": "[포토] 에스파 카리나 '고혹적인 흑조' &nbsp;&nbsp; 싱글리스트",
-      "source": "GNews 에스파"
+      "source": "GNews 에스파·成员"
     },
     {
       "title": "[포토] 에스파 카리나 '우아한 흑조의 강림' - 싱글리스트",
@@ -1563,14 +1738,14 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tMktTd3FpLXFQUjQ3OTNVYmt4bzZ0ZmpKWFFPV0h2WTk3cEhvR1hSQ2F0YnQzNTZPWDhHQlF0b2tNNk1mM19KeTNkcEFnVEp1QXRtbzJxOXltRjRVQnZfV1F6d3hPdy0yel9BdU1yNEdJbVk?oc=5",
       "date": "2026-12-03T09:12:12+00:00",
       "excerpt": "Karina — aespa Star Shines Bright as Winter Goddess at Seoul Photo Call &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa's Karina Poses as Winter Goddess at Jewelry Event - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFlLR0pfenJsVFpTVTMtZFBSUlZXY09DSk04YkhaTVNBMzZyZWh4WlRIbndWYVpGblIxcEhucDdweXc4a3lKQmFkQ2JTVjNQZzhoV3Z3bU5rME1mVEE0dExCOGFjOGZWSWt5b2lieGZJUWxXTU92bVJZcHlfVnBhNGlUNWNWU2VRMnRrTldB?oc=5",
       "date": "2026-12-03T09:09:36+00:00",
       "excerpt": "aespa's Karina Poses as Winter Goddess at Jewelry Event &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "[포토] 에스파 카리나 '볼 콕' - 뉴데일리 경제",
@@ -1598,14 +1773,14 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYko2SzJ4NUN2TG5LOFZKRE9pNU5YTHg5dTdfMk5qeW5sdzB1ZFA0LUcwTm5adWhja21feVo1UGFPY2p0cGhuUElNSlhmcTNUNnBYZTRtRVpjOWVpWjJEU3lhU2NJOTdLWXJ5MjdsbGV6bktvYW00SFF2eUlaeVNyTkw4RQ?oc=5",
       "date": "2026-12-03T09:01:24+00:00",
       "excerpt": "aespa’s Karina Looks Lovely &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa’s Karina, Oh, She’s So Beautiful - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeF96c25MSmxkT3oxQUFoMzdVSHVlQ3k0OF81cUcwSUhkNVFfZEZoTlkxS0wzaGNQUlg2MENKamk0SjQ3ajJ3TFVVVzRtdHpPZFNFT2RlOEd2MWt2bWNnVFBvNWZrcnFTTVNJMlRTc3k3T0xqLXY5ZGpLUDNYMTk4QTItVQ?oc=5",
       "date": "2026-12-03T09:01:19+00:00",
       "excerpt": "aespa’s Karina, Oh, She’s So Beautiful &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "[포토] 에스파 카리나, 러블리 - 스포츠조선",
@@ -1615,11 +1790,11 @@
       "source": "GNews 에스파"
     },
     {
-      "title": "[포토] 에스파 카리나, 어머 너무 예쁘잖아 - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDNTOXdVd0IzWU1hd0hwU1NqTGJEY1BVRVMzTWNxN29CR05pRlh6YWN2TlByc1pFbi02eHpjY251SnpKSDlvNkVsd3UwamlrSkhLZHRKZXE3OEFXbmx4M09McFVpNnhPekdVZk04VVlPelA4cW14eHcwMk1FY1dhV05HS1Q?oc=5",
-      "date": "2026-12-03T09:00:19+00:00",
-      "excerpt": "[포토] 에스파 카리나, 어머 너무 예쁘잖아 &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 에스파·成员"
+      "title": "Karina joins celebrity guests at Seoul jewelry brand photo call - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzc5eDZvV1lVcWFlakVoejRHTThLRVRrQU5WQk93dExlcTdIZ0l1R1MyR2czVEdrZHBpVnRGQ1prb2FySjg3ZEM1MWZkX2pLaEY0WkVNbDE0T056Vk1Qc3c0dDhvT0R3OHRCVndLak01WUVpSEx0VnZLTGdMdzJ6WUVWSzdSdWx60gGcAUFVX3lxTFAwVGk1b2tlMHpFSUdBbHZTS2pEMTlFSUpuZ2dvOVJzVkpsQXdYbDEzcFMtZXB3cWo3YlNvbTEwZHVpV2MxVTRiM05BMUxWZFNOeWlBY3QwazNndFB2MTFOTU90ai1MVVZucFZKTWxIMlg1OFZoN1ZNNGJmakdGMXFfMWdsSldXWWNIYU03aHRsNjRPUjJGQU8waUcwTw?oc=5",
+      "date": "2026-12-03T09:00:00+00:00",
+      "excerpt": "Karina joins celebrity guests at Seoul jewelry brand photo call &nbsp;&nbsp; Chosunbiz",
+      "source": "GNews 成员"
     },
     {
       "title": "[사진]에스파 카리나, '반가워요' - OSEN",
@@ -1661,7 +1836,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnVucEpUYjF2VS1tTWFaeS1sUE55c0I2QXZEQ0tySWQtZDg1QWRDNzhVRFhQc3FqTXNhYUROVmFYTk91ajZmZzFMM3o4bUJiYl9DMmNFVVI2WjBCVmVHQVA1MlNaOGE1b2lVb0xDMmpFVnI1TmRFbDMyTmpTOXpoU1lRSQ?oc=5",
       "date": "2026-12-03T08:56:33+00:00",
       "excerpt": "aespa's Karina Makes Hearts Flutter &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "[포토] 에스파 카리나, 심쿵 - 스포츠조선",
@@ -1713,18 +1888,18 @@
       "source": "GNews 에스파"
     },
     {
+      "title": "aespa’s Karina Looks Flawless Again Today - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc29hQ1gzRVRUYXBsTFBnXzVfRmVUb1BMNmYyRGZFS0x3cFBGS3lEdlprRlpYaUVuT21xdDVUSkVqSnlaQVJadWF2WmNVd0ZmSG9BakhObFM2X29ybEFFVGFfRjBWdkRVcG1keVlTek9FMWRLbmV4cnBaWHZEVUkyMkJzNA?oc=5",
+      "date": "2026-12-03T08:49:46+00:00",
+      "excerpt": "aespa’s Karina Looks Flawless Again Today &nbsp;&nbsp; 스포츠조선",
+      "source": "GNews 英"
+    },
+    {
       "title": "aespa成员卡琳娜：“不用遮也可以”[MK图片] - 매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWNFhhd2p1d1VjeWIyVXlkdkplT3lZZEVjU1lpd3VVZngxYmY0N3Y2TUtBT3NlZjJibmNyWWNiekZ2SjFLemlYYVFfOVJJZEd2MUk0bg?oc=5",
       "date": "2026-12-03T08:45:11+00:00",
       "excerpt": "aespa成员卡琳娜：“不用遮也可以”[MK图片] &nbsp;&nbsp; 매일경제",
       "source": "GNews 中"
-    },
-    {
-      "title": "aespa's Karina Attends French High Jewelry Event in Seoul - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52eXY0X0JaTnAzcE5aenpjdzUwc2FRVjNPanFCMWNKNzRfR01TRXVVQUJPa055U3l2dVlDenFMOWF0RDlKdnhUNGkzWFFpWDVXdjI2Nw?oc=5",
-      "date": "2026-12-03T08:45:11+00:00",
-      "excerpt": "aespa's Karina Attends French High Jewelry Event in Seoul &nbsp;&nbsp; 매일경제",
-      "source": "GNews 成员"
     },
     {
       "title": "[사진]에스파 카리나, '크리스마스 선물 같은 등장' - OSEN",
@@ -1780,7 +1955,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHZDQXZmRDdyM2ppa01YY3hWSDZlTVdUaWl0UTMzNkpOUndFNXZvYUx5X1ppdnZibUs3TlVEYlpqSkpQYXZaMDc5bVJrTzhjUVoybTFxQXBhVXp4bmZUakxxSHlJM3g2RmI0VXRMTG80ZjYtRXZmcFBYQU5MWnIweTlsbDBKblhmTzBfbGx3?oc=5",
       "date": "2026-12-03T08:30:47+00:00",
       "excerpt": "aespa's Karina Draws Outrage Over Plastic Surgeon's Body Commentary &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "“남편이 안 봤으면”…에스파 카리나 ‘산타복’ 직캠 분석→도 넘은 ‘외모 품평’ 논란 [MHN:픽] - MHN스포츠",
@@ -1794,7 +1969,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVEM0d09EZnVUWkl2MlByaE1tS0VhV2RoLXFKazNPZWZXckNoRGxhb0xuV0RVeGo4SnNDV0F2ZTRUMzZ3V0tzVE9zSWxMS2R5ODN2U3VmTjlSU013MHVCVnNxU09xblFfVTQzVVBZb2VLTFBYWHc1QjlIUmRLRHBkd3V3dDBiUktH0gGcAUFVX3lxTE9jOGtXcWFtcS1KRTNja3M1Rk9zWjJJTFdSWmJBa19YdUh1a2hiZnNkTWo5YmRzUmJmS0FYcU1ONk1ESVB6aDFoYUF3cFQ1ZWxBb21MNFBpSHdpZ0oxOG53WlE5YWt5RDRPVUl0Nzc3djJLa1dhZnpyQkdnSThCRWpuSVVUbXBjbTB6blA2bFRmbk55ZzAtR0lERGN0NA?oc=5",
       "date": "2026-12-03T08:10:00+00:00",
       "excerpt": "Plastic surgeon faces backlash for sexualized comments about aespa’s Karina &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "'산타걸' 카리나 가슴·허벅지 품평..성형외과 원장 발언에 \"성희롱\" 맹비난 [Oh!쎈 이슈] - Chosunbiz",
@@ -1811,6 +1986,13 @@
       "source": "YouTube · aespa"
     },
     {
+      "title": "Kelly Clarkson, aespa and More Celebrate the Holidays at Disney’s 2026 Spectacular - 97.3 The Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVU9NVzNJbEpxT3EwaEZpSXZDRjJyZXVUMlU0TGY2WnhyODVUOVhrdHg3QTlnT3h3R2stTkJ3WTFsdDFhbzFfSF9obTBxaEtqT2FvWkJrRTV3NHoySWZvN2k3dXl3MUQ3SUlkbFdZenJKc2ZpdGpkS3hiUThOdnFQM0Mzamp1elBVZ19ESnlUbFpveVpHNjZKdW1BTGxwRUtQRnAzR0l4QTVBOUdkdG93ZVRBSExZQlVk?oc=5",
+      "date": "2026-12-03T08:00:18+00:00",
+      "excerpt": "Kelly Clarkson, aespa and More Celebrate the Holidays at Disney’s 2026 Spectacular &nbsp;&nbsp; 97.3 The Eagle",
+      "source": "GNews 英"
+    },
+    {
       "title": "Karina@aespa大派圣诞福利 低胸短裙晒傲人曲线跌荡画面震撼全网 - 香港01",
       "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNQWhRaGE3MEgyNVktNDhEY1JPMGgyQy1vcmEzeDljOWVidzBIaThMbzdVQnYxQXg1aDlvRV9kalVGd19sZ3lNMXFXbFJtTV9BMWxCTGVXclpwU1R1eGdXMnJGVVhYeEJXYWNSeXdxbmRscjJfcVV2dTZBT1RFQUI1RG5DVGl5Z3ZvT2R0ZEhtb2JFdDlPdGphQ2pxVmZCTk9Sd0tUOW5sOU9xWDlETkp4SVVmYUIxNnlzMnkwLWp4eXVXd1pOQ29MMEJTNndCRnNWdTFxcHRadl8xMFM2cUJiVE91bEVMUDNmNUJCbnE2ODA3N2ZmdmZHeUN3RFZmUGp6cFNBRk1HSzNNZkRiRG50a3dxUGdWTjZUaklDTUR6OVROMERpVURiblMwX0loY0JuREg5THFCLVljeVFWT1g4YlE3SVNWYTNUNXN4VlF0ZzlDaEdYRV9qaXRnYnZVR3psWlRuSFFyQXVsbnNYdzU1MlQ4SU16UjBmVGMtWnVHdzhMVGtUYi1yLWlRbW1Rc2pkQlBMbUVIYnZhMkNDTDNR?oc=5",
       "date": "2026-12-03T08:00:00+00:00",
@@ -1818,11 +2000,11 @@
       "source": "GNews 中"
     },
     {
-      "title": "胸のサイズまで…aespa・カリナの身体を部位別に評価 大胆な“サンタ衣装”分析動画の医師が炎上中 - スポーツソウル日本版",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BM0ttd25JdUItcU13dnh0alFRRjZnYUdUSjNxRXRPY3U0aW14T3J2NWRaejI0MV9WTy1xZVR1Q0JhdTlKUDNqRU9tNGxoRU1PdG9wSTBHeHhVdw?oc=5",
-      "date": "2026-12-03T07:52:13+00:00",
-      "excerpt": "胸のサイズまで…aespa・カリナの身体を部位別に評価 大胆な“サンタ衣装”分析動画の医師が炎上中 &nbsp;&nbsp; スポーツソウル日本版",
-      "source": "GNews 日"
+      "title": "카리나 산타복 직캠에 성형 여부까지 추측…전문의들 신체 품평 '눈살' [엑's 이슈] - 엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tWXptS3otV1duYTVTVFN4Y0V1RVBVX3pKclZ2bEwyUHBTNnFaR21Ld0lVRXI2eE42RDBfSGVGcWNIQy1UMVF4OGtKRDAwczNDQmo1LQ?oc=5",
+      "date": "2026-12-03T07:55:55+00:00",
+      "excerpt": "카리나 산타복 직캠에 성형 여부까지 추측…전문의들 신체 품평 '눈살' [엑's 이슈] &nbsp;&nbsp; 엑스포츠뉴스",
+      "source": "GNews 韩"
     },
     {
       "title": "看着Karina“圣诞女孩”直拍视频评头论足……整形外科专家视频引发争议 - 매일경제",
@@ -1837,6 +2019,13 @@
       "date": "2026-12-03T07:49:31+00:00",
       "excerpt": "Plastic Surgeon Draws Criticism for Analyzing Karina’s Body in Santa Fancam &nbsp;&nbsp; 매일경제",
       "source": "GNews 成员"
+    },
+    {
+      "title": "Hemsworth hints at meeting aespa during ‘Avengers: Doomsday’ visit to Korea - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2p5eWctb2NHN3VkZzY0VEp0Qm94ZUx2QnZzUFZrR0JhQ25FZG9jV1hEU18zUmRwbC1hRXBmR0xGNUxWWl84ck52QmRiUHpqYWdLZW0yS08zOXM1MW1KNm9UYnNpT1J1aUtDUEtRZ0hrZ2NLWDVsNmxUbkxaVFBKTTJrYnVfLXVX0gGcAUFVX3lxTE5QUjFxcTBheUI4bDU0WjNhUTZWY0lPTzk5YTc0bWpqY3d6RXZ4MzdWcTFrTWJSQUpvc0dCZE51bk9PSDRnUmwyekNVSEIwM3VHYXEyakJNelA4N0dOc0VqS1N4THpETGpxZERmdVFibXN0ZTBIaFpvakl5MWE4TXFzRmYxV0JwOEFHaXBaTkxnOFZzNFNHeHFqX2NSQg?oc=5",
+      "date": "2026-12-03T07:20:00+00:00",
+      "excerpt": "Hemsworth hints at meeting aespa during ‘Avengers: Doomsday’ visit to Korea &nbsp;&nbsp; Chosunbiz",
+      "source": "GNews 英"
     },
     {
       "title": "来韓のクリス・ヘムズワース、aespaと対面か「鉄の味」 - 조선일보",
@@ -1871,7 +2060,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTBsSTRXVVdGQ1p2Z0hub1hpOERPMFJVN0ZpQjhqN0hZNkZpZGRta2VTc19mZ3J0ZTZ6UVFsOWRwZi1tdGV6bjNLUVE5VTlaOFdLSVJ0NVBBOURfM0dFcVZvYVk5UGdmalkxdkplZFV0ZkVOTFZDdnBQdmI5bWZIdS1fVmdyb0I2OWhURHhn?oc=5",
       "date": "2026-12-03T03:48:50+00:00",
       "excerpt": "aespa's Karina Sparks Plastic Surgeon Analysis Over Santa Suit Fancam &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "'산타걸' 카리나, 성형외과 원장까지 등판…가슴 크기·골반 품평에 \"고칠 데가 없다\" - 조선일보",
@@ -1892,7 +2081,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLb1RmWHdSWGJIdGJGZ0FiYWhkd05wQy1ISmtYdHBaT1NhNWlzNXRVeUZTdDZFaXhBeGl3NS1RbTgxcllSMUI2d3A4RDVJaDBnRXN2MzdNYWctZ1JQcHdSWDhfUFllMFhM?oc=5",
       "date": "2026-12-02T23:39:43+00:00",
       "excerpt": "Aespa Karina — Reveals Truth Behind Her First Personal Car After Getting License &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "'7월 면허취득' 카리나, 27세 첫 자차 마련 \"아직 아무도 안태웠다\" [핫피플] - 미주중앙일보",
@@ -1914,6 +2103,20 @@
       "date": "2026-12-02T18:00:00+00:00",
       "excerpt": "에스파 카리나, 산타걸 변신... 비주얼에 팬서비스까지 화제 &nbsp;&nbsp; 금강일보",
       "source": "GNews 韩"
+    },
+    {
+      "title": "aespa Drops English Version of Fan-Favorite Single \"KISS N TELL\" - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnM5dDE2UDdhRDlJSld4VXNNM2dUNUpHNXVjOGxTSHlhNzRSSHBFSnBmSk40VkRTQlBQdllGNkRxOTBjN0dhOXZ4MHVtSGJsODNEMGlGcU5DVUR3aGFHUk01UjFoa25kVTF2Q2Y1dF9DWWxFUTluREpJWG5YUWdSdENrNC1vTWpvS0E1MmRPbS1WQWYtYkl1RzEzZlNGZU1Od3pSMVlGQUZrOVFh?oc=5",
+      "date": "2026-12-02T15:12:55+00:00",
+      "excerpt": "aespa Drops English Version of Fan-Favorite Single \"KISS N TELL\" &nbsp;&nbsp; Yahoo",
+      "source": "GNews 英"
+    },
+    {
+      "title": "Kelly Clarkson, aespa, Alanis Morissette And Madison Beer Bring Holiday Music To Disney's Star-Studded Christmas Spectacular - That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMTctRzNId2VDLVlxeHprV1ZPc2g4YkxmSWgzRllxbUlZMWF5UzROQmxYU09MMEZWSnpuRkJVOVlNamstbmRYQVFHSFpxclB6Q2VqNkxUeXRROFR0elE4QVdDX0lTdTV5dTlFNTY5UzU3REJPbU1VVmMtbndMTnlKMDIxNUJJckd1YXdpeDZ4bnVXVkJYTnprdDhWM0gzSVFDYVBkVmRKbk52LWw1Z0NDblZoYUFLM21XMXZFMjhhZDJqZW80X0VtdXVEU24zTEV1Q2ktRllIcGk0Qnk2cS1PbXZlUHhKdjJoMmFKYkM1aExoN0g5b2c?oc=5",
+      "date": "2026-12-02T14:07:06+00:00",
+      "excerpt": "Kelly Clarkson, aespa, Alanis Morissette And Madison Beer Bring Holiday Music To Disney's Star-Studded Christmas Spectacular &nbsp;&nbsp; That Eric Alper",
+      "source": "GNews 英"
     },
     {
       "title": "에스파 윈터, 도도한 줄 알았더니…입술 쭉 내밀고 애교 [IS하이컷] - 일간스포츠",
@@ -1955,7 +2158,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzlheDMwa21yVmhaeGpQM0w1emdWZkdaYXc3aWJnSFdwVVJGVEd3MGhCdm9NTzF5RktJbl9hWHBqbjhlTHZmdUpxcnA3MmxkMDJ5QVRwX01YazR6OVhObjZVNlY0YTZTVENmd29fUlFoYzRub1Q3TzM3cVVKc2RBSVRtQlRvYmxWc3Q0WWFiaTZ5aXpuYlhZUG1jOGFfeV9tSDF3aElicXVFN2p6WDBEZnFfRlRDUFVGS0ZnbzNR?oc=5",
       "date": "2026-12-02T03:32:22+00:00",
       "excerpt": "aespa Give “Kiss N Tell” A New English-Language Spin With Dreamy House-Pop Energy &nbsp;&nbsp; That Eric Alper",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "新浪网· - 新浪网",
@@ -1997,7 +2200,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWFtNmJFNGxLdndPYnVhck9qcEk2YTRzenVYODk5clV0WkJFdzRYclVibHZoY01RQVBDV1B1Y3dXT1gyODd3bzdmVW9SYjQ0N2gyNk9uSER6QkY2NWV4cUkwYXRBWjE4YkhuT0pWd29ITVgwY0Z2MUNsQkVPOFl3SFROU09lMUZUbFNWTFFsam1XcHQ0NzMxQzR2SGhZTXFjTWVLcWFTZVRncnc?oc=5",
       "date": "2026-12-01T17:50:59+00:00",
       "excerpt": "Watch Kelly Clarkson, Alanis Morissette, aespa & More Dazzle at Disney in 2026 Holiday Spectacular &nbsp;&nbsp; Billboard",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Christmas Countdown... KARINA Sparks ‘Santa Girl’ Craze as Fans Revisit K-POP's Most Memorable Santas [HT Focus] - Hanteo News",
@@ -2102,21 +2305,14 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vZmphU3hwc2NZeENLSjFyXy1sdTJYcHgxSk9Ib25JOEtzdnc3ZGhBWm44aFUwSzkxOHU0WjdnUWlXSXVNYnplV0NfOENaa0U3cy1ZWlAzNTJiLURMZG9Xb3hB?oc=5",
       "date": "2026-12-01T12:11:51+00:00",
       "excerpt": "aespa Winter — Stunning Princess-Like Visuals at Seoul Pop-Up &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "[현장영상] \"미모가 제철\"...윈터, 민정이의 계절 - 디스패치",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yRHhIeVB4aGFvc1VYZ19xQ2p0dmhnZXVGczROcVVSS3hoZ0tHVmhsMWRZSGUzRk5aVlRhdkw1dW4wNzhFdTdkTk5R?oc=5",
-      "date": "2026-12-01T12:04:00+00:00",
-      "excerpt": "[현장영상] \"미모가 제철\"...윈터, 민정이의 계절 &nbsp;&nbsp; 디스패치",
-      "source": "GNews 韩"
+      "source": "GNews 英"
     },
     {
       "title": "aespa’s Winter channels romance fantasy at Seoul fashion event - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2dLYk9BWDYydS12RElWbnRtNGQ4OVgtUjZLM0Q4azVlX2xIYXlLaHc3NW5Mcy1rZjBfNDlkUHpXRXZnbUtqN0k3TzE4S2lGVEFMV25zQmgyOEFPOVJWT2ozUk5vNG5SUDV1NjBMVllFYjZsYXRKbXlOMXg0aXREeXV4OXFPeTN30gGcAUFVX3lxTE5FYmNqLWlqYmpSVGpwN19pckUzVVE1QTZOM3l2Y0FoZXhLUEt5SzJfMG1zeHVnbGZ6NkxxZ2MyTi1UdUViYkFQX2gtdXpTbmdGZXdlZTZxNDhWZEdxUnNfTUZma3BCOTBWMUJFR0VVZW81T1UzRi1lZ2Jpak1mRnZDcmh3bEtEcEM1TVVLcXBMRHJoa25wbXA3c3hEMw?oc=5",
       "date": "2026-12-01T12:02:00+00:00",
       "excerpt": "aespa’s Winter channels romance fantasy at Seoul fashion event &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "에스파 윈터, 로판 공주님의 옆모습 - 미주중앙일보",
@@ -2196,6 +2392,13 @@
       "source": "GNews 成员"
     },
     {
+      "title": "'점점 더 예뻐지네' 에스파 윈터, 제철 맞은 겨울 요정 비주얼 - 엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuSWlTS0dzUmVCUEhvZU1zTmJSZm9NMjVId1BNOWNPLXh4N2pMWWlfMnZjMWlmbF9YWTRZVGRBeDRhdzMxQTk2TDdCWW4yWTljaS1xeg?oc=5",
+      "date": "2026-12-01T09:38:54+00:00",
+      "excerpt": "'점점 더 예뻐지네' 에스파 윈터, 제철 맞은 겨울 요정 비주얼 &nbsp;&nbsp; 엑스포츠뉴스",
+      "source": "GNews 韩"
+    },
+    {
       "title": "에스파 윈터(aespa WINTER), '겨울이의 이름값! 포근한 겨울룩' [영상] - 스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SRURGNnM0SmRZY0FMTVZZdS1PSVhzTmNpUmVVN3djLWVpQUF2dTltSEVCQkIzeG5UNjVhcW5CeE1QNjhhT0Z1VUFsUG1MN29rVXFnOFpiZG1sZjIweGNoSUo3ZHhjOTdJejVlX05FajByV3c?oc=5",
       "date": "2026-12-01T09:28:38+00:00",
@@ -2270,21 +2473,21 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzExNXhCWG1UeHVqamJSdVlYdUVJMHJTX3BOVEFiT3dRc0szM0hqeG9MVTlORy1DMzBXWGNLTlBkYXQtUVkzNWdVclpvVGQ0enI5WTNGcHFLcE9KWHJRamRsSFJyb2hjWkw0R1JRbzFLXzk0cUwtZEVMY2lRaktIUFI1NA?oc=5",
       "date": "2026-12-01T08:54:38+00:00",
       "excerpt": "aespa's Winter Captivates With Gentle Smile at Seoul Fashion Event &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa's Winter Poses With a Wistful Gaze at Seoul Fashion Event - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3NSaEJhc08xdUcxYlBFcFBJVmR5NkJrRXRKdHZZcmhNN01GT1F5MWtKMkRNZUtOT1JJWml6RjlFUHZWRE1nU0h3cmNDMWhmdlVKamFMaW5KNk55Sk83M3BWcHg1MjNsN3NrYUtXV0hobk9GZGVqbGNhWlFxUFZPQ2Mxdw?oc=5",
       "date": "2026-12-01T08:54:08+00:00",
       "excerpt": "aespa's Winter Poses With a Wistful Gaze at Seoul Fashion Event &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa’s Winter Attends Global Fashion Brand Photo Call in Seoul - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXlqUTRuMWZWc1ZybTRHN184bnhzS2x2alU5TnRaaC1vSGdYWlhLT3ctMWJUMW51ek9CQ2xCMEhhSGhGNFdrWVkxNVJkOEtIejAzV0dQSDdOUklkSm5yWFM1Wk5pdzZ6NlBnandJQnFNcnR4dktLLWx0MDZXQ3FZT2NETQ?oc=5",
       "date": "2026-12-01T08:53:39+00:00",
       "excerpt": "aespa’s Winter Attends Global Fashion Brand Photo Call in Seoul &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "에스파 카리나, 데뷔 6주년 팬미팅서 산타걸 변신…직캠 반응 이어져 - 스페셜타임스",
@@ -2312,7 +2515,7 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51aWZjTEhDQTB1bmdGNjlNdDVWOHl0d3NTSTFtLW5wSnFEZ2Noc3paaFVDRlQzek01WjcwamNyZUp2bWpDanI2M1AxenAwbm9mb0F5TWdRcXVNajRnWVcwWGlqa2J4U01PM18ycnJUQ2RtZFUzUUhuaVE1dmx0dw?oc=5",
       "date": "2026-12-01T06:05:09+00:00",
       "excerpt": "Just Makeup 2 Contestant Gupgupjangin Says Meeting aespa's Winter as MC Felt Awkward &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "‘Santa Girl’ Sensation Karina Turns Into a Pink Disney Fairy This Time... The Craze Returns! - 스포츠조선",
@@ -2320,6 +2523,13 @@
       "date": "2026-12-01T05:36:24+00:00",
       "excerpt": "‘Santa Girl’ Sensation Karina Turns Into a Pink Disney Fairy This Time... The Craze Returns! &nbsp;&nbsp; 스포츠조선",
       "source": "GNews 成员"
+    },
+    {
+      "title": "aespa Captivates Disney Holiday Special: \"We Hope You Enjoy 'Santa Baby'\" - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GLXJ1QkpqRm1wM3M1RHY0S0pkMUJvam1FczZaY3lpOFd1aVI3UlkyQnl4OS1ndnFSdHhSallzbE5mZ3IwWlhmNFRmenFNREd0OGpqU2tJam1XUm1nRkhZbDFDVThaUVBFNTh3MXpJU0tXTHJtNGdqOQ?oc=5",
+      "date": "2026-12-01T05:15:22+00:00",
+      "excerpt": "aespa Captivates Disney Holiday Special: \"We Hope You Enjoy 'Santa Baby'\" &nbsp;&nbsp; 스타뉴스",
+      "source": "GNews 英"
     },
     {
       "title": "에스파, 디즈니 연말 특집 홀렸다..\"'산타 베이비' 좋아해주길\" - 스타뉴스",
@@ -2347,21 +2557,21 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcjdpNUlJRkItVElkZGs2NUthZnFjYkh3NEFKNEU5N0R4QVE4VFh6NnVLQkFTZEZ2aWs4Q2xCZkVGQmhYTDZpajN6OVZIQldPQnNSSGJPZG9EcUxRM28zNQ?oc=5",
       "date": "2026-12-01T02:45:25+00:00",
       "excerpt": "Aespa Karina fan meeting — Santa Look & ‘Are You Pretty?’ Moment Sparks Online Frenzy &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa's Karina Stirs Buzz With Santa Look and 'Pretty?' Question - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2t3VVI3eGYzbTRqNlBjdzktcm1pZE1MU2ZJUTZwRmQ3eVFWQUcwTERTOUNmc1pQdVVWaVZueHFTc1ktOHJuUzQ3MjNnYTVBb1dzRE4tSTIxeHd4SlZFcTFVWUlwM3pUZHhKRldmQjNpeVJjZGxYbzU4em40V2V0MWZBUnE0M3lQRXJPS0pB?oc=5",
       "date": "2026-12-01T02:38:49+00:00",
       "excerpt": "aespa's Karina Stirs Buzz With Santa Look and 'Pretty?' Question &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Karina charms fans with Santa look and playful question at aespa fan meeting - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHZYalpmT3RRYnVvTGRtbVlmZEFrMlJiTjdzZHNrOTRQa3NaX2c5bk1FbmxTTlNOTUYwZ1VuVXEtbnVHTE5XQm80blpCb2VfMTA1VTQ0bVJ4a1dTMWtfbEJOeU5xTW16eG5JcHlqODlpNWMtRm5ydDhBMXVNb0Z3X3d3T0tWVkdi0gGcAUFVX3lxTE01M2FWUDlRRHRXMzhXUTRoV2hYZTdTNlo0WFc5aXVJT0ExYTNsTG9jaVpydUVmY2Y3UGhBQlE4Sm1OS2RIS19kcGdvT2xxaWpsd2pSUjRVMDVBNll2OGx1aEl4cnU5dUFWWlRmaWFlaUdjWjI5Qlk0SnJCZVdjdTBuMWlGN2tPTmlIRWtjSVQwdTZJd3FOWEM5WVVEcA?oc=5",
       "date": "2026-12-01T02:31:00+00:00",
       "excerpt": "Karina charms fans with Santa look and playful question at aespa fan meeting &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespaカリナ、サンタ姿で健康美…「きれい？」2度聞きファン悶絶 - 조선일보",
@@ -2390,6 +2600,27 @@
       "date": "2026-11-30T23:35:52+00:00",
       "excerpt": "aespa、韓国で3年ぶりのファンミーティング…デビュー6周年に「Girls」をR&Bで披露 &nbsp;&nbsp; Infoseek",
       "source": "GNews 日"
+    },
+    {
+      "title": "Where to Watch Disney's 'Holiday Spectacular' With 'DWTS' Cast, Aespa, Kelly Clarkson and More - The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnJOQ2R5OXJ0X1BJZ1hyY08xVXRrUVNabHdrNnJ0T1ZmZHVfcXF4Q2JwTDNwUGljYmhZUW83RDFFR1hSenAwbDBicFlQeFFpYk5KRjdUNWdWa3lJR3NuanlkdFFfZmtYNkZGbDh3aEZ2WS11cHVQWGNqQlNUejc0RFdUcm1fbU44X3NuSkptNjd6bUswY3l3LWl4VWh0VmVZNF9HNGNTdWNGb1RLd2sxdUxLY1Q?oc=5",
+      "date": "2026-11-30T22:34:15+00:00",
+      "excerpt": "Where to Watch Disney's 'Holiday Spectacular' With 'DWTS' Cast, Aespa, Kelly Clarkson and More &nbsp;&nbsp; The Hollywood Reporter",
+      "source": "GNews 英"
+    },
+    {
+      "title": "Preview: K-pop group aespa perform at Disneyland for Christmas - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0MG9pVE5sbG1tcUpaR0FZZ3lQOGdWNkhscWNiVTBFX0xJOUN1cmRQTEhtVEQzY3VKVktjTjQ4cmlqd0NmZXZ0WlNTYld1Ym8?oc=5",
+      "date": "2026-11-30T22:17:28+00:00",
+      "excerpt": "Preview: K-pop group aespa perform at Disneyland for Christmas &nbsp;&nbsp; ABC7 New York",
+      "source": "GNews 英"
+    },
+    {
+      "title": "Aespa, Kelly Clarkson Set for ‘Disney Holiday Spectacular’: Stream the ABC Special Online Free - Rolling Stone",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQjZfQS16OC1qMktQckhFQkRMR3g3VXhJUU1XWnRjQ1cyVkpzOGQ3R1YteEpKVjhfVTNadmNZbDlpNDAyQnlZbENxc1FCTmJCQW85UDBaMWwza3B5SV9RMzRURFdoVFFrSWhmd0dSYlg0VXpTTEFlZWpQdzV1ZmpaZTdZR3hKNGM0Wkl0c2RMQTJueXBYOG0ydEY1Q0pWUE5rUFhDSDVNRjJFMTd1SW5fVktyX1hHdEpYOFRaak4xRQ?oc=5",
+      "date": "2026-11-30T21:04:18+00:00",
+      "excerpt": "Aespa, Kelly Clarkson Set for ‘Disney Holiday Spectacular’: Stream the ABC Special Online Free &nbsp;&nbsp; Rolling Stone",
+      "source": "GNews 英"
     },
     {
       "title": "不必为身材焦虑，她穿着圣诞裙打破了百万直拍记录|aespa|柳智敏|身材_新浪新闻 - 手机新浪网",
@@ -2434,11 +2665,18 @@
       "source": "GNews 韩"
     },
     {
+      "title": "에스파, '쇠 맛'·캐럴로 채운 6주년…국내 팬미팅 성료 - 뉴스컬처",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pdW9TUklqbFNhQVU4blFJQ1g2d2Y2Ym5VM1dGaGNfY3VwY3k0YXVkTnBjRFA0cnVGYW1FOW1RMzYwMWY1eGhWQmlGMzQ0OU01R1dYRzYwbFEyazJCTEVjcGhNclJ2Zw?oc=5",
+      "date": "2026-11-30T08:24:35+00:00",
+      "excerpt": "에스파, '쇠 맛'·캐럴로 채운 6주년…국내 팬미팅 성료 &nbsp;&nbsp; 뉴스컬처",
+      "source": "GNews 韩"
+    },
+    {
       "title": "Karina Santa — aespa Member Stun With Twin-Tail Holiday Look - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jNkUtYjFTV2JzOThlVzJwcVp5V1pwVzVlQXM0emh1NUdCYlVVelpHUURyajh2clBZSDZnMkR3WjdVdkg0aFQtSXNDQVNZXzNL?oc=5",
       "date": "2026-11-30T08:15:58+00:00",
       "excerpt": "Karina Santa — aespa Member Stun With Twin-Tail Holiday Look &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "'산타걸' 카리나, 몸매만 화제 된 게 아니었다…팬들 감동한 이유 - 머니투데이",
@@ -2452,13 +2690,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN3pBaVhNSGRYTmVPb214YlNERjFOM3YzUU9MOTdBMkhGeXRnNFpKTFcyOFF6TllPY0Q1MXZDdWRlMk5VdmhIaEJPRk55WVBSLS0tVjlMa0g4M25WNm9rczJ1cThxLVBOd1J4Q083WXAtOGo4VDRFeGp6bjlzOGN2NnNlbEE5YkJW0gGcAUFVX3lxTE9XLTQ4MF9rS2xhU2NLaV9HOFJvcEVQbV9oZU9CeFhRZUxULVUtNXM1cFFYWi1sMFhaX1pCLWpBN3BHUFZnTXRwWExDS1hvOGo1Y094SEw5Z1k3elh1WUM3X0dBdmJtM2xkX3FOcUQwb2QyWjFfemszV0ZXZHYydGVDa0ZzRktzSWJ3T1ZoQjhHMVZrb3RaX2xOQVQyTg?oc=5",
       "date": "2026-11-30T07:50:00+00:00",
       "excerpt": "Karina’s pigtail Santa look delights fans at aespa fan meeting &nbsp;&nbsp; Chosunbiz",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "aespa's Karina Wows Fans With Next-Level Santa Girl Look - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEM3VvamJKNG5WUXZmaV90cERYcmVBUEdpT1dvMml2Z250UjVBLU1xQmo0SjJuejJ1N09KNXBqSFN2Rlk5bDdoV09sTWUwMDItMjV2Rzdn?oc=5",
-      "date": "2026-11-30T07:41:28+00:00",
-      "excerpt": "aespa's Karina Wows Fans With Next-Level Santa Girl Look &nbsp;&nbsp; 매일경제",
       "source": "GNews 成员"
     },
     {
@@ -2483,13 +2714,6 @@
       "source": "GNews 中"
     },
     {
-      "title": "露出写真ばかり拡散…「aespa」KARINA、胸元を鉄壁防御…1日で当てた“綿の塊” - 千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VSG5Kd19QU2J0c0pELUNOLWM4XzVNUFoyQXlFN2Nid3dLTWlMOWRUWjhST0d5OUNyX3RzNnZ5TV9INlMtNGgwZEJqU2JBdjdrSmZyVnJFc0tVQWtiR2hv?oc=5",
-      "date": "2026-11-30T06:41:29+00:00",
-      "excerpt": "露出写真ばかり拡散…「aespa」KARINA、胸元を鉄壁防御…1日で当てた“綿の塊” &nbsp;&nbsp; 千葉テレビ放送",
-      "source": "GNews 日"
-    },
-    {
       "title": "에스파, 데뷔 6주년 기념 팬미팅 성료, 미리 만나는 크리스마스 선물 같은 시간 - https://www.frame-less.co.kr/",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04bmIyYWp2dWM2MFhkMVBWaFVfai1sNGdENlRWY0c0d0tlUV84MkU4MGVfZTJMNjNXTGRlQWpXTGs4SFpBcGZOa1BYUDlqLXVNenNSNWF4NHkxbUhSRlgxdTR6dTN6NDBJRUExTUtB?oc=5",
       "date": "2026-11-30T04:58:36+00:00",
@@ -2501,7 +2725,7 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ydUxtbEZjTkkyN3VhWmJObWhKbVUwV20ycm1ZcGdTb0hyMXdhME9QLWc4a1ZXS21pdzhsbUd0UktqREZGMlEzNndDMGVDWUNiLWk0d2RWVVNmMW1ybWMtYjJiSUVpYXdUcG1sbWVfY0ZVNjg?oc=5",
       "date": "2026-11-30T04:43:08+00:00",
       "excerpt": "aespa Karina — Santa Outfit Sparks Viral Debate as Style Changes Overnight &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "Karina's Santa Costume: Bold to Cute Shift - 조선일보",
@@ -2511,11 +2735,18 @@
       "source": "GNews 成员"
     },
     {
-      "title": "'건강美' 카리나, 온라인 뒤집은 산타복..에스파 팬미팅 성료 \"취향 알아가\" - 미주중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uMGxpSHR2X0dFVEtuajhzYUFGTldRakJVclpRME9Tenc5MkVVcDhNdW03UjlwODc3VThsVGVzTy1MWmxwQzlSVTB6eUllRWxNb3h4TzkwWlhfVzJzVUVjRGRn?oc=5",
-      "date": "2026-11-30T04:01:00+00:00",
-      "excerpt": "'건강美' 카리나, 온라인 뒤집은 산타복..에스파 팬미팅 성료 \"취향 알아가\" &nbsp;&nbsp; 미주중앙일보",
-      "source": "GNews 에스파"
+      "title": "aespa Concludes 6th Anniversary Fan Meeting - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXRYU1dUcE4xSEJyZ0pKbjlUNEc2NV9KYWNPNWdNQU13czdwNTJWTjUtMjZnMXJheTV4alZlclZMNThLaHlRMWRhZnJTYVpyUGh1SlYtOWJWSzVDb3o3Qk9qVjVUY3dHSGtjaUZYQUg2NnVSb0M3R1pvYm9hUWZFMkExc0QybHpCaFRYMFdR?oc=5",
+      "date": "2026-11-30T04:19:19+00:00",
+      "excerpt": "aespa Concludes 6th Anniversary Fan Meeting &nbsp;&nbsp; 조선일보",
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa revisit their Japanese house-pop hit ‘KISS N TELL’ with a new English version – listen - Bandwagon",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDRSQ0htVXpQdWtGbGJIaEhFYXVzaFNyZEhrY0ZtamdIN3h6MnVmRW9KRnVaYjZHbWpZc21jSkVQNnJyekgyMWduWGtNdDFTdWNBUnNCUHoxVUh2bURqV0J2M2tGbGRjRmJKUTEyNWd6UE5PLXdXN3JjNHBTMkthM3kyME5JU2w3UTBnSVA3endVaUNhS19GRDZUbXhrYmVQS0xmVWMtWEJMNTZRMWRPY2lGTGxBQmFGYVlhcktNTmdCQQ?oc=5",
+      "date": "2026-11-30T03:46:00+00:00",
+      "excerpt": "aespa revisit their Japanese house-pop hit ‘KISS N TELL’ with a new English version – listen &nbsp;&nbsp; Bandwagon",
+      "source": "GNews 英"
     },
     {
       "title": "에스파, 3년 만에 국내 팬미팅 개최… “MY 취향 알아간 시간이라 좋았다” (‘2026 에스파 팬미팅’) - MHN스포츠",
@@ -2529,20 +2760,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44b0pIT0QtUExrRnZncFBFdmhTUUI1bTlrMGxIaUlTN1daVjRteTh2WmFqeFFuWEZrTGN4SzRMVW5vNTBsUVFKakN4WUJpM2M?oc=5",
       "date": "2026-11-30T03:06:00+00:00",
       "excerpt": "\"산타 카리나 오셨네\"⋯에스파, 데뷔 6주년 팬미팅 뜨거웠다 &nbsp;&nbsp; 조이뉴스24",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "에스파, 3년만 팬미팅서 ‘쇠 맛’부터 캐럴까지…데뷔 6주년 자축 - 뉴스엔",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kNmdFTVEzSGdFTlJ2N1dCaDAxcjZMam5NMFEtN2JMOUlLdmFZTkhubFZYcnAtWWJhUDBfLUhmS3RseFlmRll5S1otdU5mSWpIR1pvRzZjeXpWVlpxSFBrMTRTaUZscXJ1?oc=5",
-      "date": "2026-11-30T02:36:46+00:00",
-      "excerpt": "에스파, 3년만 팬미팅서 ‘쇠 맛’부터 캐럴까지…데뷔 6주년 자축 &nbsp;&nbsp; 뉴스엔",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "‘산타걸’ 카리나, 뼈말라 유행에 브레이크…실제 의상 판매까지 ‘활활’ - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lTVJzQjJZd1BsY1d0anVuR2pKZThNTDRnMmFvcjA3VDF4TTNXZnRoN24zWi1rcGZQTEdTQ3VBX0JJWlZiV3VMTENKSjd5bUxEbFRFcEZLWHpUUHY5SHfSAWNBVV95cUxONEY5T2lSLWZZSWxJWXN0ZEZvZWUwejF4dE91M3pzT2Z0cUNyaHdzYTdzLThsWlpxOUh4NnY0cW9lcnM2cF80cWl0Z0txbmwxeXZ0VEZKSDlucmIwRjBsRGJYNlU?oc=5",
-      "date": "2026-11-30T02:35:00+00:00",
-      "excerpt": "‘산타걸’ 카리나, 뼈말라 유행에 브레이크…실제 의상 판매까지 ‘활활’ &nbsp;&nbsp; 스포츠경향",
       "source": "GNews 韩"
     },
     {
@@ -2560,13 +2777,6 @@
       "source": "GNews 日"
     },
     {
-      "title": "「aespa」、デビュー6周年をファンと祝福…「幸せなことが多かった1年」 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEJaZXduSWRaS3ExZVVGT1ZjbWpDSmw5c2twcFJyX2xPdTBMR2otS21ENmhGbU8zU0dQSXJOYmxsV0xzWEZHNHBxQkE1R0JUaFVoOVRkODRPeXJxYXFBRGlzS3J4RGpfXzlwM3Q2NkdpcjNlWkxDbUR3RjlaQy1MQXh5LTAwYXlTZC1uREQ2ONIBlAFBVV95cUxQV2VSWXhNUzBUUGM2eGYzZHFxeEZhMWs2LVZSYmZpbXhkVzVkaFdCcGxWVXVhR0FuaUNBOUR2d3BLMG5iTkhzUHAzSWx0N1dvM1V1S2ZZR0NwZ0FwcG5Dc2pIdjVvQm92VVhmUWhzV1hYOFlWTjF3RkV2NDJYN0pOV20zTlJTZ0w3NnJvSjAtNmhkVzZK?oc=5",
-      "date": "2026-11-30T02:27:00+00:00",
-      "excerpt": "「aespa」、デビュー6周年をファンと祝福…「幸せなことが多かった1年」 &nbsp;&nbsp; ｄメニューニュース",
-      "source": "GNews 日"
-    },
-    {
       "title": "에스파와 특별한 하루! '데뷔 6주년 팬미팅' 성료 - 전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FaWtiQTJ3YnhBMU94VGFqMFNmV0YtUjVqMVVuQmlHSDRMSFR6eW9fMkZCbF9iWFJsYVVWSS1tT2lTNHpwdXJuSUd0YnhxQQ?oc=5",
       "date": "2026-11-30T02:15:07+00:00",
@@ -2578,7 +2788,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFFjZzJsODV6eTdXRlVhT1RYUVQ3T2xHXzdqWko1cGQ3OHgwTjVyaW5iZ2NnV1dXN09ZNTFqY1pqTzd3RzRHazlENHJMNGlGbmM2U0t1NHRPWnk3UDNFT09EUHJGUWF1ZlYyUXVVczgtRG5wYjhiNGpyVTl5X2lKR1l1X01oZzE2NVZmVUwxLUdxalRqWkpLOEItRnVwdmxIQ3Bkb2VhLWtSY0k4NDZkWTExZURlenhkY016aWRpdDhDWlpPc2pJOVlWNDJzYkpKdGJjeXJZUlJpbG9x0gHiAUFVX3lxTFBpX0tHNzA2ZDdZNUdVNUxjQVFBSkx5cGlMc2FBOEw5S0pRVHNGVndqaFNVQTJldVpWdVlodnhBclIzcjd0Qy1MaERfclhBMGFFSXM3bFVYUFdtejdMR2ZFd2FMUVhPSWlnN1pyUnJZeFBJenVHLWo5QWNUeUJ2NWRqemg2MkhpN1VzZFJJZ2NxVE5Ramtpa3E0TzQ0bTJsRWZtNC1mMi1sZ2ctSWcwcEM0V21fMTlDdzE1cFN5ZWtSU0VoNmkwOGp3T0o1RVhuZkp3UUhONFV3eU1MQ2RLZDItQ0E?oc=5",
       "date": "2026-11-30T02:15:06+00:00",
       "excerpt": "Aespa's Karina goes viral with Santa look — and there's a reason so many fan cams surfaced &nbsp;&nbsp; The Korea Times",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "化身圣诞女孩……出道6周年的aespa，时隔3年圆满结束韩国粉丝见面会 - 매일경제",
@@ -2588,18 +2798,11 @@
       "source": "GNews 中"
     },
     {
-      "title": "サンタガールに変身…「デビュー6周年」のエスパ（aespa）、3年ぶりの韓国ファンミーティング盛況裏に終了 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PSlpHc0FoZk9iTEduVnI0QkZzV1FLQkNjRXIwUTJoZ0F2dU1uMDZrOXlSak5CTVNlb3k2M1hEa1pFR3hBdldtcHpCTVJYc3Zo?oc=5",
-      "date": "2026-11-30T02:13:20+00:00",
-      "excerpt": "サンタガールに変身…「デビュー6周年」のエスパ（aespa）、3年ぶりの韓国ファンミーティング盛況裏に終了 &nbsp;&nbsp; 매일경제",
-      "source": "GNews 日"
-    },
-    {
       "title": "aespa Karina — Stunning Santa Outfit Steals the Show at 6th Anniversary Fan Meeting - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55cEd4UHZGVFBTazZleG95UXBRSDhCZ2RFakZuYk01NFo2T3NoRU1NaURJX3U4UE9jSXp0T015all3WjNfWUN0R1NZVlZ5VjN3YW1MSTlycFlvZjR3Y1otZDUzR2FWUDlxNVRxTFpnbER0UQ?oc=5",
       "date": "2026-11-30T01:39:42+00:00",
       "excerpt": "aespa Karina — Stunning Santa Outfit Steals the Show at 6th Anniversary Fan Meeting &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "화제의 산타 카리나→윈터까지..MY 에스파, 3년만의 팬미팅 '성공' - 스타뉴스",
@@ -2607,6 +2810,13 @@
       "date": "2026-11-30T01:32:33+00:00",
       "excerpt": "화제의 산타 카리나→윈터까지..MY 에스파, 3년만의 팬미팅 '성공' &nbsp;&nbsp; 스타뉴스",
       "source": "GNews 韩"
+    },
+    {
+      "title": "'건강美' 카리나, 온라인 뒤집은 산타복..에스파 팬미팅 성료 \"취향 알아가\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODIwTEwzSUlfQXBUbC15NU1nWWNaS09EOTg0S1BIbzVCMkdmWjRtY0d0SThqRkJsUnk2TkxyaEVlcXA3c3lkMlRlTlhCbXZvSjI5VTJ2eDVHbUd5RnRyeFpueXNQeklZS2FqMXBiakxQNk9WellYNHExUHN1aGY1SWYtc2ZtVFlDcEE?oc=5",
+      "date": "2026-11-30T01:28:39+00:00",
+      "excerpt": "'건강美' 카리나, 온라인 뒤집은 산타복..에스파 팬미팅 성료 \"취향 알아가\" &nbsp;&nbsp; 조선일보",
+      "source": "GNews 에스파"
     },
     {
       "title": "‘Skin-and-bones’ out, ‘healthy beauty’ in… Karina of aespa transforms into a Santa girl, setting online ‘ablaze’ - 스포츠경향",
@@ -2623,18 +2833,11 @@
       "source": "GNews 韩"
     },
     {
-      "title": "'건강美' 카리나, 온라인 뒤집은 산타복..에스파 팬미팅 성료 \"취향 알아가\" - OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQWW0zWWljaTh6WnA3SGlqQ2ZBZUhJeC1fbnRBY1EtSTlMZzVaS3dQb0Z5a2pkcUJWNkVLd1hwUGRXZ29KMDZNbW5pa1AxblY3SWZRdA?oc=5",
-      "date": "2026-11-30T01:22:00+00:00",
-      "excerpt": "'건강美' 카리나, 온라인 뒤집은 산타복..에스파 팬미팅 성료 \"취향 알아가\" &nbsp;&nbsp; OSEN",
-      "source": "GNews 韩"
-    },
-    {
       "title": "Karina's Santa Outfit Tweaks Wow Fans at aespa Event - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnk1Q0NpZ0wtWElUYWZCSmZfNVJwT0VmYVdveGM0VEotWlM1VWxmTlZpNzRaNXBnbnluSW5PRXZEa3ljVzJFX1hwMkg0TGZHM2ZscU12VGNaSU95T1NBbWdqcWJmODFUQzBaMUJNR1VyaG40UDFua1NnNzJ2Vnk0XzNFeFVWaFRkSnJNUk9R?oc=5",
       "date": "2026-11-30T00:26:06+00:00",
       "excerpt": "Karina's Santa Outfit Tweaks Wow Fans at aespa Event &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "サンタガールに変身したaespa…カリナの赤いベルベットドレス姿にファン歓声（中央日報日本語版） - Yahoo!ニュース",
@@ -2663,6 +2866,13 @@
       "date": "2026-11-29T23:00:00+00:00",
       "excerpt": "TWICE ナヨン、aespa WINTERらがMCに メイクの腕を競うサバイバル番組「ジャスト メイクアップ2」ABEMAにて無料配信 &nbsp;&nbsp; Yahoo!ニュース",
       "source": "GNews 日"
+    },
+    {
+      "title": "aespa’s Giselle dances to Nicole Kidman in a new video. - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLUs4bnV4bHBTelEwUUNtVXEwVkt2N1M3Q3R5MllrUk9WN1E4d2JVS3dDck9zbTZQQjRIamtIaEVqMDNLQ1ZqcWNycW5lc0hnTHJ3MzFvc1p0YUJwLTdGblU5U2o2R2hUMEE?oc=5",
+      "date": "2026-11-29T13:50:02+00:00",
+      "excerpt": "aespa’s Giselle dances to Nicole Kidman in a new video. &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "网传aespa确定续约 - 新浪网",
@@ -2711,7 +2921,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWklKdjBfWjE0eEFIQUNBUzEwYW5UdklHTHlhRnBMbHdPMWJtZDZEbWhoblZxcjNDQ09FeGNFWTl0cDZvVENKR0dEdkhvSHlFa01kSXpjTklqQWNadmVCVW9mZVlCSENyN1JDNFdFbzBUcU9FVUxYMms3aUdEWjF4cVhuWFE4WU1RSmRhTWRn?oc=5",
       "date": "2026-11-29T04:10:56+00:00",
       "excerpt": "Karina Shines as Santa Girl at aespa Anniversary Event &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "aespa、可愛すぎるサンタガールに変身！デビュー6周年記念ファンミーティングでの記念ショットを公開 (Kstyle) - Yahoo!ニュース",
@@ -2732,7 +2942,7 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTXZnWEFrdDVfWmFtcUdDZWlqdGMyMFhWTWlzSmJERk9nQ0ZQOVJDc1ZYeExfRG5RUEhVem1XcnBZNUFMSXlVSGVoMG5NM2UtcXpNSUR1NXRPa1hTeVZLLVQydktITmUyRVIxVWdrV0xlbWM?oc=5",
       "date": "2026-11-29T02:39:10+00:00",
       "excerpt": "Aespa Karina — Santa Girl Transformation Captivates Fans at 6th Anniversary Fan Meeting &nbsp;&nbsp; The Korea Daily",
-      "source": "GNews 成员"
+      "source": "GNews 英"
     },
     {
       "title": "에스파 카리나, '쇠맛' 대신 '러블리'..산타걸 변신 - Chosunbiz",
@@ -2763,11 +2973,32 @@
       "source": "GNews 中"
     },
     {
+      "title": "Aespa shares ‘Kiss N Tell’ English version - The Music Universe",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OTWVvMWZHd0c5X3o4VlRFS2pTZTZZZDFaRjFOVkRCeHhGaUtvZk1lVEdxcFE2UGY4aXBhcEZWd183Ty1aa1VaRDdaSHY1S3pLaWpSUTVmSEFnYjlON3I4ZkFxa3JRc2pIY1hodnRmRkZ5NThEYjR5V3F3?oc=5",
+      "date": "2026-11-27T16:30:56+00:00",
+      "excerpt": "Aespa shares ‘Kiss N Tell’ English version &nbsp;&nbsp; The Music Universe",
+      "source": "GNews 英"
+    },
+    {
       "title": "aespa、12月25日放送「ミュージックステーション SUPER LIVE 2026」出演決定！豪華54組を大発表 - Kstyle",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tQ2VUUWQ0YTcwWXdhMm9ZYTUwZF90WS15SThjaXZMMmNFbmQwZ1dPNFh6am1SV2k3eEhULUFDVjJqR0JHVUR2eTJTcjdzd2tEX0V1T09aQ2tSS2lZ?oc=5",
       "date": "2026-11-27T14:00:00+00:00",
       "excerpt": "aespa、12月25日放送「ミュージックステーション SUPER LIVE 2026」出演決定！豪華54組を大発表 &nbsp;&nbsp; Kstyle",
       "source": "GNews 日"
+    },
+    {
+      "title": "Rescene, Aespa, BTS reveal contrasting K-pop tastes in Korea, China, Japan - The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BejQxdFNsYV9LSjI0cUowUjhEZXNRSEpoWDFWRVo0OTFfWlJ4Qng5a2JEcFJvSGp2RUJ3dDBIYWhNS09rRWIyMjJjSUtyWG9RMi1sZ0pmWQ?oc=5",
+      "date": "2026-11-27T08:49:16+00:00",
+      "excerpt": "Rescene, Aespa, BTS reveal contrasting K-pop tastes in Korea, China, Japan &nbsp;&nbsp; The Korea Herald",
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa Drops English Version of Fan-Favorite Single \"KISS N TELL\" - Complex",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVhJSjZsUExPRXc1Mmhkb2xCNjVnakxVRkFSODBvSmZMcmNwS0FZLUV3ZFY2b1FZZjZhTUs0N0FQSEZfRnliQXhQUWhyYTdSQlpmNnlhNTUzNzNqRDF3ekd3SVVtTm4wZExWa1F2TGJxQkdvaHhYVkJONExEX1Bxdg?oc=5",
+      "date": "2026-11-27T08:00:00+00:00",
+      "excerpt": "aespa Drops English Version of Fan-Favorite Single \"KISS N TELL\" &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "KISS N TELL은 aespa를 통해 영어 버전으로 발매되었습니다. - Vietnam.vn",
@@ -2798,6 +3029,13 @@
       "source": "GNews 韩"
     },
     {
+      "title": "Winter shares new photos captioned “💄❄️”. : aespa - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rdXBOR0FGdHo4RFhzcXk5NFpNdWNLb3JlVXJUeVpBalR4RkxLMTZUdGpSbWRNeGR0Z3l0N2xxelY3TWtVUDdUY1k4ZTRONkU0eW9WWEZiZzJYYXA1YWdXTktzNk5MYWI2OWc?oc=5",
+      "date": "2026-11-27T05:35:02+00:00",
+      "excerpt": "Winter shares new photos captioned “💄❄️”. : aespa &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
+    },
+    {
       "title": "BTSは日本、aespaは中国、RESCENEは韓国で首位独占！143日間のデータで判明したK-POP人気の勢力図 | スマートニュース - SmartNews",
       "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPMVBUZDhNdzVDd0Y4VTdEQWVFb2pORXQwSUx4cWhreGFBdTNRZlp2VEJHWkE1WG1qOVdwWU1wM3U5UWhrenV3eDNCb0xMUDA2WDRPblgzQXZDbld5RDA0YjVxYVNxMGczY0tQRFFsNmF2aGlQWHFTRk82UFdwNTZFVWJ1YmdvMkVvem8xam5BN0gyakZEYzVuYXpaQzlJSWx4aGZqS3E5UVZUVEo0WHFDdWRRdHhoMzFpdlB5UVFRN0t1b0daQXh3V3B3cWYzLU5KUkNtdjNJeGFQbF9JdDl5dFNtb1JuSDdHZWlaYy1FRndxWnJuX0FmMlZDR1NnRHJMdmRZd1ZxNElMZEFUU2dkZEFVeXlOYm9qUWFfS2hsS2VldzBRV3AxN2x0NEI4MWdoQkRhNmhWbEcxUTlQSHNnemgzbU8xcnNpU1RER1dvWW1VSjEwV0JMX3RrTFJNQVBQMjdPdGM0QjdTU2RVTnV4S0ZYYzFSaDAtVjdRRkZKckdaVlVKbXFEanpteHM4THdOTVhMUVJ5eVdmMmxiMUFUYzU5Nk85X1NEdW9FNVVIS1RCVFZhZklmLWRibm1HT3FWRGlheGtZS0w2bWhpNjIyWjdtME9LN0lwb2R0UXB1R1hSRWF3dHFlQmt5eGFVY1FpQzgwUW1zcUNxbVN6eTlUMUtseXdaaXNHTHE0TDJTZS1GeUxWZlhNbnRaTjV5aXNnNVE?oc=5",
       "date": "2026-11-27T03:32:58+00:00",
@@ -2810,6 +3048,13 @@
       "date": "2026-11-27T03:28:59+00:00",
       "excerpt": "홀리데이 시즌 정조준…에스파, 'KISS N TELL' 英 버전 공개 &nbsp;&nbsp; 전자신문",
       "source": "GNews 에스파"
+    },
+    {
+      "title": "Aespa to drop English-language version of Japan single - The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVUjBmRWc1WEs0bTVlamZYSWNKaDh3UkVYUkVUYmdsUXFnTEtIRTFFblJ6RjdOMURMdEQ2RjZQWk5TTzduTTZITHNBY21tMXk5TEtqN2lvaw?oc=5",
+      "date": "2026-11-27T02:15:20+00:00",
+      "excerpt": "Aespa to drop English-language version of Japan single &nbsp;&nbsp; The Korea Herald",
+      "source": "GNews 英"
     },
     {
       "title": "에스파, 日 미니앨범 타이틀곡 '키스 앤 텔' 영어 버전 공개 - 뉴스핌",
@@ -2868,6 +3113,27 @@
       "source": "GNews 中"
     },
     {
+      "title": "BTS, aespa, IVE and Cortis nominated in both main categories for 41st Golden Disc Awards - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbDQtMFliUEgzRWpJeW90U0JPQVV5STFLdW5ERlRFdnhqTVpvWkQzSnZGUG9DbngxZzNRUktqZ1U5N2JackF1bzBnRWFfQmhIcXl6TlNfNW1hWnM4OFpEVDZQQWIyQnQyeWpUckRkSUE3Z05tckZnS1RSRnNoTzhqZ3p0UFF5Y2FQamJCdDlQb0RiZmpJeWZJdjBQT2EzMjM5YTNaLW05SkRIU2oxZXJRQUxQMEYyYUYxSmk5Z0pOdEJtSVRHNDF1b01XZ1dDeG9DSFNCVUFMeW00dk00?oc=5",
+      "date": "2026-11-25T11:28:26+00:00",
+      "excerpt": "BTS, aespa, IVE and Cortis nominated in both main categories for 41st Golden Disc Awards &nbsp;&nbsp; Korea JoongAng Daily",
+      "source": "GNews 英"
+    },
+    {
+      "title": "Aespa's different approaches to Japan and the US - The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoa1BfSkl2UmV0SzE5Nzc3OFBBQ0lpb1EzR2wtTDBZMGowMU9oZGN4My1INXBiNTZ1ejJJX0k0blJScDFuRFdZamkySWdMZkFUYmdjZVFvTQ?oc=5",
+      "date": "2026-11-25T08:00:00+00:00",
+      "excerpt": "Aespa's different approaches to Japan and the US &nbsp;&nbsp; The Korea Herald",
+      "source": "GNews 英"
+    },
+    {
+      "title": "BTS, IVE, aespa, CORTIS Lead Golden Disc Awards Nominations - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS28wSzFqdUtyTUdvSEpHbTBTaC1nbGFyS3lrX24yWHdsRW1NWDc3alJZTUtNYkhUNTU1Q0tYaTFta3lBSFJYSklGY1hJblJGZEc4b3V1S3dReFpoM3FBcl94T1U5S1MyOVNkeHMySWNJeml0S3pXTlV6Y3BYclZPdnBWSC1oc2VLcmJ4d2x3?oc=5",
+      "date": "2026-11-25T08:00:00+00:00",
+      "excerpt": "BTS, IVE, aespa, CORTIS Lead Golden Disc Awards Nominations &nbsp;&nbsp; 조선일보",
+      "source": "GNews 英"
+    },
+    {
       "title": "aespaのKARINAがブランドアンバサダー！「MARK ＆ LONA」最新ビジュアル解禁（Kstyle） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfZERrRS04Tll3QkpMS1FqTHFLeEd4X2JPUGlNVFZINWJSZE9aeUdoNmM2TWNFVnB1Y21mdHhKOGFITV9VTG14bzJZa3BpYld3ZFBncnRzU005MElZcXVuZk1rejFSVENkSWwxbEVvSkt1WWliVUtyc1o3WWY1Mnc?oc=5",
       "date": "2026-11-25T08:00:00+00:00",
@@ -2880,6 +3146,13 @@
       "date": "2026-11-25T08:00:00+00:00",
       "excerpt": "aespaカリナ、圧倒的な存在感を放つスタイリングを提案！MARK ＆ LONA最新ビジュアル公開（THE FIRST TIMES） &nbsp;&nbsp; Yahoo!ニュース",
       "source": "GNews 日"
+    },
+    {
+      "title": "Karina for Chanel Beauty in a new Vogue Korea update. : aespa - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLNDhEYm5PeGx4YUZmRzFZTko0T202WTl6dXpOaTBFdnA5d3ZNc0RBTWROQUVEWFRkX25OTTUtREliREo1VWFub1hqQXRPYVZlaUc5UFhYeFhETkp0SDNpWVo3bU1wc0ZvQ2c?oc=5",
+      "date": "2026-11-24T13:55:03+00:00",
+      "excerpt": "Karina for Chanel Beauty in a new Vogue Korea update. : aespa &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "Gummy Invites AESPA’s Karina for Duet, Calls Her 'Ji-min' - 조선일보",
@@ -2915,6 +3188,27 @@
       "date": "2026-11-21T08:00:00+00:00",
       "excerpt": "【349】以防你不知道aespa四人还有官方roblox账号： ​ &nbsp;&nbsp; 新浪网",
       "source": "GNews 中"
+    },
+    {
+      "title": "K-pop girl group aespa joins Disney holiday special alongside global music stars - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR2tYV3RkLVNfRHpMQmRZcGp4MlNYdHplaFQ1R3poYmF1S2FER0lyZDRIR1RCQTllNDUtblBMTHgtUzYySHFDRWt3ajBuZjVKaXJWNFAyNXJySDEwRkdFdURQMlRCY2NSeXFtRFlyNWtMWG56WDE4MmdLN18teXRXR0NrcUZULXNMUFl1TUh4N1Z3ek5MOGJhRVF2UEJRWjVCSXNYc3RJSmVkRVVUMDR1MEpmT0pVSW9RNDVpeS0xcWF2SlpPSi1nZkJHcXdXc3FaSUdBVNIB2gFBVV95cUxONHNFLV9ZWkkxM0l1THhGeVVUVnAwcU0zSlBfdk9iT2E2ZElNRFYzRmZOV3BKLUNaREw2QWhoRVJob1hhNS03bVRZVjJEbzVhdmt0LXNXNnprb3FJS2tRUjlWU1ByaTFCOVBBZ1Bnd0VfYjRYNUlyOWJpUDJFS0lwa1QzbkFzeVZFMHlsWkE5SThnbjFkZUxCSlBFbE9paXl5Tkc2T2RIeWxLS2R1Y0tuS2c4bkRhT250d2xYX0dkczFCemRPeVpZc0ZZaDFqVUR0Q0hhSDVCMmwxdw?oc=5",
+      "date": "2026-11-20T08:00:00+00:00",
+      "excerpt": "K-pop girl group aespa joins Disney holiday special alongside global music stars &nbsp;&nbsp; The Korea Times",
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa to appear on Disney's annual holiday TV special - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnNNNVhLTW50ajNpMmVLLTYyWHhhUG0zUUtqZ253SjBLcUFuV2gwTVFWcGhvOUZQTGZLRXZ1M3BPQVZzSVQzaXUtTVN2ejFBc0dYcDBJUXloc2ZpM3RLN0E3YzlPZ2N6c3p6SWtSTDdHYjB4UW1DWmJSVlllRUJjQ3A3TjRwNDlPX2t2R2twVk1YMjVzbjFzbUtlSFVScDc0RG0zLVpjdHJLMXRaNUZfRXRNX2hMQQ?oc=5",
+      "date": "2026-11-20T08:00:00+00:00",
+      "excerpt": "aespa to appear on Disney's annual holiday TV special &nbsp;&nbsp; Korea JoongAng Daily",
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa fans are sharing the “Kiss N Tell” Taku Takahashi remix and praising how good it sounds. - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFYmIxSnZLeVNTR19QSG5YYWZLQ1hIZ2FCcm1jeERXaGVsZ0ZJR1V4Q2JjcEJRdEJYZVp2dl9UdGYyQ3hBcThXRXE0Q1c4NklXVkFzb0tvSmtENXB6bzJQMTFBV0JUb2VidkE?oc=5",
+      "date": "2026-11-20T08:00:00+00:00",
+      "excerpt": "aespa fans are sharing the “Kiss N Tell” Taku Takahashi remix and praising how good it sounds. &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "에스파, 미국 디즈니 연말 특집 출격…글로벌 존재감 입증 - YTN star",
@@ -2966,13 +3260,6 @@
       "source": "GNews 中"
     },
     {
-      "title": "aespa将亮相迪士尼年末特别节目……在美国千家万户献唱《圣诞宝贝》 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fZ1E4ZmpZbHJ3NC1ySUhzYXF1dzdoSUpLSjFFSklEajAwRlR5MFVlQkJ5VVFFUTFFRHF5R2g5Q2d2RndQTFZUaTY3cHRsTno1RG12amNB?oc=5",
-      "date": "2026-11-20T08:00:00+00:00",
-      "excerpt": "aespa将亮相迪士尼年末特别节目……在美国千家万户献唱《圣诞宝贝》 &nbsp;&nbsp; 매일경제",
-      "source": "GNews 中"
-    },
-    {
       "title": "aespaがこの冬に贈るリミックスヴァージョン！Setlogでも話題となっている「KISS N TELL (☆Taku Takahashi Remix)」が本日リリース！ - https://aespa-official.jp/",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lR2JUaWdOdUY4enMyN2ZlS0d0d3g2UVg1djZnVW9Rd296UlZ4Vng1bVRIQUZTVTVJX2cyakNDSDdtWS1HNmREZnFLZml4em1WY01JWlIxSUhYSVI3MjBhWm1tZFVLUQ?oc=5",
       "date": "2026-11-20T08:00:00+00:00",
@@ -2992,6 +3279,20 @@
       "date": "2026-11-19T08:00:00+00:00",
       "excerpt": "에스파가 엉겁결에 反트럼프 기수가 된 사연 &nbsp;&nbsp; 조선일보",
       "source": "GNews 韩"
+    },
+    {
+      "title": "aespa Team Up With Eartha Kitt For A Christmas Classic \"Santa Baby\" - That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTJzOURjclJfRVFGY1lkS0Q1SXIzcnRScWxUTWpLNlItTnV1THdVWnBaWENtQjQ1YXp2LS1qNktadkxWM1FfYmZ1clpHNGVfYTZRLURpSDN5d1czUTR2dkxIU0tLOTNvd2V0WEVXcFVDSmFoVXhuamdnRm1WemtzNGxGUF9CWnZyM21ReGlIN3VGbl8wX0k2QTg0aElTd3oyb2RQWGdqVllELTQ?oc=5",
+      "date": "2026-11-18T08:00:00+00:00",
+      "excerpt": "aespa Team Up With Eartha Kitt For A Christmas Classic \"Santa Baby\" &nbsp;&nbsp; That Eric Alper",
+      "source": "GNews 英"
+    },
+    {
+      "title": "261118 GISELLE x ELLE Korea🩵 : aespa - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxN3h2czlmYWpxVWl1ZWswRUl1dWZxQl85QW9hU2xiMlFUeHpySTFBRTNCRXFRZDRHSTFDWGxpWHN6N2I2bzVKUDJaRUkwaXp1YXZ1bjVmd19qcm9kaUk3RkJwZ21XNzREWWc?oc=5",
+      "date": "2026-11-18T08:00:00+00:00",
+      "excerpt": "261118 GISELLE x ELLE Korea🩵 : aespa &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "에스파 지젤과 로에베의 동화 같은 화보 공개 - 엘르 코리아 │ ELLE KOREA",
@@ -3015,17 +3316,17 @@
       "source": "GNews 韩"
     },
     {
-      "title": "🍉据传Hearts2Hearts将在2026 MAMA上表演aespa的Girls ​ - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QcVRqMlVyMFRJdnpoV2RiVkZiMi1Ed1FfTDNuWUtDa2pvUE80UF9ybDY0Z2NPRkZHR0tFamtqTVNlV0xDWUFXWEFuaVd2WHZVS3ZpYlVLemlUbkJLZDl3Yzl3Zw?oc=5",
-      "date": "2026-11-18T08:00:00+00:00",
-      "excerpt": "🍉据传Hearts2Hearts将在2026 MAMA上表演aespa的Girls ​ &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
       "title": "网传Hearts2Hearts将在MAMA上表演 aespa 的《Girls》#kpop年末大赏# ​ - 新浪网",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZV0NJdV9qSmFPNC1qWGpyMy1xYWZQNzIzY2FWaHRubVQyVHNmWWpIUlJpRmI4eFNtM2ZFQk5mdzR6LVc5dVduOW1UTzIwQkRubV9pdXc4bDZ0WS1Ka1ZONENENA?oc=5",
       "date": "2026-11-18T08:00:00+00:00",
       "excerpt": "网传Hearts2Hearts将在MAMA上表演 aespa 的《Girls》#kpop年末大赏# ​ &nbsp;&nbsp; 新浪网",
+      "source": "GNews 中"
+    },
+    {
+      "title": "🍉据传Hearts2Hearts将在2026 MAMA上表演aespa的Girls ​ - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QcVRqMlVyMFRJdnpoV2RiVkZiMi1Ed1FfTDNuWUtDa2pvUE80UF9ybDY0Z2NPRkZHR0tFamtqTVNlV0xDWUFXWEFuaVd2WHZVS3ZpYlVLemlUbkJLZDl3Yzl3Zw?oc=5",
+      "date": "2026-11-18T08:00:00+00:00",
+      "excerpt": "🍉据传Hearts2Hearts将在2026 MAMA上表演aespa的Girls ​ &nbsp;&nbsp; 新浪网",
       "source": "GNews 中"
     },
     {
@@ -3036,17 +3337,17 @@
       "source": "GNews 日"
     },
     {
-      "title": "261118 GISELLE x ELLE Korea🩵 : aespa - Complex",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxN3h2czlmYWpxVWl1ZWswRUl1dWZxQl85QW9hU2xiMlFUeHpySTFBRTNCRXFRZDRHSTFDWGxpWHN6N2I2bzVKUDJaRUkwaXp1YXZ1bjVmd19qcm9kaUk3RkJwZ21XNzREWWc?oc=5",
-      "date": "2026-11-18T08:00:00+00:00",
-      "excerpt": "261118 GISELLE x ELLE Korea🩵 : aespa &nbsp;&nbsp; Complex",
-      "source": "GNews 成员"
-    },
-    {
       "title": "Aespa Karina — Stuns in Luxury Tweed Outfit at Seoul Event - The Korea Daily",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iak5HZ3duNXJxSnFVNnUzSEpUWE4yVlJqc3ZxMkpTTk9pdnFTNl9tZkx0ZjdpYjV0U2xJQTJ0Q0ZBTG9aNTllZk4tRmp1d0hhd2hxSFhjUmZWMHFRSWVsMm5VN3MwRTRTYUZ3?oc=5",
       "date": "2026-11-18T08:00:00+00:00",
       "excerpt": "Aespa Karina — Stuns in Luxury Tweed Outfit at Seoul Event &nbsp;&nbsp; The Korea Daily",
+      "source": "GNews 成员"
+    },
+    {
+      "title": "aespa's Karina, \"Personal color winter? A graceful figure like a pristine white winter princess\" [Video] - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0aHBtT2E4WjMzUmxjVHQ0eWJVSVZqUllQXy1aY2lDZjdsMjA5aWhNODY4VTg4WmQtX0xDeFptcUxJSW8tQnc0X2xvQ0VjbnMtUkZPa2E0bkktZXZDYVZST21OX2I0RVdCY1ladFo1TmZlNEdCZWpV?oc=5",
+      "date": "2026-11-18T08:00:00+00:00",
+      "excerpt": "aespa's Karina, \"Personal color winter? A graceful figure like a pristine white winter princess\" [Video] &nbsp;&nbsp; 스타뉴스",
       "source": "GNews 成员"
     },
     {
@@ -3162,6 +3463,27 @@
       "source": "GNews 成员"
     },
     {
+      "title": "aespa's Giselle Strikes a Pose That Highlights Her Beauty - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTg5V2NaT0FCTUVtZzQ1eEMwS1dkMWU0bTM0OWhXeWZjNHg3RndlckRDd3pTTWJQVjdqY3NYa1l5cXN4dTF3ODZkSmE5ajJOT1BfZkpKN05jOThZb28tYzM3STlaUkdzYm9ya0JnY0U5X2lCTURnRTVtWjV1QVR3RTI1Zw?oc=5",
+      "date": "2026-11-17T08:00:00+00:00",
+      "excerpt": "aespa's Giselle Strikes a Pose That Highlights Her Beauty &nbsp;&nbsp; 스포츠조선",
+      "source": "GNews 成员"
+    },
+    {
+      "title": "Melon Music Awards 2026: BTS and aespa win the first grand prizes - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4teUNOVUdsby1oU29tMVRENU5rZ3dRUGtxeEJacDdQTTZmeENMMmIwcDNkUk1veHhxT2tCa0o1OTBkX3hMalNKNVgwNlY1dkZ0UW1tbVNXMzFCdG8tUHNfaVVyV1dNTzA?oc=5",
+      "date": "2026-11-16T09:29:59+00:00",
+      "excerpt": "Melon Music Awards 2026: BTS and aespa win the first grand prizes &nbsp;&nbsp; IMDb",
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa reimagine Eartha Kitt's Christmas classic ‘Santa Baby’ with her original vocals — listen - Bandwagon",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1V2RkR0NGdsMFJycm5GZV9Db041R3RIUWpSd0NYcHFGUVJ6a3ZMRm5YWVZpajhmUE9PSmYyUkZkUnZpVmxhb0RqamhZT2oyUUNSbHVhS2F3NmRrUVpUWU5xenpGNXVEcUVQLS1kcmlaVHJTWWVjMzRWZ1UtTjBVQXRHRnhRSk5xWTFzR1hsYnVWc3BhakQ4RVl1TWNpRHlqYXlOYWRWcTRRb1p2azNob1kzdmtXd29uYkt1LVMzODhNX0dB?oc=5",
+      "date": "2026-11-16T08:00:00+00:00",
+      "excerpt": "aespa reimagine Eartha Kitt's Christmas classic ‘Santa Baby’ with her original vocals — listen &nbsp;&nbsp; Bandwagon",
+      "source": "GNews 英"
+    },
+    {
       "title": "aespa刚捧MMA大赏即遭批“似中学生才艺汇演” 拆解舞台3大灾难 - 香港01",
       "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOMXh0ajFpQndzSncyd0tLTnA4ZFpnNmdwbzZIeTZscHd5MFF2Y2JjUFhxa1lmLVJkVTJtd2dqcnFjQTlNa2UtcEhWaUFSZEswak0tT011cXpKVU1yOG1CZ0pyb3ppTkt0a2JlcUc3UWUyMkZDZG5lZksxYlNtRVpXLVRwRWRnaXJSM2ppa2pSdmVlSUlmNTJoVThGS1F0N2t4OXU1RTljNFowOUFJaExoaXlnOUlJakJaTHNIaEgzdFc5UDRvMTJ1NXk1akxuZFpEbzlPYUhMd1BtZkdvY3hTZTNUZzdIZ3Z3ai1RYmlERFNjc3NONU1UbHppaUZSYXlkVzVaMWtULUhWZHVKX3BTWnZUZFd3eTF1ZnFPUEVfV290cDJkb25WY1JYcjEwc1I1Z1c0eDh4OTJhWEFhLTNOVnQtcHhNSzZLWXJIcGE1NHBaY2g5TkJpZzhKZ09kNi1IRUJFa1VQcmJVc21ORlZMTUNKZWF0d2c0akZ6Qktzc3Y1aC0yRkQ4VmJVQUdUdEpw?oc=5",
       "date": "2026-11-16T08:00:00+00:00",
@@ -3195,6 +3517,13 @@
       "date": "2026-11-16T08:00:00+00:00",
       "excerpt": "[ET포토] 에스파 카리나, '새하얀 미모' &nbsp;&nbsp; 전자신문",
       "source": "GNews 에스파·成员"
+    },
+    {
+      "title": "BTS, aespa take grand prizes on MMA2026 opening night - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTBGejJZWGRhMnhhQmpBSkFDdXVNUVBNQldBV3FtTUxEWU1rUjVPYi1oaDNPWGwxbHFvaW94eXdwOUNwOV96M00wRWdVdEVULXdtYTRxcTN5UjJ0d20zd3lteHRYdVdiQmJCa1g1RlFSdjFGYkNoYXU1azd1c3lTX2tweTRBRXo3TlRKbFhmNWRYT2tMTXI4NE9LYzZudVN6WW9xbDJ4elI1OTF5Z0k4?oc=5",
+      "date": "2026-11-15T08:00:00+00:00",
+      "excerpt": "BTS, aespa take grand prizes on MMA2026 opening night &nbsp;&nbsp; The Korea Times",
+      "source": "GNews 英"
     },
     {
       "title": "에스파, ‘MMA 대상’ 후 여신 드레스 자태 공개 “감사합니다” - 동아일보",
@@ -3237,6 +3566,20 @@
       "date": "2026-11-15T08:00:00+00:00",
       "excerpt": "카리나와 부쉐론이 완성한 네 가지 순간, 마리끌레르 12월호 무빙 커버 &nbsp;&nbsp; MARIECLAIREKOREA",
       "source": "GNews 에스파·成员"
+    },
+    {
+      "title": "aespa performed “WDA,” “Switchblade” and “LEMONADE” at MMA 2026. - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hOWZfX3RIdmZ5Y2R4Z2NPT0MzT0NBdURLcDctOWV0SXFYOE5lT3lIM0wxMnR5ZjdjQmdKSkVRLXVDTGktb04yYW1uSjN4MTd1cFpOQTJQbWNEZ0pWa3A4ZUkwOHdvWV8ySmc?oc=5",
+      "date": "2026-11-14T08:00:00+00:00",
+      "excerpt": "aespa performed “WDA,” “Switchblade” and “LEMONADE” at MMA 2026. &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
+    },
+    {
+      "title": "aespa winning Global Top 10 at MMA 2026 - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMDdneHpOY1pDeF9LdXBOQUJvcjREX0M0U0JyOGNmSU1mclB3WUJ6VEx4YnZnUE9lcGk3VW9ua003UDIwTWxQcnJfdEM4NmpzODEwV2h5UmNJYVctdGRSSFI3WFRncnYteEE?oc=5",
+      "date": "2026-11-14T08:00:00+00:00",
+      "excerpt": "aespa winning Global Top 10 at MMA 2026 &nbsp;&nbsp; Complex",
+      "source": "GNews 英"
     },
     {
       "title": "BTS·에스파, 'MMA 2026' 첫날 대상…윈터 \"내년도 기대해 달라\" [종합] - 한국경제",
@@ -3288,11 +3631,11 @@
       "source": "GNews 成员"
     },
     {
-      "title": "aespa unveils a legendary carol as a surprise… fully capturing the year-end spirit - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ISmtPeHZ2b2FiV0s5cUdnTi1BRjJRR3RNMDNFVFlIYmNlUFpUNDE4aUd0R2xpWmhGQVhCQnFoRFZCYmFJNG5MT3BLcEQyanYtMFV0bUVBM1JJYmtGSGhQVEdB?oc=5",
+      "title": "aespa puts its own spin on Eartha Kitt's Christmas classic 'Santa Baby' - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUG0wM0lqNFNyTkxtVUZSMVFiVjVlOW51aDhleWJVcE1hLUxXVDkwQkF2N01VMW5feFI1ZUtpU0s5RzdDSFlvR0J3Z0NqWDRrTzFkYWFRUld2MUFITjUtMFppYTNZR2NFSVlERUVaLTdpT0hiT0ZVcG9SMzk5NFlBYk53RVFwcHpZMGlyY2NGeGxuZG9xZEQ3MS13Y0F2OVBhd1p1cE03MVFkYUs0R000MnQ0cHQ2b2dmdERNM2pGUFNzcTlG?oc=5",
       "date": "2026-11-13T08:00:00+00:00",
-      "excerpt": "aespa unveils a legendary carol as a surprise… fully capturing the year-end spirit &nbsp;&nbsp; 스포츠경향",
-      "source": "GNews 韩"
+      "excerpt": "aespa puts its own spin on Eartha Kitt's Christmas classic 'Santa Baby' &nbsp;&nbsp; Korea JoongAng Daily",
+      "source": "GNews 英"
     },
     {
       "title": "에스파, 인기 캐럴 '산타 베이비' 재해석…\"즐거움 전하길\" - 연합뉴스",
@@ -3302,18 +3645,18 @@
       "source": "GNews 韩"
     },
     {
+      "title": "aespa unveils a legendary carol as a surprise… fully capturing the year-end spirit - 스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ISmtPeHZ2b2FiV0s5cUdnTi1BRjJRR3RNMDNFVFlIYmNlUFpUNDE4aUd0R2xpWmhGQVhCQnFoRFZCYmFJNG5MT3BLcEQyanYtMFV0bUVBM1JJYmtGSGhQVEdB?oc=5",
+      "date": "2026-11-13T08:00:00+00:00",
+      "excerpt": "aespa unveils a legendary carol as a surprise… fully capturing the year-end spirit &nbsp;&nbsp; 스포츠경향",
+      "source": "GNews 韩"
+    },
+    {
       "title": "에스파, 美 중간선거 최대 수혜자 됐나…‘밈’ 등극에 4천만 스트리밍 돌파 [스경X이슈] - 스포츠경향",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45T3lpZnU1azJ5c20wcUpPMmlaVUs5aHZ0R3RPSmZqX1FndjVwVXF3WC1ieXFiRTNFM0NMWElha3JpUWU4bHN0cGRCa09yLU9UcWhRdjFJZEdHc2dwWGfSAWNBVV95cUxQdkNzNDVKeEVHLVhTZW1GNDl1a1EyZzRCMXpQVDZMQzR5T1k5SFo3UzdxRXpiSTlhSlNSREVGbHkzY0JWdjI5c3FycjhRR0IxYjJzc0hldzBoWFdCeFNha2JsZ00?oc=5",
       "date": "2026-11-13T08:00:00+00:00",
       "excerpt": "에스파, 美 중간선거 최대 수혜자 됐나…‘밈’ 등극에 4천만 스트리밍 돌파 [스경X이슈] &nbsp;&nbsp; 스포츠경향",
       "source": "GNews 韩"
-    },
-    {
-      "title": "当红色裙摆变成立体字，aespa 把圣诞经典唱成了礼物|Eartha Kitt|aespa|Santa Baby_新浪新闻 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43eHRta25VLXBNaU8wTlJCNmlYSDd4aXFFQUtSam5IcEVOTS14Q1owdlI4eHZoYzdLb1ZHSk1zS21DZGRRbHZXTU9nMjk1dzJienlvMk4zdi1VUmNLS21NZ3dmQQ?oc=5",
-      "date": "2026-11-13T08:00:00+00:00",
-      "excerpt": "当红色裙摆变成立体字，aespa 把圣诞经典唱成了礼物|Eartha Kitt|aespa|Santa Baby_新浪新闻 &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
     },
     {
       "title": "aespa × m-flo ☆Taku Takahashiのコラボレーションが実現！「KISS N TELL」リミックスヴァージョンが11月20日(金)にリリース！リリースを記念したスペシャルイベント“KISS N TELL Happy Holiday Event”の開催も決定！さらにSetlogで楽しめるエフェクトも",
@@ -3341,349 +3684,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhmZW92SlY4VTF0M2VFS2JhaThWQnhFTVFQbUozX0dQNVhxZTRMblFEczNmZ2ZOTkdEdDdjOGZpdnRiTXFBN0pUR3hGci00eGZkSUpYclhsa2hLdlAyQUNtdlVYTHhSNFhTSjVPaVJGelBWN3pmUlhlYXZleUlhWUI4TzdFdGRKNXluM1MwcERZU3dZR1I2M1VMcDRlMjEw?oc=5",
       "date": "2026-11-13T08:00:00+00:00",
       "excerpt": "aespa、CORTIS、HANAなど出演決定！U-NEXT独占生配信の『MMA2026』、特別賞「Japan Favorite Artist by U-NEXT」を今年も実施！ &nbsp;&nbsp; USENの音楽情報サイト",
-      "source": "GNews 日"
-    },
-    {
-      "title": "261110 NINGNING Disney🎄 : aespa - Complex",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1adnVVTlIzR2ZDSnYxa2hOMnN6WnNDNHY5UEtXeTF2RTZEQmNNSlRIYkY4WC1DSllOcC1IcmxvNTZIRi1HT3RwT2txb0Q2RElNVEc0Qlg0QkxtZ1JpN1MxY1huWHg3MTNTY1E?oc=5",
-      "date": "2026-11-13T08:00:00+00:00",
-      "excerpt": "261110 NINGNING Disney🎄 : aespa &nbsp;&nbsp; Complex",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "aespa's Giselle and Ningning in daring one-piece bikinis - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WN1RXV3FCZ2pKUmhPV3BLa01BeFpKOWZnbXNVUE9vb28zOGwyUjM0QVAybXpBQ2ltZzJ1MXExQzU0bkgweHp3S1VfRTkzN0pPR0VCS3FNcFBhMm1KeE5lRWp4blJkZ295MVFlcmpOZXFDNVNvczk4?oc=5",
-      "date": "2026-11-12T08:00:00+00:00",
-      "excerpt": "aespa's Giselle and Ningning in daring one-piece bikinis &nbsp;&nbsp; 스타뉴스",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "韩秀娥上节目提闺蜜aespa Karina！遭多语言留言恶评轰「别蹭了」 - KSD 韓星網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DclR0eUtXX0JEbmdURDQ4Ym01a0xhMEpfT3FLVDhuMTBac3BpejBTRVUwU1otOFBMTzFGTzVqOThYUXN0ZkM3RkNUWWhIaUJLb2VhN2dXMmnSAVdBVV95cUxPUmFfcl9tbEczaXE5bjFHc0tDUG45NUp3U3JuTkdYUmZxRzlBZ21mRjJQRWNEQVVCMEo0Y3llMjZNbEVKalpEcnFRaFkydy0wUmZEamo1Z0U?oc=5",
-      "date": "2026-11-11T08:00:00+00:00",
-      "excerpt": "韩秀娥上节目提闺蜜aespa Karina！遭多语言留言恶评轰「别蹭了」 &nbsp;&nbsp; KSD 韓星網",
-      "source": "GNews 中"
-    },
-    {
-      "title": "【2027年3月発送予定】D'ICON D'FESTA THE ORIGIN aespa KARINA -の商品詳細 - 蔦屋書店ポータル",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSYkF1U1FGRE5SY1NHM3ZHczhpZHVkeUxRcjMwdF9TV09DMHNDUjRMOGNNRERuc1FZSHFhMW4ySlgzN0NsSklYbUxGTV9PV1FXYXZkbzEyWUNsb0x4X1FKVVNWclo?oc=5",
-      "date": "2026-11-11T05:21:03+00:00",
-      "excerpt": "【2027年3月発送予定】D'ICON D'FESTA THE ORIGIN aespa KARINA -の商品詳細 &nbsp;&nbsp; 蔦屋書店ポータル",
-      "source": "GNews 日"
-    },
-    {
-      "title": "에스파 카리나-윈터 '아침부터 꽃미모' - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MmFFeUx6N3RuLVRjc05UVU5TTThjYUpuWU40a1RrUmxSczNLNFloQ2I3eF9MSXpDR2xPN2R2V2NKaGZLVl9FeHA0R3hkSm15RkJPcEdpZW0?oc=5",
-      "date": "2026-11-09T08:00:00+00:00",
-      "excerpt": "에스파 카리나-윈터 '아침부터 꽃미모' &nbsp;&nbsp; 머니투데이",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "Aespa’s Ningning Looks Breathtaking At LACMA 2026 Art+Film Gala - Headline Planet",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbEJyRXZ4eWFrSXBzRzJrZkFHcGJZX0x5czY2d2FTMnBfVGFhTzlneFJ0SmZ3NERZeGNsRjROV2ljem03ZzNEQ0xiT2xCdG9lWnBSMzgxRmNOU0lIVlljZWw3VWg2NU9Wc2ktVFBfVHg3QVFEbWY2WDJBSWFBVGwwZmtqSUNyUUFsMWdWbGY4LXYyWlBFckstVEJTZWoyUDMxaEFVVmNrUGzSAa4BQVVfeXFMUFNaWHZPWGhHQ0hTYTJRcG5mV21Mcmh0SjhUX3NGZ3ZHbGp0MXA3aTYxMXBsc3ZRS0lYOGVvaXlMOVh3cGI5RUFieUkweGdISzF3V0hjRl8wVms2ZWVFRlVZYmpOYldmZWhyU3dTT2JuMml4VzBIa2xVSXVxVjJtRGQzRXNGbTNKMHN5Q1MtODhXUmRZRWlqLWcycndLdWhxcnVBMk5SbEdWMWFJbUtB?oc=5",
-      "date": "2026-11-08T08:00:00+00:00",
-      "excerpt": "Aespa’s Ningning Looks Breathtaking At LACMA 2026 Art+Film Gala &nbsp;&nbsp; Headline Planet",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "【多图】aespa Karina 人气太惊人！现身 MLB 活动吸引大批民众围观，蓝白冬日穿搭配猫耳帽俏皮又可爱 - KSD 韓星網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2V3BhSjdqQnMtY1BGUXE4aHRlZTRXaTRuTmVUOWN5QkQtMk42T1hRSXYxcDNsZTJsM3BwTG1oSEMxRWpYeGRJOTExaEVSVW1vX0lpWlRwbnfSAVdBVV95cUxNdXpjeHF2dkxZSzBlQWhnQjhQOFVnV1Q1MXdLcnBmWThxTlBXS3lsc3FHZTM5QVBNcXQtTXdjcG9IRjVWTXN1UEZCR29XLW9NRkNDZzhtSjA?oc=5",
-      "date": "2026-11-07T08:00:00+00:00",
-      "excerpt": "【多图】aespa Karina 人气太惊人！现身 MLB 活动吸引大批民众围观，蓝白冬日穿搭配猫耳帽俏皮又可爱 &nbsp;&nbsp; KSD 韓星網",
-      "source": "GNews 中"
-    },
-    {
-      "title": "SM娱乐第三季度业绩下滑，计划通过aespa和NCT实现反弹 - 亚洲日报",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SbWdVYnJjT1VJX3Z3QmFoblYxcGgyVnBobndsLTBXbVBXa3pRdnpydjFKeWpfRVdBZXVYYWlsbmdyWUxKVVU5S3BuUHNlQzdNXzhaTHMyWDZTY2s?oc=5",
-      "date": "2026-11-04T08:00:00+00:00",
-      "excerpt": "SM娱乐第三季度业绩下滑，计划通过aespa和NCT实现反弹 &nbsp;&nbsp; 亚洲日报",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespaニンニン、ダウンジャケットから美ウエストチラリ「美しすぎる」「透明感半端ない」の声（モデルプレス） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaYVJmMkxGS3ZVZU1jdnBJMDJWa2ZHODVHdko5MUdxSzNPX19aeHpVMUZrT1J6NFJjR2ZaTm1IWDZPcVlWVlQ4UjZJNDN5UkxEWUJ3X1FwZklLbkZqZDhCOXhqSTZSZWk0alYtZGgtSXZzNHB0WTZ1elZLLWtmRlk?oc=5",
-      "date": "2026-11-04T08:00:00+00:00",
-      "excerpt": "aespaニンニン、ダウンジャケットから美ウエストチラリ「美しすぎる」「透明感半端ない」の声（モデルプレス） &nbsp;&nbsp; Yahoo!ニュース",
-      "source": "GNews 日"
-    },
-    {
-      "title": "Happy Birthday #GISELLE# 🎂 #aespa##æspa##aespa[超话]##GISELLE##Giselle[超话]# ​ - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RMFpsdlVWUW1ubGUtTmhpb2FwMG1xb3c1NU5VNWRvODJoWkVzWGoySlFxb1Qxak9OSERod2tfdzl1UGtpMERKV0JCd0NHLWZOak80c0JIa3FEU2xabTFpMmRGbw?oc=5",
-      "date": "2026-10-29T07:00:00+00:00",
-      "excerpt": "Happy Birthday #GISELLE# 🎂 #aespa##æspa##aespa[超话]##GISELLE##Giselle[超话]# ​ &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "韓甜瓜音樂獎公布aespa、NCT 127等26組演出陣容 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WOWNCV2J3UEJTeU11Vk5iTVVjZl8xdWl3aU96bzU0X1dwZHJhano2dFR5OVV0MGhjTTlYc01oM2lMS3NkUmZpZjBacFJNZC1pZDJ3VXBDeG1rSVdqT1NVV2FB0gFnQVVfeXFMUGJaMVY2Qjdwdm9adC0wZEVIQjV5T2l0dDZ3dktPdk1XT0d4YVRUR0xsaWgwdW1ldmhfc3JfZU1DR3dTa2RLeV84VWxMWEhtMlVaQWRuQVR2WUlzU3VVaEdqRUU3OGdxdw?oc=5",
-      "date": "2026-10-26T07:00:00+00:00",
-      "excerpt": "韓甜瓜音樂獎公布aespa、NCT 127等26組演出陣容 &nbsp;&nbsp; 大紀元",
-      "source": "GNews 中"
-    },
-    {
-      "title": "‘6th Debut Anniversary’ aespa to meet fans for the first time in three years… fan meeting this November - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MSldqOXp2ZTVIS1BRdkcwS1RUdm9qTlM3TS1JazFqazF2WHNadVpDV2FxN1hIQmd5YzVUQmJRM3YzY05JYzUxWDZQQWJ5RVdFaHV6SWYzQWJ1M1BQdFNZc3lR?oc=5",
-      "date": "2026-10-22T07:00:00+00:00",
-      "excerpt": "‘6th Debut Anniversary’ aespa to meet fans for the first time in three years… fan meeting this November &nbsp;&nbsp; 스포츠경향",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "aespa将于下月举办出道六周年粉丝见面会 - 韩联社",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42UUZNZ0JuLUppZkJSZjhyeWc0UWdpZ0lkLXg0Q055aFdKNHZsc2hnem84WUFJQ2NLVFhjUkk5UDhOZGkyOHlUQkI3SnNwYWNzZFozMDIzRXZBZw?oc=5",
-      "date": "2026-10-22T07:00:00+00:00",
-      "excerpt": "aespa将于下月举办出道六周年粉丝见面会 &nbsp;&nbsp; 韩联社",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa、デビュー6周年記念ファンミーティングを11月に開催決定！多彩なコーナーに期待（Kstyle） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NUkRybmZud3Q0MklnMFdXLWNxRHV4YzR4U1RmMTR2YS1GNjBRRnVnaUdjUk5VU1lwNEhpUkFLQnR6YUJ2OTE1elVYbkxUWmZva0l5NC00X2stZUZiTkFmTkhLQXFoR2F3Y3NiTmlQbDdrd0ktdGthZ2dvOTJnenM?oc=5",
-      "date": "2026-10-22T07:00:00+00:00",
-      "excerpt": "aespa、デビュー6周年記念ファンミーティングを11月に開催決定！多彩なコーナーに期待（Kstyle） &nbsp;&nbsp; Yahoo!ニュース",
-      "source": "GNews 日"
-    },
-    {
-      "title": "머리채 잡고 발길질까지…에스파 美 공연장서 무슨 일 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnc1Fva3c2QkxrSzFiN2tPYjZON2VnRUlKVXl4cWZMVk1kN0ZLckMtOGdJM2lCajB3bnl0UTRyWnZGSExIYTVXN3RfS3dDV25OaS1mTW05UjBFb0xXbzJhc9IBeEFVX3lxTFBIUzRCdnNfX2NUUWVHMDZXMzJlbXcxWC1jc0xxWGdIY3d1bUtrN0FEVi1sdl9xUElqeWNLUC1SWG5jdkJqRzJqSjNVLVJiRkl1Xzh4Nk5kOGtFTXozS20tUm5aLTdZWV9paFV5dFFpejRLbDJmeWd1VQ?oc=5",
-      "date": "2026-10-16T07:00:00+00:00",
-      "excerpt": "머리채 잡고 발길질까지…에스파 美 공연장서 무슨 일 &nbsp;&nbsp; 뉴시스",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "'MMA 2026', NCT·에스파에 아이브·코르티스까지…26팀 출연 확정 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wSUlyS0ZDbnRJUEQyeUJHaFFiN0VYS3ZxYjdUc180bGM4MXBBMXhIeEJTcW1LYlBzZ3FXWHpLRXduLTRzbDBYa2JuYlVKaGJMWGpTTGpfSGtFQQ?oc=5",
-      "date": "2026-10-14T07:00:00+00:00",
-      "excerpt": "'MMA 2026', NCT·에스파에 아이브·코르티스까지…26팀 출연 확정 &nbsp;&nbsp; 한국경제",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "I․O․Iからaespa、HANAまで豪華集結！11月に開催「MMA 2026」最終ラインナップ発表（Kstyle） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kaFZsd3R1VmZnSHBOMXdzTjJJcEx6Y0JyakwzcnllMFdrMGZMVW5MTndXQWlseVIzYVRXNXVyalVpR3F1dTBtdnlHM1lxZmZuVG9WVUxSakoyTEFsd3VEalhzcG5fMXVtVXRYSW5weWxPWHp4cXg1Sk5kMGJ3OFU?oc=5",
-      "date": "2026-10-14T07:00:00+00:00",
-      "excerpt": "I․O․Iからaespa、HANAまで豪華集結！11月に開催「MMA 2026」最終ラインナップ発表（Kstyle） &nbsp;&nbsp; Yahoo!ニュース",
-      "source": "GNews 日"
-    },
-    {
-      "title": "aespa温哥华演唱会圆满落幕！首次温哥华专场全席售罄 1.1万观众到场 - 中国娱乐网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14ZkxlY3FCOFdyTC1vZE40Y0dHQ183M2RGQVMwRnRWMWY5QlVwVlE2dXFBWlFfZlZGMTFlRVpNVWhrMk9NNHpkZGhqZjhfcnpwWW5zRURuY1Y?oc=5",
-      "date": "2026-10-13T07:00:00+00:00",
-      "excerpt": "aespa温哥华演唱会圆满落幕！首次温哥华专场全席售罄 1.1万观众到场 &nbsp;&nbsp; 中国娱乐网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "Aespa gives a performance to aespire to at Oakland Arena - Daily Cal",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcnJBVUFXM1lMZHlZVU82NncxazhuYXJpLUdTdmJLTEFSd0VuakRoWkdfc20tVmJjd0VxZ3NxdUFnV0c1ZkswZ3kxaV82ZmlBZkJHMnhlVm82aXZzc3dXc19fOWNUMDQ3SzlIMDV5Y0xIbXFQbnItbWlTN1JrZlFscHhMMy1pdUxsZDFjcGpSNkZyUkxOWmROeDI2bVc4d3ZyRXM2eVppOEtFQS1jVTI5ZWlIR0kwZTJtaTM5TDRPR29xbnlVY0U3WGRxdlpIUG5nc043c25UYTNsWVM5ODhCUTVRVzZRdw?oc=5",
-      "date": "2026-10-13T07:00:00+00:00",
-      "excerpt": "Aespa gives a performance to aespire to at Oakland Arena &nbsp;&nbsp; Daily Cal",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "에스파(aespa)·킥플립(KickFlip), 한터차트 10월 2주 주간차트 1위 - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16ajFvSjlCdjJqVWdaTmxlQVlId1VzMlQwVDJXQWtpZmEydll0Mnp2dVJrdDROdUQ4a2hXSG5HZUEyVHZwTXFrMGxJcGxaZGpzdUZhOGQ0ZENQbmZWSUHSAWNBVV95cUxOZWE3Z203S2R4aFpjRGFPOGptb25BT3dNaFNUYWVpWC1YczdjU1V0Y1J0bjhtVHpDa0JlVzNQSkNCNHVUWF9BUXlNVl9QdVdjWjBtWTRlLXhnYTFGZDRTQlUtMVU?oc=5",
-      "date": "2026-10-12T07:00:00+00:00",
-      "excerpt": "에스파(aespa)·킥플립(KickFlip), 한터차트 10월 2주 주간차트 1위 &nbsp;&nbsp; 스포츠경향",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "aespa柳智敏化身“冲浪女神”，大秀清纯美貌与性感身材 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZWhtTUUzMU1XMldWZEpvZkRfT2MzdDRHM3BGb21Henhvd1F2YjgtMXkyMkw5X2JTX2xpR3dsbWIycEJsVkxReEFjeEF3a3EwaWF0RkR3?oc=5",
-      "date": "2026-10-12T07:00:00+00:00",
-      "excerpt": "aespa柳智敏化身“冲浪女神”，大秀清纯美貌与性感身材 &nbsp;&nbsp; 腾讯新闻",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespaジゼル、公演中に体調急変で途中退場 事務所が声明 - フロントロウ",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMa2RYMlh2Ukctbld0MFAtUW5zaTh3U1padEdlaHFyMF9aU003a0xGUmdPN21nbG43dGtwZlBPS0p1NnM1Q25B?oc=5",
-      "date": "2026-10-11T07:00:00+00:00",
-      "excerpt": "aespaジゼル、公演中に体調急変で途中退場 事務所が声明 &nbsp;&nbsp; フロントロウ",
-      "source": "GNews 日"
-    },
-    {
-      "title": "一周韩娱：《暗杀者们》柳海真遭抵制 aespa洛杉矶站演出落幕 - 韩联社",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByUkliaVozazBWM05xQmNxaGw2bGxtdzQzVUVmRjhXTUtkaV91aHFiVlE2bTdsRE51dDJZaGNkM3pZVFp5R1FzNHRIUTJJVDZ3Q3BJblZnRklIdw?oc=5",
-      "date": "2026-10-10T07:00:00+00:00",
-      "excerpt": "一周韩娱：《暗杀者们》柳海真遭抵制 aespa洛杉矶站演出落幕 &nbsp;&nbsp; 韩联社",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespaのKARINA「強い」という言葉が好きな理由とは？インタビューで素顔を明かす（Kstyle） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YXJEcXNzd2Y0Z3B4a0dSMFotbTNuRGhNYlFkSW9KTVlTZDl3VHd6LUhiOHdCeXNSUndrZ2Q5TGJOdEFVTGRmOTlrRmN1Z1Iwa1pEN29SamZXYmdUUDhHWDloUGdWNEh2Zld4QmhrNFYxem1FU2xvMDVPWjlYV3c?oc=5",
-      "date": "2026-10-10T07:00:00+00:00",
-      "excerpt": "aespaのKARINA「強い」という言葉が好きな理由とは？インタビューで素顔を明かす（Kstyle） &nbsp;&nbsp; Yahoo!ニュース",
-      "source": "GNews 日"
-    },
-    {
-      "title": "aespa's Karina is indeed young and wealthy.. No-makeup surfing at Malibu Beach - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ucTU1ZllwbjVLbGxJNjBrYjBva2dlamd6eDV4TEcxT1VnX2JxV2pKSUtOeVpVdGFKdUowZ1lucm9tQ01jNGlYSFRkWXU0Y0lXRlBhVlhKOHBYVmpHaDAzWWdEbTdiRk5SSGUzRHk3ZjVJYW9FZzZ3?oc=5",
-      "date": "2026-10-10T07:00:00+00:00",
-      "excerpt": "aespa's Karina is indeed young and wealthy.. No-makeup surfing at Malibu Beach &nbsp;&nbsp; 스타뉴스",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "\"에스파 억까 보고 있나\"…거품인기? '팝의 중심' LA 퍼펙트 매진[SC이슈] - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHJ6eEJLelVfaWx3M1l2N2p2clJtcWVQMXRmamdhTlNuNlFma0pzTHRYQXJqNWxKSEtHNlNxajBaSUlMN1hsbVgyQzkyYmFkakFqVm5tVlJWY01rMHlHc2twVlVBZHZra3Z6UllvMWJVMVRtTTVVM2ZDeVRvUllEOVI0Y18?oc=5",
-      "date": "2026-10-06T07:00:00+00:00",
-      "excerpt": "\"에스파 억까 보고 있나\"…거품인기? '팝의 중심' LA 퍼펙트 매진[SC이슈] &nbsp;&nbsp; 스포츠조선",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "에스파, 월드투어 美 LA 콘서트 시야제한석까지 전석 매진 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LTkZYU2dIS1BXLVplY1dnbm9IS0Y5WFhldE1yZ2RZMjdzeDFBNl8wSFU4eG5SaGJIMjZVaWRXRHRteXduQTh3blpKMzNKeGQ1TlN3QU9RSUhEQ2_SAWBBVV95cUxQVFRMVzVmekxRSnQ0Mk4ycERoVzFVZFZleU14M1MtV044VC1BQ0NoNUFCUFFvRVNpNjg3Tk90dG5IZ3RCVm15T3VFQ19iOExJcWF1OHlqVl8yR1lzOGZpY18?oc=5",
-      "date": "2026-10-05T07:00:00+00:00",
-      "excerpt": "에스파, 월드투어 美 LA 콘서트 시야제한석까지 전석 매진 &nbsp;&nbsp; 연합뉴스",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "에스파, 월드투어 LA 단독 콘서트 성료..뜨거운 글로벌 인기 입증 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EUG8wTFRoSHRUdzdQTUh0bkU0OV92SWJ2VDNjT21CLURIVHhvSGFOdlZkbVNGd3pHSXJZSkp1am9WemVYalZDNA?oc=5",
-      "date": "2026-10-05T07:00:00+00:00",
-      "excerpt": "에스파, 월드투어 LA 단독 콘서트 성료..뜨거운 글로벌 인기 입증 &nbsp;&nbsp; 브레이크뉴스",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "aespa世巡洛杉矶站演出圆满落幕 - 韩联社",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUkxZSEg3TXRMZ3F0eGQ2NmNlbkc4a0dzcjZjTHlrSTBmVjYyeUVzUXZBY0hMVTNCVmJMZHB0Rldkd1hMenYwZ09hUEp5elZXeDVwek1rekE2Zw?oc=5",
-      "date": "2026-10-05T07:00:00+00:00",
-      "excerpt": "aespa世巡洛杉矶站演出圆满落幕 &nbsp;&nbsp; 韩联社",
-      "source": "GNews 中"
-    },
-    {
-      "title": "'대상포진' 에스파 윈터, 4일 만에 건강하게 복귀..카리나 옆 '브이' - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbEcwODY5V29DRXZYanNzSmNwYklKdE5pd3hRNDRObzdCM0tJOWVvMzFuSURFMlpZZG9ZQl95d1Q2NmNuMUplbmYyUFJHTW1QaURvUktrSmo3VGctXzc2YUhral9BZlRzX1RnT05oaUxjZFh5RktwanQwWG0tck40bGZ1RkdrLWNUMUE?oc=5",
-      "date": "2026-10-04T07:00:00+00:00",
-      "excerpt": "'대상포진' 에스파 윈터, 4일 만에 건강하게 복귀..카리나 옆 '브이' &nbsp;&nbsp; 조선일보",
-      "source": "GNews 韩"
-    },
-    {
-      "title": "aespa's Winter Returns Healthy at LA Show Post-Shingles - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2cwM3J2blNxTzJqSWl2WWFsWm9zdngtVnFYQ1RJTmh1TU1vYWFadC1qZXJHaVJnbWpzcl9fOU1jRWM0MVp3WjhrNzVNdk5qaGhNYzctYzJVdE9Idk53RVQ4bVpGbmR4UGY1MDlNYmFfd05vVmZmbHQ2OTg4UUNNUUlpWVB2NElLSWJQZTl3?oc=5",
-      "date": "2026-10-04T07:00:00+00:00",
-      "excerpt": "aespa's Winter Returns Healthy at LA Show Post-Shingles &nbsp;&nbsp; 조선일보",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "aespa成員Winter因病缺席演唱會 向粉絲致歉 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcnRtM2JQbXpHU056UXpjdVY5eVplWlp5YzFMVTBwTmlFUHZxWFl0Tk1oTmI3TjNSSmw0UjB2VzhkV0FMWERyS3V0UFBHeE8zOHM4eHF4b1J5dWhlQnZSb9IBZkFVX3lxTE9yOVlJandfbXdndFljRFRWSTdSMGVSSmxDeGZTaXMtcUVWa0dFS0JMTzJjRm1HeXRVbEpPU2RlREFkVkI1X2lMSnZmLVFTZk1KRWFMMlN2UkNtTEdnTlh5cS0xS0h4QQ?oc=5",
-      "date": "2026-09-30T07:00:00+00:00",
-      "excerpt": "aespa成員Winter因病缺席演唱會 向粉絲致歉 &nbsp;&nbsp; 大紀元",
-      "source": "GNews 中"
-    },
-    {
-      "title": "Aespa’s Winter misses Dallas concert after shingles diagnosis - Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRE5SVXVWbVZTNk1jOHhhYXlKb25Kd3luVUpxclBUTURhZmRtWVlKNFpUU0kzejhCb0VGci03WGx2ZjBNSzdZdU91NmpoYVBYQlo3MjYtZjRzbExTX1RsSjFJcjJRaWUwYjV2VVZfVFQ5cUQwdDkyQTZhYllsbDVnUUkwNGhPNzQtWEJHYUdjNDh4cDF6Zm1mcndHTlR6M0pVQ1hBczJja1lEempzZ0NmYVZsUk43TzZyZFE?oc=5",
-      "date": "2026-09-30T07:00:00+00:00",
-      "excerpt": "Aespa’s Winter misses Dallas concert after shingles diagnosis &nbsp;&nbsp; Korea JoongAng Daily",
-      "source": "GNews 成员"
-    },
-    {
-      "title": "竖着! #aespa##æspa##aespa[超话]##WINTER##金玟庭[超话]# ​ - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIU09falNRcld6WjB4dG1qdVVod0F2cm9QSDZIaThWSVlhTkt4NUZnUmFlUzBjZTVpSlhPUnEyMURud3V0NlhmMmVBQjFrVDBEMGNyU0xlSVI3OG9GNEpLWnRIYw?oc=5",
-      "date": "2026-09-26T07:00:00+00:00",
-      "excerpt": "竖着! #aespa##æspa##aespa[超话]##WINTER##金玟庭[超话]# ​ &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "公式キャラクターのアクリルパーツがシャカシャカ動く！K-POPグループ「aespa」のOFFICIAL FANLIGHTデザイン風チャームがガシャポンに登場！ - 電撃ホビーウェブ",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzSnFEbTc5Rlh5bHBkVGhTZzExUHlDa2FRN2N1ZlN1MjVWdVk3V0xDMXpMRUR6VWNPY1VBdkNHdVc0UExfc3lvUWdqWkZSTzFh?oc=5",
-      "date": "2026-09-26T07:00:00+00:00",
-      "excerpt": "公式キャラクターのアクリルパーツがシャカシャカ動く！K-POPグループ「aespa」のOFFICIAL FANLIGHTデザイン風チャームがガシャポンに登場！ &nbsp;&nbsp; 電撃ホビーウェブ",
-      "source": "GNews 日"
-    },
-    {
-      "title": "WINTER♡金Pponyo♡我 | Wintering #aespa##æspa##aespa[超话]##WINTER##金玟庭[超话]##Wintering# ​ - 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96WkVVeDkxemVHUVJKRnlRcHBsRmp6UzFQLWtlNFoyT3FDOVU5VWZUM1BBbkNTN18wZXJ5azFiV0pwN0cyX2NsUF9MWnAwNFZwWmtWd3lxQkRxRGVKS08yaGF2cw?oc=5",
-      "date": "2026-09-25T13:11:00+00:00",
-      "excerpt": "WINTER♡金Pponyo♡我 | Wintering #aespa##æspa##aespa[超话]##WINTER##金玟庭[超话]##Wintering# ​ &nbsp;&nbsp; 手机新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "最美兼职aespa Karina义气撑场 《宇宙年糕店》营业额创历史新高 联乘雪糕50万个5日售罄 - KSD 韓星網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96R3hPRDd2N2w4V0FFcTkzaHplLWY5NkhEWXlJWDdjUGFfcGN0N29Xb3JjY3U2WEZXLS1qcUxQeHFSSFZKZ2N5QnFBUG42WmJ3ejVQLXY4dkfSAVdBVV95cUxOZDNHSktJSWJubU96LUZfUUlBOWd3NVRQekZ2QVJEb3pQQWJuYjRtdzY1a1N2cXZmQXgtenp3NDBTZ1pBYlFnVG9HUlVNMjZSWFhneW8xWm8?oc=5",
-      "date": "2026-09-22T07:00:00+00:00",
-      "excerpt": "最美兼职aespa Karina义气撑场 《宇宙年糕店》营业额创历史新高 联乘雪糕50万个5日售罄 &nbsp;&nbsp; KSD 韓星網",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa 宁宁IG突换「中指图」遭疑呛粉！粉丝心寒：讨厌我们吗？ 火速换图灭火 - KSD 韓星網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zRmFEdVJLcDNiekF2WWprT3FIU09QS05ValRsdDVtcy1hZkpNMU9oTkZISDA0RkdPRFNiNDNPYW81cnAzOHc1NGxrVGJQWXY4OGRQVG9JZTXSAVdBVV95cUxNU1lleDViRTFjb2VQUGtvX0pMSVNMME5MN25OM054aHZqZF9ERFVOMVh1NWNBNlRCa0NabFptSFhieER6YTJ3MU5mbkd0QXFidG15c0dDMG8?oc=5",
-      "date": "2026-09-19T07:00:00+00:00",
-      "excerpt": "aespa 宁宁IG突换「中指图」遭疑呛粉！粉丝心寒：讨厌我们吗？ 火速换图灭火 &nbsp;&nbsp; KSD 韓星網",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa出道后就留下了2名女练习生的SM...GIF - Hearts2Hearts YUHA & JIWOO- SM在aespa出道后仅留下2名女子练习生其他人全部整理，之后每次都是进行评价会议反复留下2名女练习生，且这一做法延续了很长一段时间- 当时YUHA11岁，JIWOO13岁，两人坚持 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iMnVHanVnajNZVUdvYmVscm1RVmlMRDNjTFhLRFUtejZ5eThJY2IzRWx3WTBYLTN5anRyLTdITHNRM05fMDVnWGplWUljZDFkSkpSWERwSm5PV2tIV3F5QndFSQ?oc=5",
-      "date": "2026-09-18T07:00:00+00:00",
-      "excerpt": "aespa出道后就留下了2名女练习生的SM...GIF - Hearts2Hearts YUHA & JIWOO- SM在aespa出道后仅留下2名女子练习生其他人全部整理，之后每次都是进行评价会议反复留下2名女练习生，且这一做法延续了很长一段时间- 当时YUHA11岁，JIWOO13岁，两人坚持 &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "樱花妹锐评aespa ​ - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11TVVpaXNuMUJId29wMHRNVTN0OEFBMTgxQzFldEpZVER2YlpCS185bkNlVXZ0aVZUNjUzUjRrVFBTX3FlVzd4TFJHdnNFTkpmMFNmOVpYTTV5aFZqbUdmYVMzOA?oc=5",
-      "date": "2026-09-17T07:00:00+00:00",
-      "excerpt": "樱花妹锐评aespa ​ &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa Giselle穿杀人犯T恤、晒枪支照，遭批美化暴力 - vibes by 8world",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0tFYUYxaTZ4RXYxRFVjQ2lnUFlKWmNZMzAwd1lsZzl0VV9mYjRxV2tFamNJcTdEaWtHLVJkTExRY2NrdFM1XzFBNzlaRV94bW56VDZWVWVQdllyOUFqMUU4MVBOYldsQ2pyRFlQMGVocFdFS1k2UmtnelEyTFhGWTRjc2poWmhCWFRSeGQyazQwemlQc2tlMXVhVG44Y3g5NmNJLWQySUV3TTAtWHB3STBRb0o?oc=5",
-      "date": "2026-09-17T07:00:00+00:00",
-      "excerpt": "aespa Giselle穿杀人犯T恤、晒枪支照，遭批美化暴力 &nbsp;&nbsp; vibes by 8world",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa第四次演唱会Solo歌曲今日5点公开 再次感受高尺巨蛋Solo舞台热潮！ - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QWXAtZE8tYjdoWHZOYVV5RlRpWXotT3QyVHB0a1lCaktTS3NCd0haVXh5ZlVXSFNFcVNBTTBRVVlFelpCbmE0NEM0cnpNeU9oSWFz?oc=5",
-      "date": "2026-09-14T07:00:00+00:00",
-      "excerpt": "aespa第四次演唱会Solo歌曲今日5点公开 再次感受高尺巨蛋Solo舞台热潮！ &nbsp;&nbsp; Sohu",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa演唱会Solo曲正式公开！四人四种魅力 特别数字单曲今日上线 - 中国娱乐网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYbWJTeVdQc1V6X19qM2dQU2psLVRJWGo1X3NES2J4VHFQNDJCNk5pTUVwMTNnR0tUYXo3ZUIxYm1WSnlBdnZUREJxQm1rRmFWeDdPUEh2OUsxWFE?oc=5",
-      "date": "2026-09-14T07:00:00+00:00",
-      "excerpt": "aespa演唱会Solo曲正式公开！四人四种魅力 特别数字单曲今日上线 &nbsp;&nbsp; 中国娱乐网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa 特别数字单曲《SYNK : COMPLaeXITY》上线_新浪新闻 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2NWhhejdCTDJqdnRycENqSmQyWHVMckZaV2dwVUw0VjBrSUp0MzhBbFRfX1R0LUNnNlRsZXRCejFmMFhJb0VMMGs5R0JqRmx0X1VOWi1BR01aWnRGWW5IMm8xQQ?oc=5",
-      "date": "2026-09-14T07:00:00+00:00",
-      "excerpt": "aespa 特别数字单曲《SYNK : COMPLaeXITY》上线_新浪新闻 &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa宁艺卓因更换INS头像遭网友吐槽，然后，她又换了个新的 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RZ0NtZVhMLTdCb0pMcTNvR3NYb0RSWkVfQzAwSGhHaVIzQkxuUXByejdBS0pPQ1RPX01xRF8wMzBNQWNuM3ZtT2tUdEtXTnV2blVjaWNR?oc=5",
-      "date": "2026-09-13T07:00:00+00:00",
-      "excerpt": "aespa宁艺卓因更换INS头像遭网友吐槽，然后，她又换了个新的 &nbsp;&nbsp; 腾讯新闻",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa金冬天点赞ins内容“我们三个在问老师能不能组成三人组的样子”[费解] ​ - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvUl94ZkVsODRGQ2VOa1pPTzRVN0ROTWJaX3BPVEVITnZhYVc3MEVwOXpuTnFrYVgyNmVxc1JvMFU3SkxweHY1NEtpcTUydzNNRnI4OTlqSm9sbFllTTEwYnVIRQ?oc=5",
-      "date": "2026-09-13T07:00:00+00:00",
-      "excerpt": "aespa金冬天点赞ins内容“我们三个在问老师能不能组成三人组的样子”[费解] ​ &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "#aespa新solo曲音源# aespa四巡各自演唱的solo曲音源将于9月14日下午五点公开 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nLXZzd1NSOGtXQmFZdjgtQ3lIVjhxLWJ1NlVSTm1sOWFoVXRhZGlKaHVkSDhnZmFUVzlKUGFUMnVRRFFiS1VsbE9RUWQ5cGhXZHpjR1ZCX0NmZjY4UFQ2ejQ1NA?oc=5",
-      "date": "2026-09-11T07:00:00+00:00",
-      "excerpt": "#aespa新solo曲音源# aespa四巡各自演唱的solo曲音源将于9月14日下午五点公开 &nbsp;&nbsp; 新浪网",
-      "source": "GNews 中"
-    },
-    {
-      "title": "aespa将发行单曲辑 收录四首个人歌曲 - 韩联社",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKcWhtSXFEWDlGbkxqTEtyQ01pNm1wZ09YREplVklqTkI0OFBqTmo1SDYxSjRoeUNOaVN5Q0RiaU81Z1VRQW9UdnkyUWVZVllTOTZHQ1J5NTVKUQ?oc=5",
-      "date": "2026-09-11T07:00:00+00:00",
-      "excerpt": "aespa将发行单曲辑 收录四首个人歌曲 &nbsp;&nbsp; 韩联社",
-      "source": "GNews 中"
-    },
-    {
-      "title": "【韓国現地レポ】aespa（エスパ）が行ったソウルカフェ＆グルメ聖地4選 - るるぶWeb",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05azdsYXhnQm5NU3Zidi1yX2p3R0pXWERlT3BsQ3haNWJvTnJhaFNWSVRvMkdIQ0k1TXZwN3ZTa2xuSFllWGlZV1F6elNrQnd0?oc=5",
-      "date": "2026-09-01T07:00:00+00:00",
-      "excerpt": "【韓国現地レポ】aespa（エスパ）が行ったソウルカフェ＆グルメ聖地4選 &nbsp;&nbsp; るるぶWeb",
       "source": "GNews 日"
     }
   ]
